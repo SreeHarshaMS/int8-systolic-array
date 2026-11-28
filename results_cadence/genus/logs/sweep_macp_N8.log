@@ -1,0 +1,5 @@
+[sweep macp N=8] P=2.00 ns  WNS=-31.8 ps  area=315130.74889325
+[sweep macp N=8] P=2.10 ns  WNS=0.0 ps  area=231124.9626795
+[sweep macp N=8] P=2.05 ns  WNS=0.0 ps  area=265106.362446
+N=8 best_period_ns=2.05 wns_ns=0.0000 fmax_mhz=487.8 dir=results_cadence/genus/macp/N8_P2.05
+

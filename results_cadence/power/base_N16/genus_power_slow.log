@@ -1,0 +1,274 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[08:10:21.023393] Configured Lic search path (21.01-s002): <port>@<license-server>
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: -no_gui -batch -files scripts/genus/power.tcl -log /home/user/systolic_mm_run/results_cadence/power/base_N16/genus_power_slow 
+Date:    Fri Oct 23 08:10:21 2026
+Host:    cadence-server (x86_64 w/Linux 4.18.0-305.el8.x86_64) (24cores*24cpus*1physical cpu*Intel(R) Xeon(R) Gold 5220R CPU @ 2.20GHz 36608KB) (76008900KB)
+PID:     2803447
+OS:      Red Hat Enterprise Linux release 8.4 (Ootpa)
+
+
+[08:10:21.375537] Periodic Lic check successful
+[08:10:21.375546] Feature usage summary:
+[08:10:21.375547] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (10 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source scripts/genus/power.tcl
+#@ Begin verbose source ./scripts/genus/power.tcl
+@file(power.tcl) 16: proc envd ...
+@file(power.tcl) 18: set NETLIST $::env(NETLIST)
+@file(power.tcl) 19: set TOP     $::env(TOP)
+@file(power.tcl) 20: set PER     $::env(CLK_PERIOD)
+@file(power.tcl) 21: set VCD     $::env(VCD)
+@file(power.tcl) 22: set LIB     [envd LIB typical]
+@file(power.tcl) 23: set OUTDIR  $::env(OUTDIR)
+@file(power.tcl) 24: set ROOT    [pwd]
+@file(power.tcl) 25: file mkdir $OUTDIR
+@file(power.tcl) 27: set PDK /home/install/FOUNDRY/digital/45nm/dig
+@file(power.tcl) 28: set_db init_lib_search_path [list $PDK/lib $PDK/lef]
+  Setting attribute of root '/': 'init_lib_search_path' = /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef
+@file(power.tcl) 29: set_db library     [list $LIB.lib]
+
+Threads Configured:3
+
+  Message Summary for Library slow.lib:
+  *************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.080000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX2'.
+        : Specify a valid area value for the libcell.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHX2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X6'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO22X1'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-43'.
+  Setting attribute of root '/': 'library' = slow.lib
+@file(power.tcl) 30: set_db lef_library [list $PDK/lef/gsclib045_tech.lef $PDK/lef/gsclib045_macro.lef]
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+  Library has 324 usable logic and 126 usable sequential lib-cells.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFNSRX4 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ANTENNA cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFSX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+  Setting attribute of root '/': 'lef_library' = /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_tech.lef /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_macro.lef
+@file(power.tcl) 31: set_db qrc_tech_file $PDK/qx/qrcTechFile
+
+  According to qrc_tech_file, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc. [PHYS-12]
+        : The variant range (0.06, 2.7) of 'WIDTH' for layers 'Metal2' and 'Metal11' is too large.
+        : Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M2' in lef is '0.08', minimum width of layer 'Metal2' in technology file is '0.06'.
+        : Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH) of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M3' in lef is '0.08', minimum width of layer 'Metal3' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M4' in lef is '0.08', minimum width of layer 'Metal4' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M5' in lef is '0.08', minimum width of layer 'Metal5' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M6' in lef is '0.08', minimum width of layer 'Metal6' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M7' in lef is '0.08', minimum width of layer 'Metal7' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M8' in lef is '0.08', minimum width of layer 'Metal8' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M9' in lef is '0.08', minimum width of layer 'Metal9' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M10' in lef is '0.22', minimum width of layer 'Metal10' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M11' in lef is '0.22', minimum width of layer 'Metal11' in technology file is '2.7'.
+  Setting attribute of root '/': 'qrc_tech_file' = /home/install/FOUNDRY/digital/45nm/dig/qx/qrcTechFile
+@file(power.tcl) 32: set_db interconnect_mode ple
+  Setting attribute of root '/': 'interconnect_mode' = ple
+@file(power.tcl) 34: read_netlist $NETLIST
+  Done reading and elaborating the structural design 'sa_top_N16_DP_RST1_OUT_PIPE0_MAC_PIPE0'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+@file(power.tcl) 35: set_top_module $TOP
+@file(power.tcl) 36: set ::env(CLK_PERIOD) $PER
+@file(power.tcl) 37: read_sdc $ROOT/constraints/sa_top.sdc
+Statistics for commands executed by read_sdc:
+ "all_inputs"               - successful      1 , failed      0 (runtime  0.00)
+ "all_outputs"              - successful      2 , failed      0 (runtime  0.01)
+ "create_clock"             - successful      1 , failed      0 (runtime  0.01)
+ "get_clocks"               - successful      3 , failed      0 (runtime  0.00)
+ "get_ports"                - successful      3 , failed      0 (runtime  0.01)
+ "remove_from_collection"   - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_transition"     - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      2 , failed      0 (runtime  0.00)
+ "set_driving_cell"         - successful      1 , failed      0 (runtime  0.01)
+ "set_false_path"           - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful      1 , failed      0 (runtime  0.01)
+ "set_load"                 - successful      1 , failed      0 (runtime  0.01)
+ "set_output_delay"         - successful      1 , failed      0 (runtime  0.00)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(power.tcl) 40: read_vcd -vcd_scope tb_sa_top.dut $VCD
+Warning : None of '-static' or '-activity_profile' options given. [VCD-4]
+        : Static analysis will be done on the VCD file '/home/user/systolic_mm_run/results_cadence/power/base_N16/sa_power.vcd'.
+        : The '-static' option has been selected by default. To specify explicitly, use at least one of '-static' or '-activity_profile' options.
+Info    : Joules engine is used. [RPT-16]
+        : Joules parser is being used for the command read_vcd.
+Info   : STIM-0001 [StimInfo] read_stimulus effective options 
+       : -file :
+       : /home/user/systolic_mm_run/results_cadence/power/base_N16/sa_power.vcd
+       : -dut_instance : tb_sa_top.dut
+       : -design_root : design:sa_top_N16_DP_RST1_OUT_PIPE0_MAC_PIPE0
+       : -format : vcd
+Info   : STIM-0001 Design top is sa_top_N16_DP_RST1_OUT_PIPE0_MAC_PIPE0
+Info   : STIM-0001 Started reading input stimulus file
+       : /home/user/systolic_mm_run/results_cadence/power/base_N16/sa_power.vcd
+Info   : STIM-0001 Found top instance /tb_sa_top/dut
+Info   : STIM-0002 [StimInfo] Finished design hierarchy parsing.
+Info   : STIM-0010 [StimInfo] Total number of frames '1'
+Info   : STIM-0002 Started value change section parsing.
+Info   : STIM-0012 [StimInfo] Simulation start = 12475 ps, end = 2715475 ps.
+Info   : STIM-0002 Finished processing value changes, started storage.
+Info   : STIM-0007 [StimInfo] Stored stimulus information '/stim#1' in SDB.
+---------------------------- Annotation Report ---------------------------
+Object Type         Asserted  UnAsserted  Unconnected   Total  Asserted% 
+                                           + Constant                    
+--------------------------------------------------------------------------
+Primary Ports                                                            
+  Inputs                 261           0            0     261    100.00% 
+  Outputs                517           0            0     517    100.00% 
+  I/O                      0           0            0       0        N/A 
+Sequential Outputs                                                       
+  Memory                   0           0            0       0        N/A 
+  Flop                 13246       10273           47   23566     56.32% 
+  Latch                    0           0            0       0        N/A 
+  Arch ICGC                0           0            0       0        N/A 
+  Inferred ICGC            0           0            0       0        N/A 
+  Total ICGC               0           0            0       0        N/A 
+Drivers                                                                  
+  Driver nets          14026      150887          457  165370      8.50% 
+  RTL Driver nets      13765      150887          457  165109      8.36% 
+DFT                                                                      
+  Input Ports              0           0            0       0        N/A 
+  Flop Outputs             0           0            0       0        N/A 
+  Memory Outputs           0           0            0       0        N/A 
+--------------------------------------------------------------------------
+Info   : STIM-0013 [StimInfo] Completed successfully.
+       : Info=10, Warn=0, Error=0, Fatal=0
+Info: Removing all stims from SDB
+@file(power.tcl) 42: report_timing -max_paths 1 > $OUTDIR/timing_$LIB.rpt
+Warning : Timing problems have been detected in this design. [TIM-11]
+        : The design is 'sa_top_N16_DP_RST1_OUT_PIPE0_MAC_PIPE0'.
+        : Use 'check_timing_intent' or 'report timing -lint' to report more information.
+@file(power.tcl) 43: report_power                > $OUTDIR/power_$LIB.rpt
+Info    : Joules engine is used. [RPT-16]
+        : Joules engine is being used for the command report_power.
+Info   : ACTP-0001 [ACTPInfo] Activity propagation started for stim#0 netlist
+       : sa_top_N16_DP_RST1_OUT_PIPE0_MAC_PIPE0
+Info   : ACTP-0009 [ACTPInfo] Activity Propagation Progress Report :   0%   1%   2%   3%   4%   5%   6%   7%   8%   9%  10%  11%  12%  13%  14%  15%  16%  17%  18%  19%  20%  21%  22%  23%  24%  25%  26%  27%  28%  29%  30%  31%  32%  33%  34%  35%  36%  37%  38%  39%  40%  41%  42%  43%  44%  45%  46%  47%  48%  49%  50%  51%  52%  53%  54%  55%  56%  57%  58%  59%  60%  61%  62%  63%  64%  65%  66%  67%  68%  69%  70%  71%  72%  73%  74%  75%  76%  77%  78%  79%  80%  81%  82%  83%  84%  85%  86%  87%  88%  89%  90%  91%  92%  93%  94%  95%  96%  97%  98%  99% 100%
+Info   : ACTP-0001 Activity propagation ended for stim#0
+Info   : PWRA-0001 [PwrInfo] compute_power effective options 
+       : -mode : lp_asserted
+       : -skip_propagation : 1
+       : -frequency_scaling_factor : 1.0
+       : -use_clock_freq : stim
+       : -stim :/stim#0
+       : -fromGenus : 1
+Info   : ACTP-0001 Timing initialization started
+Info   : ACTP-0001 Timing initialization ended
+Info   : PWRA-0002 [PwrInfo] Skipping activity propagation due to -skip_ap
+       : option....
+Info   : PWRA-0002 Started 'average' power computation from attr values.
+Info   : PWRA-0009 [PwrInfo] Power Computation Progress Report :   2%   5%   7%  10%  12%  15%  17%  20%  22%  25%  27%  30%  32%  35%  37%  40%  42%  45%  47%  50%  52%  55%  57%  60%  62%  65%  67%  70%  72%  75%  77%  80%  82%  85%  87%  90%  92%  95%  97% 100%
+Info   : PWRA-0002 Finished power computation.
+Info   : PWRA-0007 [PwrInfo] Completed successfully.
+       : Info=6, Warn=0, Error=0, Fatal=0
+Output file: /home/user/systolic_mm_run/results_cadence/power/base_N16/power_slow.rpt
+@file(power.tcl) 44: report_power -by_hierarchy -levels 2 > $OUTDIR/power_${LIB}_hier.rpt
+Info    : Joules engine is used. [RPT-16]
+        : Joules engine is being used for the command report_power.
+Output file: /home/user/systolic_mm_run/results_cadence/power/base_N16/power_slow_hier.rpt
+@file(power.tcl) 46: if {[catch {set wns [get_db [get_db designs] .slack]}]} { set wns NA }
+@file(power.tcl) 47: set fp [open $OUTDIR/power_${LIB}_summary.txt w]
+@file(power.tcl) 48: puts $fp "LIB=$LIB PER=$PER WNS=$wns VCD=$VCD"
+@file(power.tcl) 49: close $fp
+@file(power.tcl) 50: exit
+
+Lic Summary:
+[08:10:53.080832] Cdslmd servers: cadence_server
+[08:10:53.080851] Feature usage summary:
+[08:10:53.080851] Genus_Synthesis
+

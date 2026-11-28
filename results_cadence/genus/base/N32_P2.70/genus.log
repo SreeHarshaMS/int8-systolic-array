@@ -1,0 +1,1840 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[05:28:24.023465] Configured Lic search path (21.01-s002): <port>@<license-server>
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: -no_gui -batch -files scripts/genus/syn.tcl -log results_cadence/genus/base/N32_P2.70/genus 
+Date:    Fri Oct 23 05:28:24 2026
+Host:    cadence-server (x86_64 w/Linux 4.18.0-305.el8.x86_64) (24cores*24cpus*1physical cpu*Intel(R) Xeon(R) Gold 5220R CPU @ 2.20GHz 36608KB) (76008900KB)
+PID:     2675640
+OS:      Red Hat Enterprise Linux release 8.4 (Ootpa)
+
+
+[05:28:24.304475] Periodic Lic check successful
+[05:28:24.304480] Feature usage summary:
+[05:28:24.304481] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (9 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source scripts/genus/syn.tcl
+#@ Begin verbose source ./scripts/genus/syn.tcl
+@file(syn.tcl) 15: proc envd ...
+@file(syn.tcl) 17: set N        [envd N 8]
+@file(syn.tcl) 18: set PER      [envd CLK_PERIOD 2.0]
+@file(syn.tcl) 19: set DPR      [envd DP_RST 1]
+@file(syn.tcl) 20: set OPIPE    [envd OUT_PIPE 0]
+@file(syn.tcl) 21: set MPIPE    [envd MAC_PIPE 0]
+@file(syn.tcl) 22: set CG       [envd CG 0]
+@file(syn.tcl) 23: set OUTDIR   [envd OUTDIR results_cadence/genus/run]
+@file(syn.tcl) 24: set ROOT     [pwd]
+@file(syn.tcl) 25: file mkdir $OUTDIR
+@file(syn.tcl) 27: set PDK      /home/install/FOUNDRY/digital/45nm/dig
+@file(syn.tcl) 28: set_db init_lib_search_path [list $PDK/lib $PDK/lef]
+  Setting attribute of root '/': 'init_lib_search_path' = /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef
+@file(syn.tcl) 29: set_db init_hdl_search_path [list $ROOT/rtl]
+  Setting attribute of root '/': 'init_hdl_search_path' = /home/user/systolic_mm_run/rtl
+@file(syn.tcl) 30: set_db max_cpus_per_server [envd CPUS 4]
+  Setting attribute of root '/': 'max_cpus_per_server' = 6
+@file(syn.tcl) 31: set_db information_level 7
+  Setting attribute of root '/': 'information_level' = 7
+@file(syn.tcl) 32: set_db hdl_track_filename_row_col true
+Info   : Enabled hdl_track_filename_row_col attribute.
+       : Setting this attribute to 'true' can have an impact on the run time. Use this attribute only when filename, line number, and column information are needed in reports.
+  Setting attribute of root '/': 'hdl_track_filename_row_col' = true
+@file(syn.tcl) 34: set_db verification_directory $OUTDIR/fv
+  Setting attribute of root '/': 'verification_directory_naming_style' = results_cadence/genus/base/N32_P2.70/fv
+@file(syn.tcl) 37: set_db library     [list slow.lib]
+
+Threads Configured:3
+
+  Message Summary for Library slow.lib:
+  *************************************
+Info    : Missing library level attribute. [LBR-516]
+        : slew_derate_from_library not specified in the library, using .lib default of 1. (File /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib, Line 8)
+Info    : Missing a function attribute in the output pin definition. [LBR-518]
+        : Functionality is missing at pin 'Y' for the cell 'HOLDX1'. (File /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib, Line 32486)
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+            Reading file '/home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib'
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.080000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX2'.
+        : Specify a valid area value for the libcell.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHX2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X6'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO22X1'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-43'.
+Info    : An output library pin lacks a function attribute. [LBR-41]
+        : Output pin 'HOLDX1/Y' has no function.
+        : If the remainder of this library cell's semantic checks are successful, it will be considered as a timing-model (because one of its outputs does not have a valid function.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX4/Q' is ignored.
+        : Timing sense should never be set with 'rising_edge' or 'falling_edge' timing type.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRXL/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRXL/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRXL/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRXL/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX2/QN' is ignored.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-170'.
+  Setting attribute of root '/': 'library' = slow.lib
+@file(syn.tcl) 38: set_db lef_library [list $PDK/lef/gsclib045_tech.lef $PDK/lef/gsclib045_macro.lef]
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+        : The 'timing_sense' attribute will be respected.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHX2'.
+        : Setting the 'timing_sense' to non_unate.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHX2'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'A' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'A' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHX2'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX4' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX4' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHX4'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX4' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX4' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHX4'.
+Info    : Setting the maximum print count of this message to 10 if information_level is less than 9. [LBR-161]
+        : To print all the warning messages, set the information_level to 9.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHX4'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDHX2'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDHX2'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'S0' and 'Y' in libcell 'CLKMX2X12'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'Y' in libcell 'CLKXOR2X1'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'Y' in libcell 'CLKXOR2X1'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'Y' in libcell 'CLKXOR2X4'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-162'.
+  Library has 324 usable logic and 126 usable sequential lib-cells.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFNSRX4 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ANTENNA cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFSX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+  Setting attribute of root '/': 'lef_library' = /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_tech.lef /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_macro.lef
+@file(syn.tcl) 39: set_db qrc_tech_file $PDK/qx/qrcTechFile
+
+  According to qrc_tech_file, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc. [PHYS-12]
+        : The variant range (0.06, 2.7) of 'WIDTH' for layers 'Metal2' and 'Metal11' is too large.
+        : Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M2' in lef is '0.08', minimum width of layer 'Metal2' in technology file is '0.06'.
+        : Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH) of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M3' in lef is '0.08', minimum width of layer 'Metal3' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M4' in lef is '0.08', minimum width of layer 'Metal4' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M5' in lef is '0.08', minimum width of layer 'Metal5' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M6' in lef is '0.08', minimum width of layer 'Metal6' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M7' in lef is '0.08', minimum width of layer 'Metal7' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M8' in lef is '0.08', minimum width of layer 'Metal8' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M9' in lef is '0.08', minimum width of layer 'Metal9' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M10' in lef is '0.22', minimum width of layer 'Metal10' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M11' in lef is '0.22', minimum width of layer 'Metal11' in technology file is '2.7'.
+  Setting attribute of root '/': 'qrc_tech_file' = /home/install/FOUNDRY/digital/45nm/dig/qx/qrcTechFile
+@file(syn.tcl) 40: set_db interconnect_mode ple
+  Setting attribute of root '/': 'interconnect_mode' = ple
+@file(syn.tcl) 43: set_db auto_ungroup none
+  Setting attribute of root '/': 'auto_ungroup' = none
+@file(syn.tcl) 45: if {$CG} {
+    set_db lp_insert_clock_gating true
+}
+@file(syn.tcl) 50: read_hdl -sv [list pe.v sa_top.v]
+            Reading Verilog file '/home/user/systolic_mm_run/rtl/pe.v'
+            Reading Verilog file '/home/user/systolic_mm_run/rtl/sa_top.v'
+@file(syn.tcl) 51: elaborate sa_top -parameters [list [list N $N] [list DP_RST $DPR] [list OUT_PIPE $OPIPE] [list MAC_PIPE $MPIPE]]
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' from file '/home/user/systolic_mm_run/rtl/sa_top.v'.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'ctl_d' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 88.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_sk' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 106.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_sk' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 107.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 146.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 147.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'v_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 148.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'f_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 149.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'l_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 150.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'res_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 151.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'dn_w' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 152.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-250'.
+Info    : Elaborating Subdesign. [ELAB-2]
+        : Elaborating block 'pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0' from file '/home/user/systolic_mm_run/rtl/pe.v'.
+Info    : Bitwidth mismatch in assignment. [CDFG-372]
+        : Width of left hand side 'prod' [16] doesn't match the width of right hand side [8] in assignment in file '/home/user/systolic_mm_run/rtl/pe.v' on line 52.
+        : Review and make sure the mismatch is unintentional. Genus can possibly issue bitwidth mismatch warning for explicit assignments present in RTL as-well-as for implicit assignments inferred by the tool. For example, in case of enum declaration without value, the tool will implicitly assign value to the enum variables. It also issues the warning for any bitwidth mismatch that appears in this implicit assignment.
+Info    : Sign mismatch in assignment. [CDFG-373]
+        : Assignment has unsigned left hand side 'p_acc' and signed right hand side in file '/home/user/systolic_mm_run/rtl/pe.v' on line 118.
+Info    : Replaced logic with a constant value. [CDFG-771]
+        : Constant Replacement in Module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 207.
+Info    : Replaced logic with a constant value. [CDFG-771]
+        : Constant Replacement in Module 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 209.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-738'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-739'.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+--------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |         4.00 | 
+--------------------------------------------------------
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.004s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.003s)
+
+Stage: post_elab
+---------------------------------------------------------
+| Transform          | Accepts | Rejects | Runtime (ms) | 
+---------------------------------------------------------
+| hlo_clip_mux_input |       0 |       0 |         4.00 | 
+| hlo_clip           |       0 |       0 |         3.00 | 
+---------------------------------------------------------
+        Computing net loads.
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(syn.tcl) 52: set top [get_db designs]
+@file(syn.tcl) 53: set TOP [get_db $top .name]
+@file(syn.tcl) 54: puts "INFO: elaborated top = $TOP (N=$N DP_RST=$DPR OUT_PIPE=$OPIPE MAC_PIPE=$MPIPE CG=$CG PER=$PER)"
+INFO: elaborated top = sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0 (N=32 DP_RST=1 OUT_PIPE=0 MAC_PIPE=0 CG=0 PER=2.70)
+@file(syn.tcl) 55: check_design -unresolved > $OUTDIR/check_design.rpt
+
+@file(syn.tcl) 56: if {$CG} {
+    # gate register banks of >= 4 flops that share an enable (PE operand,
+    # accumulator and result registers are enabled only on valid beats)
+    set_db $top .lp_clock_gating_min_flops 4
+}
+@file(syn.tcl) 62: set ::env(CLK_PERIOD) $PER
+@file(syn.tcl) 63: read_sdc $ROOT/constraints/sa_top.sdc
+            Reading file '/home/user/systolic_mm_run/constraints/sa_top.sdc'
+Statistics for commands executed by read_sdc:
+ "all_inputs"               - successful      1 , failed      0 (runtime  0.01)
+ "all_outputs"              - successful      2 , failed      0 (runtime  0.01)
+ "create_clock"             - successful      1 , failed      0 (runtime  0.00)
+ "get_clocks"               - successful      3 , failed      0 (runtime  0.00)
+ "get_ports"                - successful      3 , failed      0 (runtime  0.00)
+ "remove_from_collection"   - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_transition"     - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      2 , failed      0 (runtime  0.00)
+ "set_driving_cell"         - successful      1 , failed      0 (runtime  0.01)
+ "set_false_path"           - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful      1 , failed      0 (runtime  0.01)
+ "set_load"                 - successful      1 , failed      0 (runtime  0.01)
+ "set_output_delay"         - successful      1 , failed      0 (runtime  0.01)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(syn.tcl) 64: report_timing -lint > $OUTDIR/timing_lint.rpt
+        Computing net loads.
+        Tracing clock networks.
+Info    : Multimode clock gating check is disabled. [TIM-1000]
+        Levelizing the circuit.
+        Computing delays.
+        Computing arrivals and requireds.
+@file(syn.tcl) 67: set_db syn_generic_effort high
+  Setting attribute of root '/': 'syn_generic_effort' = high
+@file(syn.tcl) 68: set_db syn_map_effort     high
+  Setting attribute of root '/': 'syn_map_effort' = high
+@file(syn.tcl) 69: set_db syn_opt_effort     high
+  Setting attribute of root '/': 'syn_opt_effort' = high
+@file(syn.tcl) 71: syn_generic
+      Running additional step before syn_gen...
+
+
+Stage: pre_early_cg
+------------------------------------------------
+| Transform | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------
+------------------------------------------------
+##Generic Timing Info for library domain: _default_ typical gate delay: 120.8 ps std_slew: 19.0 ps std_load: 2.2 fF
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.005s)
+
+Stage: pre_to_gen_setup
+------------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |         5.00 | 
+------------------------------------------------------
+Current PLE settings:
+
+Aspect ratio        : 1.000
+Shrink factor       : 1.000
+Scale of res/length : 1.000
+Scale of cap/length : 1.000
+Net derating factor : 1.000
+Thermal factor      : 1.000
+Via Resistance      : 6.600 ohm (from qrc_tech_file)
+Site size           : 1.910 um (from lef [tech+cell])
+
+                                   Capacitance  
+  Layer                             / Length         Data source:
+Name        Direction Utilization  (pF/micron)       qrc_tech_file
+------------------------------------------------
+Metal1          H         0.00        0.000333  
+Metal2          V         1.00        0.000312  
+Metal3          H         1.00        0.000306  
+Metal4          V         1.00        0.000311  
+Metal5          H         1.00        0.000311  
+Metal6          V         1.00        0.000311  
+Metal7          H         1.00        0.000313  
+Metal8          V         1.00        0.000306  
+Metal9          H         1.00        0.000407  
+Metal10         V         1.00        0.000417  
+Metal11         H         1.00        0.000408  
+
+                                    Resistance   
+  Layer                              / Length         Data source:
+Name        Direction Utilization  (ohm/micron)       qrc_tech_file
+-------------------------------------------------
+Metal1          H         0.00         1.226667  
+Metal2          V         1.00         1.006667  
+Metal3          H         1.00         1.006667  
+Metal4          V         1.00         1.006667  
+Metal5          H         1.00         1.006667  
+Metal6          V         1.00         1.006667  
+Metal7          H         1.00         1.006667  
+Metal8          V         1.00         0.356667  
+Metal9          H         1.00         0.059444  
+Metal10         V         1.00         0.059444  
+Metal11         H         1.00         0.007778  
+
+                                        Area     
+  Layer                               / Length        Data source:
+Name        Direction Utilization     (micron)        lef_library
+-------------------------------------------------
+M1              H         0.00         0.060000  
+M2              V         1.00         0.080000  
+M3              H         1.00         0.080000  
+M4              V         1.00         0.080000  
+M5              H         1.00         0.080000  
+M6              V         1.00         0.080000  
+M7              H         1.00         0.080000  
+M8              V         1.00         0.080000  
+M9              H         1.00         0.080000  
+M10             V         1.00         0.220000  
+M11             H         1.00         0.220000  
+
+Info    : Synthesizing. [SYNTH-1]
+        : Synthesizing 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' to generic gates using 'high' effort.
+PBS_Generic-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Generic-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+        Computing net loads.
+TNS Restructuring config: no_value at stage: generic applied.
+Info    : Enabling Partition Based Synthesis. [PBS-1]
+        : Starting distributed generic optimization.
+Info    : Attempting to launch a super-threading server. [ST-120]
+        : Attempting to Launch server 1 of 6.
+        : The tool is entering super-threading mode and is launching a CPU server process.  This is enabled by the root attribute 'super_thread_servers' or 'auto_super_thread'.
+            : The server is process '2676227' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_0' is process '2676227' on this host.
+        : The tool is entering super-threading mode and has established a connection with a CPU server process.  This is enabled by the root attributes 'super_thread_servers' or 'auto_super_thread'.
+Info    : Super thread servers are launched successfully. [ST-128]
+        : 6 out of 6 super thread servers are launched. Minimum 1 active super thread server is required.
+     Generating lib_script file: /home/user/systolic_mm_run/.pbs_cadence-server_2675640/lib_script
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+Start partitioning.  Summary: MEM {curr: 2.3G, peak: 3.1G, phys curr: 1.9G, phys peak: 2.2G}
+Start partitioning design sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0 for generic optimization.
+Total generic instances for partitioning: 1098227
+	Generic partition 0: size 84084
+	Generic partition 1: size 87087
+	Generic partition 2: size 84084
+	Generic partition 3: size 92092
+	Generic partition 4: size 95095
+	Generic partition 5: size 100100
+	Generic partition 6: size 100100
+	Generic partition 7: size 99099
+	Generic partition 8: size 100100
+	Generic partition 9: size 102102
+	Generic partition 10: size 81081
+	Generic partition 11: size 73203
+Done partitioning.  Summary: RT {elapsed: 1s, ST: 1s}, MEM {curr: 2.3G, peak: 3.1G, phys curr: 1.9G, phys peak: 2.2G}
+Start creating partition netlists.  Summary: MEM {curr: 2.3G, peak: 3.1G, phys curr: 1.9G, phys peak: 2.2G}
+Done creating partition netlists.  Summary: RT {elapsed: 12s, ST: 12s}, MEM {curr: 3.1G, peak: 3.1G, phys curr: 2.1G, phys peak: 2.2G}
+Start budgeting timing for partitions.  Summary: MEM {curr: 3.1G, peak: 3.1G, phys curr: 2.1G, phys peak: 2.2G}
+Done budgeting timing for partitions.  Summary: RT {elapsed: 60s, ST: 68s}, MEM {curr: 4.8G, peak: 4.8G, phys curr: 4.5G, phys peak: 4.5G}
+Start deriving partition netlists.  Summary: MEM {curr: 4.8G, peak: 4.8G, phys curr: 4.5G, phys peak: 4.5G}
+The inst 'pbs_genopt_0' is selected as pbs candidate. The instance cnt is: '84084'.
+The inst 'pbs_genopt_1' is selected as pbs candidate. The instance cnt is: '87087'.
+The inst 'pbs_genopt_2' is selected as pbs candidate. The instance cnt is: '84084'.
+The inst 'pbs_genopt_3' is selected as pbs candidate. The instance cnt is: '92092'.
+The inst 'pbs_genopt_4' is selected as pbs candidate. The instance cnt is: '95095'.
+The inst 'pbs_genopt_5' is selected as pbs candidate. The instance cnt is: '100100'.
+The inst 'pbs_genopt_6' is selected as pbs candidate. The instance cnt is: '100100'.
+The inst 'pbs_genopt_7' is selected as pbs candidate. The instance cnt is: '99099'.
+The inst 'pbs_genopt_8' is selected as pbs candidate. The instance cnt is: '100100'.
+The inst 'pbs_genopt_9' is selected as pbs candidate. The instance cnt is: '102102'.
+The inst 'pbs_genopt_10' is selected as pbs candidate. The instance cnt is: '81081'.
+The inst 'pbs_genopt_11' is selected as pbs candidate. The instance cnt is: '73203'.
+Done deriving partition netlists.  Summary: RT {elapsed: 18s, ST: 19s}, MEM {curr: 4.8G, peak: 4.8G, phys curr: 4.6G, phys peak: 4.6G}
+Wait for super-thread servers to finish loading libraries.
+Start super thread servers forking.  Summary: MEM {curr: 3.7G, peak: 4.8G, phys curr: 4.6G, phys peak: 4.6G}
+                  Library loading done successfully on server 'localhost_1_0'.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_1' is forked process '2676557' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_2' is forked process '2676559' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_3' is forked process '2676561' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_4' is forked process '2676563' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_5' is forked process '2676565' on this host.
+Info    : Super thread servers are launched successfully. [ST-128]
+        : 6 out of 6 super thread servers are launched. Minimum 1 active super thread server is required.
+Done super thread servers forking.  Summary: RT {elapsed: 0s, ST: 0s}, MEM {curr: 3.7G, peak: 4.8G, phys curr: 4.6G, phys peak: 4.6G}
+        Distributing super-thread jobs: {pbs_genopt_9 ./.pbs_cadence-server_2675640/pbs_genopt_9.etf} {pbs_genopt_6 ./.pbs_cadence-server_2675640/pbs_genopt_6.etf} {pbs_genopt_8 ./.pbs_cadence-server_2675640/pbs_genopt_8.etf} {pbs_genopt_5 ./.pbs_cadence-server_2675640/pbs_genopt_5.etf} {pbs_genopt_7 ./.pbs_cadence-server_2675640/pbs_genopt_7.etf} {pbs_genopt_4 ./.pbs_cadence-server_2675640/pbs_genopt_4.etf} {pbs_genopt_3 ./.pbs_cadence-server_2675640/pbs_genopt_3.etf} {pbs_genopt_1 ./.pbs_cadence-server_2675640/pbs_genopt_1.etf} {pbs_genopt_2 ./.pbs_cadence-server_2675640/pbs_genopt_2.etf} {pbs_genopt_0 ./.pbs_cadence-server_2675640/pbs_genopt_0.etf} {pbs_genopt_10 ./.pbs_cadence-server_2675640/pbs_genopt_10.etf} {pbs_genopt_11 ./.pbs_cadence-server_2675640/pbs_genopt_11.etf}
+          Sending 'pbs_genopt_9 ./.pbs_cadence-server_2675640/pbs_genopt_9.etf' to server 'localhost_1_5'...
+            Sent 'pbs_genopt_9 ./.pbs_cadence-server_2675640/pbs_genopt_9.etf' to server 'localhost_1_5'.
+          Sending 'pbs_genopt_6 ./.pbs_cadence-server_2675640/pbs_genopt_6.etf' to server 'localhost_1_2'...
+            Sent 'pbs_genopt_6 ./.pbs_cadence-server_2675640/pbs_genopt_6.etf' to server 'localhost_1_2'.
+          Sending 'pbs_genopt_8 ./.pbs_cadence-server_2675640/pbs_genopt_8.etf' to server 'localhost_1_0'...
+            Sent 'pbs_genopt_8 ./.pbs_cadence-server_2675640/pbs_genopt_8.etf' to server 'localhost_1_0'.
+          Sending 'pbs_genopt_5 ./.pbs_cadence-server_2675640/pbs_genopt_5.etf' to server 'localhost_1_1'...
+            Sent 'pbs_genopt_5 ./.pbs_cadence-server_2675640/pbs_genopt_5.etf' to server 'localhost_1_1'.
+          Sending 'pbs_genopt_7 ./.pbs_cadence-server_2675640/pbs_genopt_7.etf' to server 'localhost_1_4'...
+            Sent 'pbs_genopt_7 ./.pbs_cadence-server_2675640/pbs_genopt_7.etf' to server 'localhost_1_4'.
+          Sending 'pbs_genopt_4 ./.pbs_cadence-server_2675640/pbs_genopt_4.etf' to server 'localhost_1_3'...
+            Sent 'pbs_genopt_4 ./.pbs_cadence-server_2675640/pbs_genopt_4.etf' to server 'localhost_1_3'.
+          Received 'pbs_genopt_4 ./.pbs_cadence-server_2675640/pbs_genopt_4.etf' from server 'localhost_1_3'. (381220 ms elapsed)
+          Sending 'pbs_genopt_3 ./.pbs_cadence-server_2675640/pbs_genopt_3.etf' to server 'localhost_1_3'...
+            Sent 'pbs_genopt_3 ./.pbs_cadence-server_2675640/pbs_genopt_3.etf' to server 'localhost_1_3'.
+          Received 'pbs_genopt_7 ./.pbs_cadence-server_2675640/pbs_genopt_7.etf' from server 'localhost_1_4'. (386826 ms elapsed)
+          Sending 'pbs_genopt_1 ./.pbs_cadence-server_2675640/pbs_genopt_1.etf' to server 'localhost_1_4'...
+            Sent 'pbs_genopt_1 ./.pbs_cadence-server_2675640/pbs_genopt_1.etf' to server 'localhost_1_4'.
+          Received 'pbs_genopt_5 ./.pbs_cadence-server_2675640/pbs_genopt_5.etf' from server 'localhost_1_1'. (393059 ms elapsed)
+          Sending 'pbs_genopt_2 ./.pbs_cadence-server_2675640/pbs_genopt_2.etf' to server 'localhost_1_1'...
+            Sent 'pbs_genopt_2 ./.pbs_cadence-server_2675640/pbs_genopt_2.etf' to server 'localhost_1_1'.
+          Received 'pbs_genopt_6 ./.pbs_cadence-server_2675640/pbs_genopt_6.etf' from server 'localhost_1_2'. (393060 ms elapsed)
+          Sending 'pbs_genopt_0 ./.pbs_cadence-server_2675640/pbs_genopt_0.etf' to server 'localhost_1_2'...
+            Sent 'pbs_genopt_0 ./.pbs_cadence-server_2675640/pbs_genopt_0.etf' to server 'localhost_1_2'.
+          Received 'pbs_genopt_8 ./.pbs_cadence-server_2675640/pbs_genopt_8.etf' from server 'localhost_1_0'. (393061 ms elapsed)
+          Sending 'pbs_genopt_10 ./.pbs_cadence-server_2675640/pbs_genopt_10.etf' to server 'localhost_1_0'...
+            Sent 'pbs_genopt_10 ./.pbs_cadence-server_2675640/pbs_genopt_10.etf' to server 'localhost_1_0'.
+          Received 'pbs_genopt_9 ./.pbs_cadence-server_2675640/pbs_genopt_9.etf' from server 'localhost_1_5'. (409130 ms elapsed)
+          Sending 'pbs_genopt_11 ./.pbs_cadence-server_2675640/pbs_genopt_11.etf' to server 'localhost_1_5'...
+            Sent 'pbs_genopt_11 ./.pbs_cadence-server_2675640/pbs_genopt_11.etf' to server 'localhost_1_5'.
+          Received 'pbs_genopt_11 ./.pbs_cadence-server_2675640/pbs_genopt_11.etf' from server 'localhost_1_5'. (110656 ms elapsed)
+          Received 'pbs_genopt_10 ./.pbs_cadence-server_2675640/pbs_genopt_10.etf' from server 'localhost_1_0'. (319112 ms elapsed)
+          Received 'pbs_genopt_2 ./.pbs_cadence-server_2675640/pbs_genopt_2.etf' from server 'localhost_1_1'. (328799 ms elapsed)
+          Received 'pbs_genopt_0 ./.pbs_cadence-server_2675640/pbs_genopt_0.etf' from server 'localhost_1_2'. (330697 ms elapsed)
+          Received 'pbs_genopt_1 ./.pbs_cadence-server_2675640/pbs_genopt_1.etf' from server 'localhost_1_4'. (346101 ms elapsed)
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 331.00, CPU_Time 330.00
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 1.00, CPU_Time 2.00
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_1 Slack: -235.9 TNS: 626350.1 Cell-Count: 87087 Cell-Area: 274727 
+Init-Memory: 1509.61
+       Done  - Partition: pbs_genopt_1 Slack: -35.6 TNS: 4735.5 Cell-Count: 81456 Cell-Area: 257073 
+Peak-Memory: 1525.61 Elapsed: 334
+       Partition:  pbs_genopt_1 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 11.00, CPU_Time 12.00
+       pbs_genopt_1 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_genopt_1 - Runtime taken by the partition - Elapsed_Time 345.00, CPU_Time 344.00
+          Received 'pbs_genopt_3 ./.pbs_cadence-server_2675640/pbs_genopt_3.etf' from server 'localhost_1_3'. (366057 ms elapsed)
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 351.00, CPU_Time 349.00
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 1.00
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_3 Slack: -235.9 TNS: 657588.1 Cell-Count: 92092 Cell-Area: 290515 
+Init-Memory: 1498.29
+       Done  - Partition: pbs_genopt_3 Slack: -35.6 TNS: 1548.5 Cell-Count: 85922 Cell-Area: 269955 
+Peak-Memory: 1528.29 Elapsed: 354
+       Partition:  pbs_genopt_3 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 12.00, CPU_Time 12.00
+       pbs_genopt_3 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 4.0
+       Partition:  pbs_genopt_3 - Runtime taken by the partition - Elapsed_Time 366.00, CPU_Time 364.00
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 364.00, CPU_Time 362.00
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_4 Slack: -235.9 TNS: 682419.5 Cell-Count: 95095 Cell-Area: 299989 
+Init-Memory: 1034.22
+       Done  - Partition: pbs_genopt_4 Slack: -35.6 TNS: 4735.5 Cell-Count: 89126 Cell-Area: 281657 
+Peak-Memory: 1388.65 Elapsed: 367
+       Partition:  pbs_genopt_4 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 13.00
+       pbs_genopt_4 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_genopt_4 - Runtime taken by the partition - Elapsed_Time 380.00, CPU_Time 378.00
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 369.00, CPU_Time 368.00
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_7 Slack: -235.9 TNS: 726141.6 Cell-Count: 99099 Cell-Area: 312620 
+Init-Memory: 1042.22
+       Done  - Partition: pbs_genopt_7 Slack: -35.6 TNS: 19151.0 Cell-Count: 92697 Cell-Area: 292561 
+Peak-Memory: 1394.96 Elapsed: 372
+       Partition:  pbs_genopt_7 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 14.00, CPU_Time 13.00
+       pbs_genopt_7 - PBS_Generic_Opt-Assembly - Elapsed_Time 5, CPU_Time 4.0
+       Partition:  pbs_genopt_7 - Runtime taken by the partition - Elapsed_Time 386.00, CPU_Time 384.00
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 375.00, CPU_Time 374.00
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 3.00, CPU_Time 2.00
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_5 Slack: -235.9 TNS: 716995.8 Cell-Count: 100100 Cell-Area: 315778 
+Init-Memory: 1043.22
+       Done  - Partition: pbs_genopt_5 Slack: -44.4 TNS: 2316.8 Cell-Count: 93610 Cell-Area: 295051 
+Peak-Memory: 1395.96 Elapsed: 379
+       Partition:  pbs_genopt_5 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 14.00
+       pbs_genopt_5 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 4.0
+       Partition:  pbs_genopt_5 - Runtime taken by the partition - Elapsed_Time 392.00, CPU_Time 391.00
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 373.00, CPU_Time 371.00
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 1.00
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_8 Slack: -235.9 TNS: 719189.0 Cell-Count: 100100 Cell-Area: 315778 
+Init-Memory: 1043.22
+       Done  - Partition: pbs_genopt_8 Slack: -35.6 TNS: 4510.0 Cell-Count: 93730 Cell-Area: 296025 
+Peak-Memory: 1396.65 Elapsed: 376
+       Partition:  pbs_genopt_8 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 14.00, CPU_Time 13.00
+       pbs_genopt_8 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 3.9999999999999716
+       Partition:  pbs_genopt_8 - Runtime taken by the partition - Elapsed_Time 390.00, CPU_Time 388.00
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 373.00, CPU_Time 371.00
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_6 Slack: -235.9 TNS: 719414.5 Cell-Count: 100100 Cell-Area: 315778 
+Init-Memory: 1043.22
+       Done  - Partition: pbs_genopt_6 Slack: -35.6 TNS: 4735.5 Cell-Count: 93664 Cell-Area: 295678 
+Peak-Memory: 1395.96 Elapsed: 376
+       Partition:  pbs_genopt_6 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 14.00
+       pbs_genopt_6 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_genopt_6 - Runtime taken by the partition - Elapsed_Time 389.00, CPU_Time 388.00
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 390.00, CPU_Time 389.00
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_9 Slack: -259.4 TNS: 744235.0 Cell-Count: 102102 Cell-Area: 322093 
+Init-Memory: 1047.22
+       Done  - Partition: pbs_genopt_9 Slack: -259.4 TNS: 15768.0 Cell-Count: 95436 Cell-Area: 300784 
+Peak-Memory: 1399.96 Elapsed: 394
+       Partition:  pbs_genopt_9 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 14.00, CPU_Time 14.00
+       pbs_genopt_9 - PBS_Generic_Opt-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_genopt_9 - Runtime taken by the partition - Elapsed_Time 408.00, CPU_Time 406.00
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 314.00, CPU_Time 313.00
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_2 Slack: -235.9 TNS: 604648.2 Cell-Count: 84084 Cell-Area: 265253 
+Init-Memory: 1513.61
+       Done  - Partition: pbs_genopt_2 Slack: -35.6 TNS: 4510.0 Cell-Count: 78654 Cell-Area: 248244 
+Peak-Memory: 1529.61 Elapsed: 317
+       Partition:  pbs_genopt_2 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 11.00, CPU_Time 12.00
+       pbs_genopt_2 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_genopt_2 - Runtime taken by the partition - Elapsed_Time 328.00, CPU_Time 327.00
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 316.00, CPU_Time 316.00
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_0 Slack: -235.9 TNS: 601491.2 Cell-Count: 84084 Cell-Area: 265253 
+Init-Memory: 1512.61
+       Done  - Partition: pbs_genopt_0 Slack: -35.6 TNS: 1353.0 Cell-Count: 78542 Cell-Area: 247198 
+Peak-Memory: 1528.61 Elapsed: 319
+       Partition:  pbs_genopt_0 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 11.00, CPU_Time 11.00
+       pbs_genopt_0 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_genopt_0 - Runtime taken by the partition - Elapsed_Time 330.00, CPU_Time 329.00
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 304.00, CPU_Time 304.00
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 2.00, CPU_Time 1.00
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_10 Slack: -235.9 TNS: 581926.0 Cell-Count: 81081 Cell-Area: 255780 
+Init-Memory: 1514.29
+       Done  - Partition: pbs_genopt_10 Slack: -194.7 TNS: 3264.2 Cell-Count: 75843 Cell-Area: 239059 
+Peak-Memory: 1530.30 Elapsed: 307
+       Partition:  pbs_genopt_10 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 11.00, CPU_Time 12.00
+       pbs_genopt_10 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 3.0
+       Partition:  pbs_genopt_10 - Runtime taken by the partition - Elapsed_Time 318.00, CPU_Time 318.00
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 71.00, CPU_Time 71.00
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 13.00, CPU_Time 13.00
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_genopt_11 Slack: -1837.6 TNS: 184628.1 Cell-Count: 73203 Cell-Area: 252781 
+Init-Memory: 1571.17
+       Done  - Partition: pbs_genopt_11 Slack: -35.6 TNS: 18323.2 Cell-Count: 148921 Cell-Area: 353413 
+Peak-Memory: 1724.81 Elapsed: 87
+       Partition:  pbs_genopt_11 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 22.00, CPU_Time 23.00
+       pbs_genopt_11 - PBS_Generic_Opt-Assembly - Elapsed_Time 8, CPU_Time 9.0
+       Partition:  pbs_genopt_11 - Runtime taken by the partition - Elapsed_Time 109.00, CPU_Time 109.00
+        ----------------------------------------------------------------------------
+                                  Background Servers Summary
+          Stage Name:                        PBS GENERIC
+          Servers List:                      localhost_1_5 localhost_1_2 localhost_1_0 localhost_1_1 localhost_1_4 localhost_1_3
+          Active Elapsed Times (sec):        519.79 723.76 712.17 721.86 732.93 747.28
+          CPU Times (sec):                   519.00 719.00 708.00 720.00 731.00 745.00
+          CPU/Elapsed:                       1.00 0.99 0.99 1.00 1.00 1.00
+          RawCPU Times (sec):                519.00 719.00 708.00 720.00 731.00 745.00
+          RawCPU/Elapsed:                    1.00 0.99 0.99 1.00 1.00 1.00
+          Server Index:                      1.00
+          Raw Server Index:                  1.00
+          Distribution Index:                0.87
+          Raw Distribution Index:            0.87
+          Longest Active Elapsed Time (sec): 747.28
+          Longest CPU Time (sec):            745.00
+        ----------------------------------------------------------------------------
+Assembled design in-time
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+
++-----------+-----------------------+-----+----------------------+---------------------------+
+|   Host    |        Machine        | CPU | Physical Memory (MB) | Peak Physical Memory (MB) |
++-----------+-----------------------+-----+----------------------+---------------------------+
+| localhost | cadence-server |  6  |        6343.0        |          6878.9           |
++-----------+-----------------------+-----+----------------------+---------------------------+
+
++---------------+----------------------+---------------------------+
+|    Server     | Physical Memory (MB) | Peak Physical Memory (MB) |
++---------------+----------------------+---------------------------+
+| localhost_1_4 |      593.8 [1]       |          [1] [2]          |
+| localhost_1_1 |      593.8 [1]       |          [1] [2]          |
+| localhost_1_0 |      3608.7 [3]      |        4207.0 [3]         |
+| localhost_1_2 |      599.8 [1]       |          [1] [2]          |
+| localhost_1_3 |      597.6 [1]       |          [1] [2]          |
+| localhost_1_5 |      650.1 [1]       |          [1] [2]          |
++---------------+----------------------+---------------------------+
+[1] Memory is included in parent localhost_1_0.
+[2] Peak physical memory is not available for forked background servers.
+[3] Memory of child processes is included.
+
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_5' was forked process '2676565' on this host.
+        : A super-threaded optimization is complete and a CPU server was successfully shut down.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_2' was forked process '2676559' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_1' was forked process '2676557' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_4' was forked process '2676563' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_3' was forked process '2676561' on this host.
+PBS_Generic-Post_Genopt - Elapsed_Time 946, CPU_Time 941.1385329999999
+stamp 'PBS_Generic-Post_Genopt' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) | 100.0(100.0) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Updating ST server settings
+     Generating lib_script file: /home/user/systolic_mm_run/.pbs_cadence-server_2675640/lib_script
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+Start partitioning.  Summary: MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.5G, phys peak: 6.7G}
+Start partitioning design sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0 for generic optimization.
+Total generic instances for partitioning: 1107601
+	Generic partition 0: size 104743
+	Generic partition 1: size 75843
+	Generic partition 2: size 104740
+	Generic partition 3: size 105103
+	Generic partition 4: size 105004
+	Generic partition 5: size 103834
+	Generic partition 6: size 104037
+	Generic partition 7: size 104899
+	Generic partition 8: size 75474
+	Generic partition 9: size 75003
+	Generic partition 10: size 148921
+Done partitioning.  Summary: RT {elapsed: 3s, ST: 2s}, MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.5G, phys peak: 6.7G}
+Start creating partition netlists.  Summary: MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.5G, phys peak: 6.7G}
+Done creating partition netlists.  Summary: RT {elapsed: 11s, ST: 11s}, MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.5G, phys peak: 6.7G}
+Start budgeting timing for partitions.  Summary: MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.5G, phys peak: 6.7G}
+Done budgeting timing for partitions.  Summary: RT {elapsed: 53s, ST: 61s}, MEM {curr: 4.5G, peak: 4.8G, phys curr: 4.6G, phys peak: 6.7G}
+Start deriving partition netlists.  Summary: MEM {curr: 4.5G, peak: 4.8G, phys curr: 4.6G, phys peak: 6.7G}
+The inst 'pbs_fcopt_0' is selected as pbs candidate. The instance cnt is: '104743'.
+The inst 'pbs_fcopt_1' is selected as pbs candidate. The instance cnt is: '75843'.
+The inst 'pbs_fcopt_2' is selected as pbs candidate. The instance cnt is: '104740'.
+The inst 'pbs_fcopt_3' is selected as pbs candidate. The instance cnt is: '105103'.
+The inst 'pbs_fcopt_4' is selected as pbs candidate. The instance cnt is: '105004'.
+The inst 'pbs_fcopt_5' is selected as pbs candidate. The instance cnt is: '103834'.
+The inst 'pbs_fcopt_6' is selected as pbs candidate. The instance cnt is: '104037'.
+The inst 'pbs_fcopt_7' is selected as pbs candidate. The instance cnt is: '104899'.
+The inst 'pbs_fcopt_8' is selected as pbs candidate. The instance cnt is: '75474'.
+The inst 'pbs_fcopt_9' is selected as pbs candidate. The instance cnt is: '75003'.
+The inst 'pbs_fcopt_10' is selected as pbs candidate. The instance cnt is: '148921'.
+Done deriving partition netlists.  Summary: RT {elapsed: 21s, ST: 21s}, MEM {curr: 4.5G, peak: 4.8G, phys curr: 4.7G, phys peak: 6.7G}
+Wait for super-thread servers to finish loading libraries.
+Start super thread servers forking.  Summary: MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.7G, phys peak: 6.7G}
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_6' is forked process '2678094' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_7' is forked process '2678096' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_8' is forked process '2678098' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_9' is forked process '2678100' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_10' is forked process '2678102' on this host.
+Info    : Super thread servers are launched successfully. [ST-128]
+        : 6 out of 6 super thread servers are launched. Minimum 1 active super thread server is required.
+Done super thread servers forking.  Summary: RT {elapsed: 1s, ST: 0s}, MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.7G, phys peak: 6.7G}
+        Distributing super-thread jobs: {pbs_fcopt_10 ./.pbs_cadence-server_2675640/pbs_fcopt_10.etf} {pbs_fcopt_3 ./.pbs_cadence-server_2675640/pbs_fcopt_3.etf} {pbs_fcopt_4 ./.pbs_cadence-server_2675640/pbs_fcopt_4.etf} {pbs_fcopt_7 ./.pbs_cadence-server_2675640/pbs_fcopt_7.etf} {pbs_fcopt_0 ./.pbs_cadence-server_2675640/pbs_fcopt_0.etf} {pbs_fcopt_2 ./.pbs_cadence-server_2675640/pbs_fcopt_2.etf} {pbs_fcopt_6 ./.pbs_cadence-server_2675640/pbs_fcopt_6.etf} {pbs_fcopt_5 ./.pbs_cadence-server_2675640/pbs_fcopt_5.etf} {pbs_fcopt_1 ./.pbs_cadence-server_2675640/pbs_fcopt_1.etf} {pbs_fcopt_8 ./.pbs_cadence-server_2675640/pbs_fcopt_8.etf} {pbs_fcopt_9 ./.pbs_cadence-server_2675640/pbs_fcopt_9.etf}
+          Sending 'pbs_fcopt_10 ./.pbs_cadence-server_2675640/pbs_fcopt_10.etf' to server 'localhost_1_8'...
+            Sent 'pbs_fcopt_10 ./.pbs_cadence-server_2675640/pbs_fcopt_10.etf' to server 'localhost_1_8'.
+          Sending 'pbs_fcopt_3 ./.pbs_cadence-server_2675640/pbs_fcopt_3.etf' to server 'localhost_1_7'...
+            Sent 'pbs_fcopt_3 ./.pbs_cadence-server_2675640/pbs_fcopt_3.etf' to server 'localhost_1_7'.
+          Sending 'pbs_fcopt_4 ./.pbs_cadence-server_2675640/pbs_fcopt_4.etf' to server 'localhost_1_0'...
+            Sent 'pbs_fcopt_4 ./.pbs_cadence-server_2675640/pbs_fcopt_4.etf' to server 'localhost_1_0'.
+          Sending 'pbs_fcopt_7 ./.pbs_cadence-server_2675640/pbs_fcopt_7.etf' to server 'localhost_1_10'...
+            Sent 'pbs_fcopt_7 ./.pbs_cadence-server_2675640/pbs_fcopt_7.etf' to server 'localhost_1_10'.
+          Sending 'pbs_fcopt_0 ./.pbs_cadence-server_2675640/pbs_fcopt_0.etf' to server 'localhost_1_6'...
+            Sent 'pbs_fcopt_0 ./.pbs_cadence-server_2675640/pbs_fcopt_0.etf' to server 'localhost_1_6'.
+          Sending 'pbs_fcopt_2 ./.pbs_cadence-server_2675640/pbs_fcopt_2.etf' to server 'localhost_1_9'...
+            Sent 'pbs_fcopt_2 ./.pbs_cadence-server_2675640/pbs_fcopt_2.etf' to server 'localhost_1_9'.
+          Received 'pbs_fcopt_10 ./.pbs_cadence-server_2675640/pbs_fcopt_10.etf' from server 'localhost_1_8'. (345510 ms elapsed)
+          Sending 'pbs_fcopt_6 ./.pbs_cadence-server_2675640/pbs_fcopt_6.etf' to server 'localhost_1_8'...
+            Sent 'pbs_fcopt_6 ./.pbs_cadence-server_2675640/pbs_fcopt_6.etf' to server 'localhost_1_8'.
+          Received 'pbs_fcopt_2 ./.pbs_cadence-server_2675640/pbs_fcopt_2.etf' from server 'localhost_1_9'. (431684 ms elapsed)
+          Sending 'pbs_fcopt_5 ./.pbs_cadence-server_2675640/pbs_fcopt_5.etf' to server 'localhost_1_9'...
+            Sent 'pbs_fcopt_5 ./.pbs_cadence-server_2675640/pbs_fcopt_5.etf' to server 'localhost_1_9'.
+          Received 'pbs_fcopt_4 ./.pbs_cadence-server_2675640/pbs_fcopt_4.etf' from server 'localhost_1_0'. (436654 ms elapsed)
+          Sending 'pbs_fcopt_1 ./.pbs_cadence-server_2675640/pbs_fcopt_1.etf' to server 'localhost_1_0'...
+            Sent 'pbs_fcopt_1 ./.pbs_cadence-server_2675640/pbs_fcopt_1.etf' to server 'localhost_1_0'.
+          Received 'pbs_fcopt_7 ./.pbs_cadence-server_2675640/pbs_fcopt_7.etf' from server 'localhost_1_10'. (441331 ms elapsed)
+          Sending 'pbs_fcopt_8 ./.pbs_cadence-server_2675640/pbs_fcopt_8.etf' to server 'localhost_1_10'...
+            Sent 'pbs_fcopt_8 ./.pbs_cadence-server_2675640/pbs_fcopt_8.etf' to server 'localhost_1_10'.
+          Received 'pbs_fcopt_3 ./.pbs_cadence-server_2675640/pbs_fcopt_3.etf' from server 'localhost_1_7'. (441332 ms elapsed)
+          Sending 'pbs_fcopt_9 ./.pbs_cadence-server_2675640/pbs_fcopt_9.etf' to server 'localhost_1_7'...
+            Sent 'pbs_fcopt_9 ./.pbs_cadence-server_2675640/pbs_fcopt_9.etf' to server 'localhost_1_7'.
+          Received 'pbs_fcopt_0 ./.pbs_cadence-server_2675640/pbs_fcopt_0.etf' from server 'localhost_1_6'. (442980 ms elapsed)
+          Received 'pbs_fcopt_1 ./.pbs_cadence-server_2675640/pbs_fcopt_1.etf' from server 'localhost_1_0'. (294402 ms elapsed)
+          Received 'pbs_fcopt_9 ./.pbs_cadence-server_2675640/pbs_fcopt_9.etf' from server 'localhost_1_7'. (292409 ms elapsed)
+          Received 'pbs_fcopt_8 ./.pbs_cadence-server_2675640/pbs_fcopt_8.etf' from server 'localhost_1_10'. (306576 ms elapsed)
+          Received 'pbs_fcopt_6 ./.pbs_cadence-server_2675640/pbs_fcopt_6.etf' from server 'localhost_1_8'. (404595 ms elapsed)
+          Received 'pbs_fcopt_5 ./.pbs_cadence-server_2675640/pbs_fcopt_5.etf' from server 'localhost_1_9'. (389375 ms elapsed)
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 10.00
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-First_Cond - Elapsed_Time 317.00, CPU_Time 315.84
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 48.00, CPU_Time 48.00
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_5 Slack: 48.9 TNS: 0.0 Cell-Count: 103834 Cell-Area: 327078 
+Init-Memory: 1597.37
+       Done  - Partition: pbs_fcopt_5 Slack: -158.9 TNS: 12027.4 Cell-Count: 65626 Cell-Area: 261336 
+Peak-Memory: 1613.38 Elapsed: 376
+       Partition:  pbs_fcopt_5 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 13.00
+       pbs_fcopt_5 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_fcopt_5 - Runtime taken by the partition - Elapsed_Time 389.00, CPU_Time 387.84
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 10.00
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-First_Cond - Elapsed_Time 331.00, CPU_Time 330.13
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 49.00, CPU_Time 49.00
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_6 Slack: 48.9 TNS: 0.0 Cell-Count: 104037 Cell-Area: 328570 
+Init-Memory: 1802.41
+       Done  - Partition: pbs_fcopt_6 Slack: -158.9 TNS: 12930.6 Cell-Count: 65822 Cell-Area: 262687 
+Peak-Memory: 2013.23 Elapsed: 391
+       Partition:  pbs_fcopt_6 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 13.00
+       pbs_fcopt_6 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 3.0
+       Partition:  pbs_fcopt_6 - Runtime taken by the partition - Elapsed_Time 404.00, CPU_Time 403.13
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 10.00
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-First_Cond - Elapsed_Time 357.00, CPU_Time 354.61
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 50.00, CPU_Time 50.00
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_2 Slack: 48.9 TNS: 0.0 Cell-Count: 104740 Cell-Area: 330299 
+Init-Memory: 1411.09
+       Done  - Partition: pbs_fcopt_2 Slack: -48.6 TNS: 7316.8 Cell-Count: 66192 Cell-Area: 264175 
+Peak-Memory: 1597.37 Elapsed: 418
+       Partition:  pbs_fcopt_2 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 12.00, CPU_Time 13.00
+       pbs_fcopt_2 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_fcopt_2 - Runtime taken by the partition - Elapsed_Time 430.00, CPU_Time 428.61
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 10.00
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-First_Cond - Elapsed_Time 367.00, CPU_Time 355.46
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 51.00, CPU_Time 51.00
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_0 Slack: 48.9 TNS: 0.0 Cell-Count: 104743 Cell-Area: 330040 
+Init-Memory: 1411.09
+       Done  - Partition: pbs_fcopt_0 Slack: -158.9 TNS: 10580.4 Cell-Count: 66193 Cell-Area: 263756 
+Peak-Memory: 1597.73 Elapsed: 429
+       Partition:  pbs_fcopt_0 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 13.00
+       pbs_fcopt_0 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 4.0
+       Partition:  pbs_fcopt_0 - Runtime taken by the partition - Elapsed_Time 442.00, CPU_Time 430.46
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 11.00
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-First_Cond - Elapsed_Time 366.00, CPU_Time 355.56
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 50.00, CPU_Time 50.00
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_7 Slack: 48.9 TNS: 0.0 Cell-Count: 104899 Cell-Area: 330929 
+Init-Memory: 1411.09
+       Done  - Partition: pbs_fcopt_7 Slack: -158.9 TNS: 12243.6 Cell-Count: 66349 Cell-Area: 264468 
+Peak-Memory: 1605.60 Elapsed: 427
+       Partition:  pbs_fcopt_7 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 12.00
+       pbs_fcopt_7 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 3.0
+       Partition:  pbs_fcopt_7 - Runtime taken by the partition - Elapsed_Time 440.00, CPU_Time 430.56
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 11.00
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-First_Cond - Elapsed_Time 362.00, CPU_Time 357.10
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 49.00, CPU_Time 49.00
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_4 Slack: 48.9 TNS: 0.0 Cell-Count: 105004 Cell-Area: 331687 
+Init-Memory: 1459.11
+       Done  - Partition: pbs_fcopt_4 Slack: -158.9 TNS: 12957.6 Cell-Count: 66443 Cell-Area: 265168 
+Peak-Memory: 1597.25 Elapsed: 423
+       Partition:  pbs_fcopt_4 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 12.00, CPU_Time 13.00
+       pbs_fcopt_4 - PBS_Generic_Opt-Assembly - Elapsed_Time 4, CPU_Time 4.0
+       Partition:  pbs_fcopt_4 - Runtime taken by the partition - Elapsed_Time 435.00, CPU_Time 432.10
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 10.00, CPU_Time 10.00
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-First_Cond - Elapsed_Time 366.00, CPU_Time 359.41
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 48.00, CPU_Time 48.00
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_3 Slack: 48.9 TNS: 0.0 Cell-Count: 105103 Cell-Area: 332207 
+Init-Memory: 1411.09
+       Done  - Partition: pbs_fcopt_3 Slack: -158.9 TNS: 12388.8 Cell-Count: 66541 Cell-Area: 265555 
+Peak-Memory: 1600.41 Elapsed: 425
+       Partition:  pbs_fcopt_3 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 13.00, CPU_Time 13.00
+       pbs_fcopt_3 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 4.0
+       Partition:  pbs_fcopt_3 - Runtime taken by the partition - Elapsed_Time 438.00, CPU_Time 431.41
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 2.00, CPU_Time 2.00
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 14.00, CPU_Time 14.00
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-First_Cond - Elapsed_Time 315.00, CPU_Time 313.96
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 4.00, CPU_Time 4.00
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_10 Slack: 48.9 TNS: 0.0 Cell-Count: 148921 Cell-Area: 353413 
+Init-Memory: 1453.39
+       Done  - Partition: pbs_fcopt_10 Slack: 48.9 TNS: 0.0 Cell-Count: 30114 Cell-Area: 194809 
+Peak-Memory: 2013.23 Elapsed: 335
+       Partition:  pbs_fcopt_10 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 10.00, CPU_Time 9.00
+       pbs_fcopt_10 - PBS_Generic_Opt-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_fcopt_10 - Runtime taken by the partition - Elapsed_Time 345.00, CPU_Time 342.96
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 7.00, CPU_Time 8.00
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-First_Cond - Elapsed_Time 242.00, CPU_Time 243.55
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 35.00, CPU_Time 35.00
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_1 Slack: 52.8 TNS: 0.0 Cell-Count: 75843 Cell-Area: 239059 
+Init-Memory: 1597.25
+       Done  - Partition: pbs_fcopt_1 Slack: -158.9 TNS: 9689.4 Cell-Count: 47965 Cell-Area: 190944 
+Peak-Memory: 1613.26 Elapsed: 285
+       Partition:  pbs_fcopt_1 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 9.00, CPU_Time 9.00
+       pbs_fcopt_1 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 2.0
+       Partition:  pbs_fcopt_1 - Runtime taken by the partition - Elapsed_Time 294.00, CPU_Time 295.55
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 7.00, CPU_Time 8.00
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-First_Cond - Elapsed_Time 252.00, CPU_Time 240.66
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 37.00, CPU_Time 37.00
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_8 Slack: 227.6 TNS: 0.0 Cell-Count: 75474 Cell-Area: 236825 
+Init-Memory: 1605.60
+       Done  - Partition: pbs_fcopt_8 Slack: -48.6 TNS: 5191.2 Cell-Count: 47605 Cell-Area: 189143 
+Peak-Memory: 1621.61 Elapsed: 297
+       Partition:  pbs_fcopt_8 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 9.00, CPU_Time 9.00
+       pbs_fcopt_8 - PBS_Generic_Opt-Assembly - Elapsed_Time 3, CPU_Time 3.0
+       Partition:  pbs_fcopt_8 - Runtime taken by the partition - Elapsed_Time 306.00, CPU_Time 295.66
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Generic - Elapsed_Time 7.00, CPU_Time 7.00
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-First_Cond - Elapsed_Time 239.00, CPU_Time 240.71
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Prop_Const - Elapsed_Time 36.00, CPU_Time 36.00
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Gobble - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Report - Elapsed_Time 0.00, CPU_Time 0.00
+       Start - Partition: pbs_fcopt_9 Slack: 52.8 TNS: 0.0 Cell-Count: 75003 Cell-Area: 236593 
+Init-Memory: 1600.41
+       Done  - Partition: pbs_fcopt_9 Slack: -48.6 TNS: 5658.8 Cell-Count: 47460 Cell-Area: 188991 
+Peak-Memory: 1616.42 Elapsed: 283
+       Partition:  pbs_fcopt_9 - PBS_Generic_Opt-Distributed_Write_DB - Elapsed_Time 9.00, CPU_Time 9.00
+       pbs_fcopt_9 - PBS_Generic_Opt-Assembly - Elapsed_Time 2, CPU_Time 2.0
+       Partition:  pbs_fcopt_9 - Runtime taken by the partition - Elapsed_Time 292.00, CPU_Time 293.71
+        ----------------------------------------------------------------------------
+                                  Background Servers Summary
+          Stage Name:                        fcopt
+          Servers List:                      localhost_1_8 localhost_1_7 localhost_1_0 localhost_1_10 localhost_1_6 localhost_1_9
+          Active Elapsed Times (sec):        750.11 733.74 731.05 747.91 442.98 821.06
+          CPU Times (sec):                   748.09 727.12 728.65 728.21 431.46 818.44
+          CPU/Elapsed:                       1.00 0.99 1.00 0.97 0.97 1.00
+          RawCPU Times (sec):                782.00 749.00 751.00 754.00 434.00 869.00
+          RawCPU/Elapsed:                    1.04 1.02 1.03 1.01 0.98 1.06
+          Server Index:                      0.99
+          Raw Server Index:                  1.03
+          Distribution Index:                0.82
+          Raw Distribution Index:            0.84
+          Longest Active Elapsed Time (sec): 821.06
+          Longest CPU Time (sec):            818.44
+        ----------------------------------------------------------------------------
+Assembled design in-time
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+
++-----------+-----------------------+-----+----------------------+---------------------------+
+|   Host    |        Machine        | CPU | Physical Memory (MB) | Peak Physical Memory (MB) |
++-----------+-----------------------+-----+----------------------+---------------------------+
+| localhost | cadence-server |  6  |        5062.1        |          6878.9           |
++-----------+-----------------------+-----+----------------------+---------------------------+
+
++----------------+----------------------+---------------------------+
+|     Server     | Physical Memory (MB) | Peak Physical Memory (MB) |
++----------------+----------------------+---------------------------+
+| localhost_1_9  |      412.6 [1]       |          [1] [2]          |
+| localhost_1_8  |      441.0 [1]       |          [1] [2]          |
+| localhost_1_0  |      2360.1 [3]      |        4207.0 [3]         |
+| localhost_1_7  |      356.8 [1]       |          [1] [2]          |
+| localhost_1_6  |      386.1 [1]       |          [1] [2]          |
+| localhost_1_10 |      362.4 [1]       |          [1] [2]          |
++----------------+----------------------+---------------------------+
+[1] Memory is included in parent localhost_1_0.
+[2] Peak physical memory is not available for forked background servers.
+[3] Memory of child processes is included.
+
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_8' was forked process '2678098' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_7' was forked process '2678096' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_10' was forked process '2678102' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_6' was forked process '2678094' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_9' was forked process '2678100' on this host.
+PBS_Generic_Opt-Post - Elapsed_Time 2195, CPU_Time 2190.193248
+stamp 'PBS_Generic_Opt-Post' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  43.0( 43.1) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  57.0( 56.9) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+        Computing net loads.
+PBS_Generic-Postgen HBO Optimizations - Elapsed_Time 16, CPU_Time 16.0
+stamp 'PBS_Generic-Postgen HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  42.7( 42.8) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  56.6( 56.5) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.7(  0.7) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+##>====================================== Cadence Confidential (Generic-Logical) ======================================
+##>ST Summary (12 partitions in total):
+##>--------------------------------------------------------------------------------------------------------------------
+##>PARTITION                9         5         8         6         7         4         3         1         0         2
+##>--------------------------------------------------------------------------------------------------------------------
+##>PRE_WNS               -259      -235      -235      -235      -235      -235      -235      -235      -235      -235
+##>PRE_TNS             744235    716995    719189    719414    726141    682419    657588    626350    601491    604648
+##>PRE_CNT             102102    100100    100100    100100     99099     95095     92092     87087     84084     84084
+##>PRE_PORT_CNT          3586      3482      3582      3586      3628      3450      3204      3158      2934      3046
+##>PRE_AREA            322093    315778    315778    315778    312620    299989    290515    274727    265253    265253
+##>PRE_LEAK_PWR          7670      7519      7519      7519      7444      7143      6918      6542      6316      6316
+##>PRE_EX_DEL_CNT        3586      3482      3582      3586      3628      3450      3204      3158      2934      3046
+##>--------------------------------------------------------------------------------------------------------------------
+##>POST_WNS              -259       -44       -35       -35       -35       -35       -35       -35       -35       -35
+##>POST_TNS             15768      2316      4510      4735     19151      4735      1548      4735      1353      4510
+##>POST_CNT             95436     93610     93730     93664     92697     89126     85922     81456     78542     78654
+##>POST_PORT_CNT         3586      3482      3582      3586      3628      3450      3204      3158      2934      3046
+##>POST_AREA           300784    295051    296025    295678    292561    281657    269955    257073    247198    248244
+##>POST_LEAK_PWR         7351      7204      7244      7239      7164      6889      6578      6295      6034      6079
+##>POST_EX_DEL_CNT       3586      3482      3582      3586      3628      3450      3204      3158      2934      3046
+##>--------------------------------------------------------------------------------------------------------------------
+##>R:Read DB                1         1         1         1         1         1         1         1         1         1
+##>R:Mux Opto               5         5         5         5         5         5         4         4         4         4
+##>R:Generic              384       369       367       367       363       358       346       326       311       309
+##>R:Retime                 0         0         0         0         0         0         0         0         0         0
+##>R:Clk Gate               0         0         0         0         0         0         0         0         0         0
+##>R:Const Prop             2         3         2         2         2         2         2         1         2         2
+##>R:Gobble                 1         0         0         0         0         0         0         1         0         0
+##>R:Set Targets            0         0         0         0         0         0         0         0         0         0
+##>R:Write DB              14        13        14        13        14        13        12        11        11        11
+##>R:Misc                   0         0         0         0         0         0         0         0         0         0
+##>Total Elapsed          408       392       390       389       386       380       366       345       330       328
+##>====================================================================================================================
+##>====================================== Cadence Confidential (Generic-Logical) ======================================
+##>ST Summary (11 partitions in total):
+##>--------------------------------------------------------------------------------------------------------------------
+##>PARTITION                0         7         3         4         2         6         5        10         8         1
+##>--------------------------------------------------------------------------------------------------------------------
+##>PRE_WNS                 48        48        48        48        48        48        48        48       227        52
+##>PRE_TNS                  0         0         0         0         0         0         0         0         0         0
+##>PRE_CNT             104743    104899    105103    105004    104740    104037    103834    148921     75474     75843
+##>PRE_PORT_CNT          3954      3968      4002      4018      4026      3986      3872     34955      2774      2846
+##>PRE_AREA            330040    330929    332207    331687    330299    328570    327078    353413    236825    239059
+##>PRE_LEAK_PWR          8070      8089      8124      8116      8094      8041      7991      6960      5781      5834
+##>PRE_EX_DEL_CNT        3954      3968      4002      4018      4026      3986      3872     34955      2774      2846
+##>--------------------------------------------------------------------------------------------------------------------
+##>POST_WNS              -158      -158      -158      -158       -48      -158      -158        48       -48      -158
+##>POST_TNS             10580     12243     12388     12957      7316     12930     12027         0      5191      9689
+##>POST_CNT             66193     66349     66541     66443     66192     65822     65626     30114     47605     47965
+##>POST_PORT_CNT         3954      3968      4002      4018      4026      3986      3872     34955      2774      2846
+##>POST_AREA           263756    264468    265555    265168    264175    262687    261336    194809    189143    190944
+##>POST_LEAK_PWR         6144      6152      6176      6175      6176      6120      6077      3738      4401      4429
+##>POST_EX_DEL_CNT       3954      3968      4002      4018      4026      3986      3872     34955      2774      2846
+##>--------------------------------------------------------------------------------------------------------------------
+##>F:Read DB                1         1         1         1         1         1         1         2         1         1
+##>F:Mux Opto               0         0         0         0         0         0         0         0         0         0
+##>F:Generic               10        10        10        10        10        10        10        14         7         7
+##>F:Retime                 0         0         0         0         0         0         0         0         0         0
+##>F:Clk Gate               0         0         0         0         0         0         0         0         0         0
+##>F:Const Prop            51        50        48        49        50        49        48         4        37        35
+##>F:Gobble                 0         0         0         1         0         0         0         0         0         0
+##>F:Set Targets          367       366       366       362       357       331       317       315       252       242
+##>F:Write DB              13        13        13        12        12        13        13        10         9         9
+##>F:Misc                   0         0         0         0         0         0         0         0         0         0
+##>Total Elapsed          442       440       438       435       430       404       389       345       306       294
+##>====================================================================================================================
+##>Main Thread Summary:
+##>----------------------------------------------------------------------------------------
+##>STEP                           Elapsed       WNS       TNS     Insts      Area    Memory
+##>----------------------------------------------------------------------------------------
+##>G:Initial                           27         -         -   1098227   3486350      1978
+##>G:Setup                             12         -         -         -         -      4925
+##>G:Launch ST                         13         -         -         -         -      4925
+##>G:Design Partition                   4         -         -         -         -      4925
+##>G:Create Partition Netlists         23         -         -         -         -      4925
+##>G:Init Power                         0         -         -         -         -      4925
+##>G:Budgeting                         70         -         -         -         -      4925
+##>G:Derenv-DB                         39         -         -         -         -      4925
+##>G:Debug Outputs                      0         -         -         -         -         -
+##>G:ST loading                         1         -         -         -         -      4925
+##>G:Distributed                     1569         -         -         -         -      4925
+##>G:Timer                             43         -         -         -         -      4925
+##>G:Assembly                          86         -         -         -         -      4925
+##>G:DFT                               15         -         -         -         -      4925
+##>G:Const Prop                        16         -         -    636310   2611037      3404
+##>G:Misc                             316
+##>----------------------------------------------------------------------------------------
+##>Total Elapsed                     2234
+##>========================================================================================
+Info    : Done synthesizing. [SYNTH-2]
+        : Done synthesizing 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' to generic gates.
+        Computing net loads.
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_gen
+@file(syn.tcl) 72: syn_map
+##Generic Timing Info for library domain: _default_ typical gate delay: 120.8 ps std_slew: 19.0 ps std_load: 2.2 fF
+Current PLE settings:
+
+Aspect ratio        : 1.000
+Shrink factor       : 1.000
+Scale of res/length : 1.000
+Scale of cap/length : 1.000
+Net derating factor : 1.000
+Thermal factor      : 1.000
+Via Resistance      : 6.600 ohm (from qrc_tech_file)
+Site size           : 1.910 um (from lef [tech+cell])
+
+                                   Capacitance  
+  Layer                             / Length         Data source:
+Name        Direction Utilization  (pF/micron)       qrc_tech_file
+------------------------------------------------
+Metal1          H         0.00        0.000333  
+Metal2          V         1.00        0.000312  
+Metal3          H         1.00        0.000306  
+Metal4          V         1.00        0.000311  
+Metal5          H         1.00        0.000311  
+Metal6          V         1.00        0.000311  
+Metal7          H         1.00        0.000313  
+Metal8          V         1.00        0.000306  
+Metal9          H         1.00        0.000407  
+Metal10         V         1.00        0.000417  
+Metal11         H         1.00        0.000408  
+
+                                    Resistance   
+  Layer                              / Length         Data source:
+Name        Direction Utilization  (ohm/micron)       qrc_tech_file
+-------------------------------------------------
+Metal1          H         0.00         1.226667  
+Metal2          V         1.00         1.006667  
+Metal3          H         1.00         1.006667  
+Metal4          V         1.00         1.006667  
+Metal5          H         1.00         1.006667  
+Metal6          V         1.00         1.006667  
+Metal7          H         1.00         1.006667  
+Metal8          V         1.00         0.356667  
+Metal9          H         1.00         0.059444  
+Metal10         V         1.00         0.059444  
+Metal11         H         1.00         0.007778  
+
+                                        Area     
+  Layer                               / Length        Data source:
+Name        Direction Utilization     (micron)        lef_library
+-------------------------------------------------
+M1              H         0.00         0.060000  
+M2              V         1.00         0.080000  
+M3              H         1.00         0.080000  
+M4              V         1.00         0.080000  
+M5              H         1.00         0.080000  
+M6              V         1.00         0.080000  
+M7              H         1.00         0.080000  
+M8              V         1.00         0.080000  
+M9              H         1.00         0.080000  
+M10             V         1.00         0.220000  
+M11             H         1.00         0.220000  
+
+Info    : Mapping. [SYNTH-4]
+        : Mapping 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' using 'high' effort.
+Mapper: Libraries have:
+	domain _default_: 324 combo usable cells and 126 sequential usable cells
+Configuring mapper costing (none)
+TNS Restructuring config: no_value at stage: map applied.
+PBS_TechMap-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  42.1( 42.2) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  55.9( 55.7) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.7(  0.7) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   1.3(  1.3) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+        Computing net loads.
+PBS_TechMap-Premap HBO Optimizations - Elapsed_Time 15, CPU_Time 15.0
+stamp 'PBS_TechMap-Premap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  41.8( 41.9) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  55.5( 55.4) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.7(  0.7) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   1.3(  1.3) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:27(00:39:24) |  00:00:15(00:00:15) |   0.7(  0.7) |    6:07:53 (Oct23) |   3.40 GB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Info    : The given (sub)design is already uniquified. [TUI-296]
+        : design:sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0.
+        : Try running the 'edit_netlist uniquify' command on the parent hierarchy of this (sub)design, if there exists any.
+Info    : Enabling Partition Based Synthesis. [PBS-1]
+        : Starting distributed mapping.
+Updating ST server settings
+     Generating lib_script file: /home/user/systolic_mm_run/.pbs_cadence-server_2675640/lib_script
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+Start partitioning.  Summary: MEM {curr: 3.2G, peak: 4.8G, phys curr: 3.3G, phys peak: 6.7G}
+Design 'sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0' is partitioned using gs_apart partitioner
+Start timing analysis.  Summary: MEM {curr: 3.2G, peak: 4.8G, phys curr: 3.3G, phys peak: 6.7G}
+Done timing analysis.  Summary: RT {elapsed: 15s, ST: 18s}, MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.4G, phys peak: 6.7G}
+Start partitioning design sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0
+Gathering design stats...
+design has 636310 leaf instances and 1024 data path operators
+Partition size: 100000 and number of partitions 7
+Partition Number 0, number of instances 90734, tns 0
+Partition Number 1, number of instances 90734, tns 0
+Partition Number 2, number of instances 90726, tns 0
+Partition Number 3, number of instances 93616, tns 2674
+Partition Number 4, number of instances 90158, tns 0
+Partition Number 5, number of instances 90175, tns 0
+Partition Number 6, number of instances 90167, tns 0
+Partition measurements: total insts: 636310, number of partitions: 7, max size: 93616, min size: 90158
+Partition measurements take CPU time 0.10 secs
+Done partitioning.  Summary: RT {elapsed: 22s, ST: 25s}, MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.4G, phys peak: 6.7G}
+Start creating partition netlists.  Summary: MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.4G, phys peak: 6.7G}
+Done creating partition netlists.  Summary: RT {elapsed: 8s, ST: 8s}, MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.4G, phys peak: 6.7G}
+Start budgeting timing for partitions.  Summary: MEM {curr: 3.3G, peak: 4.8G, phys curr: 3.4G, phys peak: 6.7G}
+Done budgeting timing for partitions.  Summary: RT {elapsed: 51s, ST: 62s}, MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.1G, phys peak: 6.7G}
+Start deriving partition netlists.  Summary: MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.1G, phys peak: 6.7G}
+The inst 'pbs_map_4' is selected as pbs candidate. The instance cnt is: '93616'.
+The inst 'pbs_map_1' is selected as pbs candidate. The instance cnt is: '90734'.
+The inst 'pbs_map_2' is selected as pbs candidate. The instance cnt is: '90734'.
+The inst 'pbs_map_3' is selected as pbs candidate. The instance cnt is: '90726'.
+The inst 'pbs_map_5' is selected as pbs candidate. The instance cnt is: '90158'.
+The inst 'pbs_map_6' is selected as pbs candidate. The instance cnt is: '90175'.
+The inst 'pbs_map_7' is selected as pbs candidate. The instance cnt is: '90167'.
+Done deriving partition netlists.  Summary: RT {elapsed: 17s, ST: 18s}, MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.1G, phys peak: 6.7G}
+Wait for super-thread servers to finish loading libraries.
+Start super thread servers forking.  Summary: MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.1G, phys peak: 6.7G}
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_11' is forked process '2700168' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_12' is forked process '2700170' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_13' is forked process '2700172' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_14' is forked process '2700174' on this host.
+Info    : Connection established with super-threading server. [ST-110]
+        : The server 'localhost_1_15' is forked process '2700176' on this host.
+Info    : Super thread servers are launched successfully. [ST-128]
+        : 6 out of 6 super thread servers are launched. Minimum 1 active super thread server is required.
+Done super thread servers forking.  Summary: RT {elapsed: 1s, ST: 0s}, MEM {curr: 3.8G, peak: 4.8G, phys curr: 4.1G, phys peak: 6.7G}
+        Distributing super-thread jobs: {pbs_map_4 ./.pbs_cadence-server_2675640/pbs_map_4.etf} {pbs_map_1 ./.pbs_cadence-server_2675640/pbs_map_1.etf} {pbs_map_2 ./.pbs_cadence-server_2675640/pbs_map_2.etf} {pbs_map_3 ./.pbs_cadence-server_2675640/pbs_map_3.etf} {pbs_map_6 ./.pbs_cadence-server_2675640/pbs_map_6.etf} {pbs_map_7 ./.pbs_cadence-server_2675640/pbs_map_7.etf} {pbs_map_5 ./.pbs_cadence-server_2675640/pbs_map_5.etf}
+          Sending 'pbs_map_4 ./.pbs_cadence-server_2675640/pbs_map_4.etf' to server 'localhost_1_14'...
+            Sent 'pbs_map_4 ./.pbs_cadence-server_2675640/pbs_map_4.etf' to server 'localhost_1_14'.
+          Sending 'pbs_map_1 ./.pbs_cadence-server_2675640/pbs_map_1.etf' to server 'localhost_1_0'...
+            Sent 'pbs_map_1 ./.pbs_cadence-server_2675640/pbs_map_1.etf' to server 'localhost_1_0'.
+          Sending 'pbs_map_2 ./.pbs_cadence-server_2675640/pbs_map_2.etf' to server 'localhost_1_15'...
+            Sent 'pbs_map_2 ./.pbs_cadence-server_2675640/pbs_map_2.etf' to server 'localhost_1_15'.
+          Sending 'pbs_map_3 ./.pbs_cadence-server_2675640/pbs_map_3.etf' to server 'localhost_1_12'...
+            Sent 'pbs_map_3 ./.pbs_cadence-server_2675640/pbs_map_3.etf' to server 'localhost_1_12'.
+          Sending 'pbs_map_6 ./.pbs_cadence-server_2675640/pbs_map_6.etf' to server 'localhost_1_13'...
+            Sent 'pbs_map_6 ./.pbs_cadence-server_2675640/pbs_map_6.etf' to server 'localhost_1_13'.
+          Sending 'pbs_map_7 ./.pbs_cadence-server_2675640/pbs_map_7.etf' to server 'localhost_1_11'...
+            Sent 'pbs_map_7 ./.pbs_cadence-server_2675640/pbs_map_7.etf' to server 'localhost_1_11'.
+          Received 'pbs_map_7 ./.pbs_cadence-server_2675640/pbs_map_7.etf' from server 'localhost_1_11'. (1703516 ms elapsed)
+          Sending 'pbs_map_5 ./.pbs_cadence-server_2675640/pbs_map_5.etf' to server 'localhost_1_11'...
+            Sent 'pbs_map_5 ./.pbs_cadence-server_2675640/pbs_map_5.etf' to server 'localhost_1_11'.
+          Received 'pbs_map_3 ./.pbs_cadence-server_2675640/pbs_map_3.etf' from server 'localhost_1_12'. (1751247 ms elapsed)
+          Received 'pbs_map_1 ./.pbs_cadence-server_2675640/pbs_map_1.etf' from server 'localhost_1_0'. (1779136 ms elapsed)
+          Received 'pbs_map_6 ./.pbs_cadence-server_2675640/pbs_map_6.etf' from server 'localhost_1_13'. (1783068 ms elapsed)
+          Received 'pbs_map_2 ./.pbs_cadence-server_2675640/pbs_map_2.etf' from server 'localhost_1_15'. (1801195 ms elapsed)
+          Received 'pbs_map_4 ./.pbs_cadence-server_2675640/pbs_map_4.etf' from server 'localhost_1_14'. (2382271 ms elapsed)
+          Received 'pbs_map_5 ./.pbs_cadence-server_2675640/pbs_map_5.etf' from server 'localhost_1_11'. (1028822 ms elapsed)
+       Partition:  pbs_map_5 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_5 - PBS_Map-Distributed_Map - Elapsed_Time 1014.00, CPU_Time 1018.06
+       Partition:  pbs_map_5 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_5:  Partitioning - Elapsed_Time 8.45, CPU_Time 8.42 
+       Partition: pbs_map_5:  Constant-Propagation - Elapsed_Time 1.81, CPU_Time 1.81 
+       Partition: pbs_map_5:  Logic Structuring - Elapsed_Time 819.91, CPU_Time 977.69 
+       Partition: pbs_map_5:  Virtual Mapping - Elapsed_Time 420.98, CPU_Time 659.50 
+       Partition: pbs_map_5:  Technology Mapping - Elapsed_Time 883.75, CPU_Time 1201.60 
+       Partition: pbs_map_5:  Core Map - Elapsed_Time 244.81, CPU_Time 247.68 
+       Partition: pbs_map_5:  Global Incremental - Elapsed_Time 262.56, CPU_Time 252.30 
+       Partition: pbs_map_5:  Mapper - Elapsed_Time 37.03, CPU_Time 36.90 
+       Start - Partition: pbs_map_5 Slack: 5.4 TNS: 0.0 Cell-Count: 90158 Cell-Area: 359334  
+Init-Memory: 1709.84
+       Done  - Partition: pbs_map_5 Slack: -81.3 TNS: 236961.0 Cell-Count: 76308 Cell-Area: 292214  
+Peak-Memory: 1785.46 Elapsed: 1015
+       Partition:  pbs_map_5 - PBS_Map-Distributed_Report - Elapsed_Time 8.00, CPU_Time 9.00
+       Partition:  pbs_map_5 - PBS_Map-Distributed_Write_DB - Elapsed_Time 5.00, CPU_Time 5.00
+       pbs_map_5 - PBS_Map-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_map_5 - Runtime taken by the partition - Elapsed_Time 1028.00, CPU_Time 1033.06
+       Partition:  pbs_map_7 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_7 - PBS_Map-Distributed_Map - Elapsed_Time 1688.00, CPU_Time 1665.94
+       Partition:  pbs_map_7 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_7:  Partitioning - Elapsed_Time 4.40, CPU_Time 4.38 
+       Partition: pbs_map_7:  Constant-Propagation - Elapsed_Time 0.92, CPU_Time 0.92 
+       Partition: pbs_map_7:  Logic Structuring - Elapsed_Time 488.01, CPU_Time 482.75 
+       Partition: pbs_map_7:  Virtual Mapping - Elapsed_Time 304.54, CPU_Time 322.13 
+       Partition: pbs_map_7:  Technology Mapping - Elapsed_Time 594.23, CPU_Time 593.18 
+       Partition: pbs_map_7:  Core Map - Elapsed_Time 127.79, CPU_Time 124.98 
+       Partition: pbs_map_7:  Global Incremental - Elapsed_Time 137.07, CPU_Time 126.33 
+       Partition: pbs_map_7:  Mapper - Elapsed_Time 19.01, CPU_Time 18.94 
+       Start - Partition: pbs_map_7 Slack: 5.4 TNS: 0.0 Cell-Count: 90167 Cell-Area: 359427  
+Init-Memory: 1467.18
+       Done  - Partition: pbs_map_7 Slack: -73.3 TNS: 233640.0 Cell-Count: 76469 Cell-Area: 292425  
+Peak-Memory: 1743.87 Elapsed: 1689
+       Partition:  pbs_map_7 - PBS_Map-Distributed_Report - Elapsed_Time 8.00, CPU_Time 9.00
+       Partition:  pbs_map_7 - PBS_Map-Distributed_Write_DB - Elapsed_Time 5.00, CPU_Time 5.00
+       pbs_map_7 - PBS_Map-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_map_7 - Runtime taken by the partition - Elapsed_Time 1702.00, CPU_Time 1680.94
+       Partition:  pbs_map_6 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_6 - PBS_Map-Distributed_Map - Elapsed_Time 1766.00, CPU_Time 1725.49
+       Partition:  pbs_map_6 - PBS_Map-Distributed_TNS - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition: pbs_map_6:  Partitioning - Elapsed_Time 4.42, CPU_Time 4.40 
+       Partition: pbs_map_6:  Constant-Propagation - Elapsed_Time 0.92, CPU_Time 0.92 
+       Partition: pbs_map_6:  Logic Structuring - Elapsed_Time 511.32, CPU_Time 505.59 
+       Partition: pbs_map_6:  Virtual Mapping - Elapsed_Time 316.18, CPU_Time 325.58 
+       Partition: pbs_map_6:  Technology Mapping - Elapsed_Time 605.66, CPU_Time 604.98 
+       Partition: pbs_map_6:  Core Map - Elapsed_Time 157.07, CPU_Time 126.73 
+       Partition: pbs_map_6:  Global Incremental - Elapsed_Time 138.41, CPU_Time 137.51 
+       Partition: pbs_map_6:  Mapper - Elapsed_Time 20.72, CPU_Time 20.64 
+       Start - Partition: pbs_map_6 Slack: 5.4 TNS: 0.0 Cell-Count: 90175 Cell-Area: 359502  
+Init-Memory: 1467.18
+       Done  - Partition: pbs_map_6 Slack: -75.2 TNS: 222947.8 Cell-Count: 76529 Cell-Area: 293462  
+Peak-Memory: 1742.69 Elapsed: 1768
+       Partition:  pbs_map_6 - PBS_Map-Distributed_Report - Elapsed_Time 8.00, CPU_Time 10.00
+       Partition:  pbs_map_6 - PBS_Map-Distributed_Write_DB - Elapsed_Time 6.00, CPU_Time 5.00
+       pbs_map_6 - PBS_Map-Assembly - Elapsed_Time 4, CPU_Time 5.0
+       Partition:  pbs_map_6 - Runtime taken by the partition - Elapsed_Time 1782.00, CPU_Time 1742.49
+       Partition:  pbs_map_3 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_3 - PBS_Map-Distributed_Map - Elapsed_Time 1735.00, CPU_Time 1708.85
+       Partition:  pbs_map_3 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_3:  Partitioning - Elapsed_Time 4.43, CPU_Time 4.41 
+       Partition: pbs_map_3:  Constant-Propagation - Elapsed_Time 0.92, CPU_Time 0.92 
+       Partition: pbs_map_3:  Logic Structuring - Elapsed_Time 505.08, CPU_Time 499.75 
+       Partition: pbs_map_3:  Virtual Mapping - Elapsed_Time 312.51, CPU_Time 327.45 
+       Partition: pbs_map_3:  Technology Mapping - Elapsed_Time 607.03, CPU_Time 606.59 
+       Partition: pbs_map_3:  Core Map - Elapsed_Time 140.11, CPU_Time 126.67 
+       Partition: pbs_map_3:  Global Incremental - Elapsed_Time 134.03, CPU_Time 129.88 
+       Partition: pbs_map_3:  Mapper - Elapsed_Time 19.12, CPU_Time 19.05 
+       Start - Partition: pbs_map_3 Slack: 5.4 TNS: 0.0 Cell-Count: 90726 Cell-Area: 361513  
+Init-Memory: 1467.18
+       Done  - Partition: pbs_map_3 Slack: -76.3 TNS: 237807.6 Cell-Count: 76539 Cell-Area: 293223  
+Peak-Memory: 1747.70 Elapsed: 1737
+       Partition:  pbs_map_3 - PBS_Map-Distributed_Report - Elapsed_Time 8.00, CPU_Time 10.00
+       Partition:  pbs_map_3 - PBS_Map-Distributed_Write_DB - Elapsed_Time 6.00, CPU_Time 5.00
+       pbs_map_3 - PBS_Map-Assembly - Elapsed_Time 5, CPU_Time 4.0
+       Partition:  pbs_map_3 - Runtime taken by the partition - Elapsed_Time 1750.00, CPU_Time 1724.85
+       Partition:  pbs_map_2 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_2 - PBS_Map-Distributed_Map - Elapsed_Time 1785.00, CPU_Time 1727.23
+       Partition:  pbs_map_2 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_2:  Partitioning - Elapsed_Time 4.39, CPU_Time 4.38 
+       Partition: pbs_map_2:  Constant-Propagation - Elapsed_Time 0.93, CPU_Time 0.93 
+       Partition: pbs_map_2:  Logic Structuring - Elapsed_Time 496.37, CPU_Time 491.03 
+       Partition: pbs_map_2:  Virtual Mapping - Elapsed_Time 326.94, CPU_Time 333.87 
+       Partition: pbs_map_2:  Technology Mapping - Elapsed_Time 613.15, CPU_Time 612.16 
+       Partition: pbs_map_2:  Core Map - Elapsed_Time 175.11, CPU_Time 127.27 
+       Partition: pbs_map_2:  Global Incremental - Elapsed_Time 135.61, CPU_Time 134.63 
+       Partition: pbs_map_2:  Mapper - Elapsed_Time 19.65, CPU_Time 19.58 
+       Start - Partition: pbs_map_2 Slack: 5.4 TNS: 0.0 Cell-Count: 90734 Cell-Area: 361588  
+Init-Memory: 1467.18
+       Done  - Partition: pbs_map_2 Slack: -90.3 TNS: 237898.6 Cell-Count: 76646 Cell-Area: 292648  
+Peak-Memory: 1744.88 Elapsed: 1786
+       Partition:  pbs_map_2 - PBS_Map-Distributed_Report - Elapsed_Time 8.00, CPU_Time 10.00
+       Partition:  pbs_map_2 - PBS_Map-Distributed_Write_DB - Elapsed_Time 6.00, CPU_Time 5.00
+       pbs_map_2 - PBS_Map-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_map_2 - Runtime taken by the partition - Elapsed_Time 1800.00, CPU_Time 1743.23
+       Partition:  pbs_map_1 - PBS_Map-Distributed_Read_DB - Elapsed_Time 1.00, CPU_Time 1.00
+       Partition:  pbs_map_1 - PBS_Map-Distributed_Map - Elapsed_Time 1762.00, CPU_Time 1736.31
+       Partition:  pbs_map_1 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_1:  Partitioning - Elapsed_Time 4.42, CPU_Time 4.41 
+       Partition: pbs_map_1:  Constant-Propagation - Elapsed_Time 0.93, CPU_Time 0.92 
+       Partition: pbs_map_1:  Logic Structuring - Elapsed_Time 514.53, CPU_Time 509.48 
+       Partition: pbs_map_1:  Virtual Mapping - Elapsed_Time 313.71, CPU_Time 330.74 
+       Partition: pbs_map_1:  Technology Mapping - Elapsed_Time 616.84, CPU_Time 616.15 
+       Partition: pbs_map_1:  Core Map - Elapsed_Time 145.20, CPU_Time 128.44 
+       Partition: pbs_map_1:  Global Incremental - Elapsed_Time 135.02, CPU_Time 133.45 
+       Partition: pbs_map_1:  Mapper - Elapsed_Time 19.75, CPU_Time 19.69 
+       Start - Partition: pbs_map_1 Slack: 5.4 TNS: 0.0 Cell-Count: 90734 Cell-Area: 361588  
+Init-Memory: 1515.20
+       Done  - Partition: pbs_map_1 Slack: -77.8 TNS: 240247.2 Cell-Count: 76574 Cell-Area: 293132  
+Peak-Memory: 1723.24 Elapsed: 1764
+       Partition:  pbs_map_1 - PBS_Map-Distributed_Report - Elapsed_Time 9.00, CPU_Time 10.00
+       Partition:  pbs_map_1 - PBS_Map-Distributed_Write_DB - Elapsed_Time 6.00, CPU_Time 5.00
+       pbs_map_1 - PBS_Map-Assembly - Elapsed_Time 5, CPU_Time 5.0
+       Partition:  pbs_map_1 - Runtime taken by the partition - Elapsed_Time 1778.00, CPU_Time 1752.31
+       Partition:  pbs_map_4 - PBS_Map-Distributed_Read_DB - Elapsed_Time 2.00, CPU_Time 3.00
+       Partition:  pbs_map_4 - PBS_Map-Distributed_Map - Elapsed_Time 2360.00, CPU_Time 2350.95
+       Partition:  pbs_map_4 - PBS_Map-Distributed_TNS - Elapsed_Time 0.00, CPU_Time 0.00
+       Partition: pbs_map_4:  Partitioning - Elapsed_Time 7.06, CPU_Time 7.03 
+       Partition: pbs_map_4:  Constant-Propagation - Elapsed_Time 1.44, CPU_Time 1.43 
+       Partition: pbs_map_4:  Logic Structuring - Elapsed_Time 870.56, CPU_Time 893.29 
+       Partition: pbs_map_4:  Virtual Mapping - Elapsed_Time 351.86, CPU_Time 408.76 
+       Partition: pbs_map_4:  Technology Mapping - Elapsed_Time 690.98, CPU_Time 776.88 
+       Partition: pbs_map_4:  Core Map - Elapsed_Time 204.24, CPU_Time 206.48 
+       Partition: pbs_map_4:  Global Incremental - Elapsed_Time 191.02, CPU_Time 191.40 
+       Partition: pbs_map_4:  Mapper - Elapsed_Time 27.77, CPU_Time 27.68 
+       Start - Partition: pbs_map_4 Slack: -110.0 TNS: 2679.6 Cell-Count: 93616 Cell-Area: 448080  
+Init-Memory: 1480.25
+       Done  - Partition: pbs_map_4 Slack: -151.8 TNS: 270668.7 Cell-Count: 83593 Cell-Area: 318422  
+Peak-Memory: 2201.05 Elapsed: 2363
+       Partition:  pbs_map_4 - PBS_Map-Distributed_Report - Elapsed_Time 11.00, CPU_Time 12.00
+       Partition:  pbs_map_4 - PBS_Map-Distributed_Write_DB - Elapsed_Time 7.00, CPU_Time 7.00
+       pbs_map_4 - PBS_Map-Assembly - Elapsed_Time 9, CPU_Time 9.0
+       Partition:  pbs_map_4 - Runtime taken by the partition - Elapsed_Time 2380.00, CPU_Time 2372.95
+        ----------------------------------------------------------------------------
+                                  Background Servers Summary
+          Stage Name:                        PBS MAPPER
+          Servers List:                      localhost_1_14 localhost_1_0 localhost_1_15 localhost_1_12 localhost_1_13 localhost_1_11
+          Active Elapsed Times (sec):        2382.27 1779.14 1801.19 1751.25 1783.07 2732.34
+          CPU Times (sec):                   2374.95 1754.31 1744.23 1725.85 1743.49 2717.00
+          CPU/Elapsed:                       1.00 0.99 0.97 0.99 0.98 0.99
+          RawCPU Times (sec):                2552.00 1774.00 1754.00 1744.00 1756.00 3442.00
+          RawCPU/Elapsed:                    1.07 1.00 0.97 1.00 0.98 1.26
+          Server Index:                      0.99
+          Raw Server Index:                  1.06
+          Distribution Index:                0.74
+          Raw Distribution Index:            0.78
+          Longest Active Elapsed Time (sec): 2732.34
+          Longest CPU Time (sec):            2717.00
+        ----------------------------------------------------------------------------
+Assembled design in-time
+
+State Retention Synthesis Status
+================================
+
+Category                        Flops   Percentage
+--------------------------------------------------
+Total instances                 92960        100.0
+Excluded from State Retention   92960        100.0
+    - Will not convert          92960        100.0
+      - Preserved                   0          0.0
+      - Power intent excluded   92960        100.0
+    - Could not convert             0          0.0
+      - Scan type                   0          0.0
+      - No suitable cell            0          0.0
+State Retention instances           0          0.0
+--------------------------------------------------
+
+Warning : Genus synthesis should be run with a minimum of 8 threads. This will impact run time. [PBS-2]
+        : Synthesis is currently being run with 6 number of threads.
+
++-----------+-----------------------+-----+----------------------+---------------------------+
+|   Host    |        Machine        | CPU | Physical Memory (MB) | Peak Physical Memory (MB) |
++-----------+-----------------------+-----+----------------------+---------------------------+
+| localhost | cadence-server |  6  |        7023.6        |          7564.0           |
++-----------+-----------------------+-----+----------------------+---------------------------+
+
++----------------+----------------------+---------------------------+
+|     Server     | Physical Memory (MB) | Peak Physical Memory (MB) |
++----------------+----------------------+---------------------------+
+| localhost_1_11 |      919.7 [1]       |          [1] [2]          |
+| localhost_1_0  |      4097.5 [3]      |        4656.6 [3]         |
+| localhost_1_14 |      756.0 [1]       |          [1] [2]          |
+| localhost_1_12 |      658.6 [1]       |          [1] [2]          |
+| localhost_1_15 |      547.8 [1]       |          [1] [2]          |
+| localhost_1_13 |      563.6 [1]       |          [1] [2]          |
++----------------+----------------------+---------------------------+
+[1] Memory is included in parent localhost_1_0.
+[2] Peak physical memory is not available for forked background servers.
+[3] Memory of child processes is included.
+
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_14' was forked process '2700174' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_15' was forked process '2700176' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_12' was forked process '2700170' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_13' was forked process '2700172' on this host.
+Info    : A super-threading server has been shut down normally. [ST-112]
+        : The server 'localhost_1_11' was forked process '2700168' on this host.
+INFO: skipping constant propagation
+PBS_Techmap-Global Mapping - Elapsed_Time 2893, CPU_Time 2888.8587889999967
+stamp 'PBS_Techmap-Global Mapping' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  18.3( 18.4) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  24.3( 24.3) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.3(  0.3) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   0.6(  0.6) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:27(00:39:24) |  00:00:15(00:00:15) |   0.3(  0.3) |    6:07:53 (Oct23) |   3.40 GB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:27:36(01:27:37) |  00:48:08(00:48:13) |  56.2( 56.2) |    6:56:06 (Oct23) |   3.94 GB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Warning : Command 'commit_power_intent' cannot proceed as there is no power intent loaded. [CPI-506]
+        : Command 'commit_power_intent' requires a valid power_intent to be loaded.
+Info    : Wrote formal verification information. [CFM-5]
+        : Wrote 'results_cadence/genus/base/N32_P2.70/fv/fv_map.fv.json' for netlist 'results_cadence/genus/base/N32_P2.70/fv/fv_map.v.gz'.
+Info    : Wrote dofile. [CFM-1]
+        : Dofile is 'results_cadence/genus/base/N32_P2.70/fv/rtl_to_fv_map.do'.
+        : Alias mapping flow is enabled.
+        Computing net loads.
+PBS_TechMap-Datapath Postmap Operations - Elapsed_Time 129, CPU_Time 132.77465500000017
+stamp 'PBS_TechMap-Datapath Postmap Operations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  17.8( 17.9) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  23.7( 23.7) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.3(  0.3) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   0.6(  0.6) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:27(00:39:24) |  00:00:15(00:00:15) |   0.3(  0.3) |    6:07:53 (Oct23) |   3.40 GB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:27:36(01:27:37) |  00:48:08(00:48:13) |  54.8( 54.8) |    6:56:06 (Oct23) |   3.94 GB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:29:49(01:29:46) |  00:02:12(00:02:09) |   2.5(  2.4) |    6:58:15 (Oct23) |   3.86 GB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_TechMap-Postmap HBO Optimizations - Elapsed_Time 11, CPU_Time 14.23167999999987
+stamp 'PBS_TechMap-Postmap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  17.8( 17.9) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  23.6( 23.6) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.3(  0.3) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   0.6(  0.6) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:27(00:39:24) |  00:00:15(00:00:15) |   0.3(  0.3) |    6:07:53 (Oct23) |   3.40 GB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:27:36(01:27:37) |  00:48:08(00:48:13) |  54.6( 54.7) |    6:56:06 (Oct23) |   3.94 GB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:29:49(01:29:46) |  00:02:12(00:02:09) |   2.5(  2.4) |    6:58:15 (Oct23) |   3.86 GB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:30:03(01:29:57) |  00:00:14(00:00:11) |   0.3(  0.2) |    6:58:26 (Oct23) |   3.86 GB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+ Doing ConstProp on design:sa_top_N32_DP_RST1_OUT_PIPE0_MAC_PIPE0 ... 
+
+Time taken by ConstProp Step: 00:00:20
+PBS_TechMap-Postmap Clock Gating - Elapsed_Time 26, CPU_Time 26.0
+stamp 'PBS_TechMap-Postmap Clock Gating' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:01:56(00:01:48) |  00:00:00(00:00:00) |   0.0(  0.0) |    5:30:17 (Oct23) |   1.94 GB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:17:37(00:17:34) |  00:15:41(00:15:46) |  17.7( 17.8) |    5:46:03 (Oct23) |   3.54 GB | PBS_Generic-Post_Genopt
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:26(00:38:23) |  00:20:49(00:20:49) |  23.5( 23.5) |    6:06:52 (Oct23) |   3.58 GB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:38:42(00:38:39) |  00:00:16(00:00:16) |   0.3(  0.3) |    6:07:08 (Oct23) |   3.40 GB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:12(00:39:09) |  00:00:30(00:00:30) |   0.6(  0.6) |    6:07:38 (Oct23) |   3.39 GB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:39:27(00:39:24) |  00:00:15(00:00:15) |   0.3(  0.3) |    6:07:53 (Oct23) |   3.40 GB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:27:36(01:27:37) |  00:48:08(00:48:13) |  54.4( 54.4) |    6:56:06 (Oct23) |   3.94 GB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:29:49(01:29:46) |  00:02:12(00:02:09) |   2.5(  2.4) |    6:58:15 (Oct23) |   3.86 GB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:30:03(01:29:57) |  00:00:14(00:00:11) |   0.3(  0.2) |    6:58:26 (Oct23) |   3.86 GB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 01:30:29(01:30:23) |  00:00:26(00:00:26) |   0.5(  0.5) |    6:58:52 (Oct23) |   3.81 GB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 6 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+-------------------------------------------------------------------------------
+ hi_fo_buf               2775839     -578 -34092651     15269
+            Worst cost_group: clk, WNS: -578.5
+            Path: g_r[5].g_c[30].u_pe/f_out_reg/CK -->
+                    g_r[5].g_c[31].u_pe/res_reg[31]/SI
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       hi_fo_buf        22  (       22 /       22 )  2.38
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_delay              2775839     -578 -34092651     15269
+            Worst cost_group: clk, WNS: -578.5
+            Path: g_r[5].g_c[30].u_pe/f_out_reg/CK -->
+                    g_r[5].g_c[31].u_pe/res_reg[31]/SI
+ incr_delay              2787793      -70  -1715045         0
+            Worst cost_group: clk, WNS: -70.5
+            Path: g_r[2].g_c[13].u_pe/a_out_reg[7]/CK -->
+                    g_r[2].g_c[14].u_pe/acc_reg[25]/SI
+ incr_delay              2802604      -47  -1061158         0
+            Worst cost_group: clk, WNS: -47.0
+            Path: g_r[4].g_c[30].u_pe/a_out_reg[7]/CK -->
+                    g_r[4].g_c[31].u_pe/res_reg[24]/SI
+ incr_delay              2818157      -32   -713030         0
+            Worst cost_group: clk, WNS: -32.7
+            Path: g_r[29].g_c[3].u_pe/b_out_reg[5]/CK -->
+                    g_r[30].g_c[3].u_pe/acc_reg[25]/SI

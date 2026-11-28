@@ -1,0 +1,177 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[08:25:32.023457] Configured Lic search path (21.01-s002): <port>@<license-server>
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: -no_gui -batch -files scripts/genus/power.tcl -log /home/user/systolic_mm_run/results_cadence/power/macp_iso_N8/genus_power_slow 
+Date:    Fri Oct 23 08:25:32 2026
+Host:    cadence-server (x86_64 w/Linux 4.18.0-305.el8.x86_64) (24cores*24cpus*1physical cpu*Intel(R) Xeon(R) Gold 5220R CPU @ 2.20GHz 36608KB) (76008900KB)
+PID:     2828987
+OS:      Red Hat Enterprise Linux release 8.4 (Ootpa)
+
+
+[08:25:32.412475] Periodic Lic check successful
+[08:25:32.412480] Feature usage summary:
+[08:25:32.412481] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (11 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source scripts/genus/power.tcl
+#@ Begin verbose source ./scripts/genus/power.tcl
+@file(power.tcl) 16: proc envd ...
+@file(power.tcl) 18: set NETLIST $::env(NETLIST)
+@file(power.tcl) 19: set TOP     $::env(TOP)
+@file(power.tcl) 20: set PER     $::env(CLK_PERIOD)
+@file(power.tcl) 21: set VCD     $::env(VCD)
+@file(power.tcl) 22: set LIB     [envd LIB typical]
+@file(power.tcl) 23: set OUTDIR  $::env(OUTDIR)
+@file(power.tcl) 24: set ROOT    [pwd]
+@file(power.tcl) 25: file mkdir $OUTDIR
+@file(power.tcl) 27: set PDK /home/install/FOUNDRY/digital/45nm/dig
+@file(power.tcl) 28: set_db init_lib_search_path [list $PDK/lib $PDK/lef]
+  Setting attribute of root '/': 'init_lib_search_path' = /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef
+@file(power.tcl) 29: set_db library     [list $LIB.lib]
+
+Threads Configured:3
+
+  Message Summary for Library slow.lib:
+  *************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.080000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX2'.
+        : Specify a valid area value for the libcell.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHX2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X6'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO22X1'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-43'.
+  Setting attribute of root '/': 'library' = slow.lib
+@file(power.tcl) 30: set_db lef_library [list $PDK/lef/gsclib045_tech.lef $PDK/lef/gsclib045_macro.lef]
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+  Library has 324 usable logic and 126 usable sequential lib-cells.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFNSRX4 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ANTENNA cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFSX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+  Setting attribute of root '/': 'lef_library' = /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_tech.lef /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_macro.lef
+@file(power.tcl) 31: set_db qrc_tech_file $PDK/qx/qrcTechFile
+
+  According to qrc_tech_file, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc. [PHYS-12]
+        : The variant range (0.06, 2.7) of 'WIDTH' for layers 'Metal2' and 'Metal11' is too large.
+        : Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M2' in lef is '0.08', minimum width of layer 'Metal2' in technology file is '0.06'.
+        : Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH) of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M3' in lef is '0.08', minimum width of layer 'Metal3' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M4' in lef is '0.08', minimum width of layer 'Metal4' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M5' in lef is '0.08', minimum width of layer 'Metal5' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M6' in lef is '0.08', minimum width of layer 'Metal6' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M7' in lef is '0.08', minimum width of layer 'Metal7' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M8' in lef is '0.08', minimum width of layer 'Metal8' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M9' in lef is '0.08', minimum width of layer 'Metal9' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M10' in lef is '0.22', minimum width of layer 'Metal10' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M11' in lef is '0.22', minimum width of layer 'Metal11' in technology file is '2.7'.
+  Setting attribute of root '/': 'qrc_tech_file' = /home/install/FOUNDRY/digital/45nm/dig/qx/qrcTechFile
+@file(power.tcl) 32: set_db interconnect_mode ple
+  Setting attribute of root '/': 'interconnect_mode' = ple
+@file(power.tcl) 34: read_netlist $NETLIST
+Warning : Cannot open file. [VLOGPT-650]
+        : File 'results_cadence/genus/macp/N8_P3.00/sa_top_netlist.v'.
+        : The specified file could not be opened.  Check the value of the init_hdl_search_path attribute.
+Checking for analog nets...
+Check completed for analog nets.
+@file(power.tcl) 35: set_top_module $TOP
+@file(power.tcl) 36: set ::env(CLK_PERIOD) $PER
+@file(power.tcl) 37: read_sdc $ROOT/constraints/sa_top.sdc
+#@ End verbose source ./scripts/genus/power.tcl
+Design not exist for read_sdc
+Encountered problems processing file: scripts/genus/power.tcl
+
+Lic Summary:
+[08:25:46.013050] Cdslmd servers: cadence_server
+[08:25:46.013066] Feature usage summary:
+[08:25:46.013067] Genus_Synthesis
+

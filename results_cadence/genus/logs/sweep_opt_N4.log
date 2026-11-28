@@ -1,0 +1,6 @@
+[sweep opt N=4] P=2.05 ns  WNS=0.0 ps  area=46851.928428249994
+[sweep opt N=4] P=1.80 ns  WNS=-16.6 ps  area=71397.32618775
+[sweep opt N=4] P=1.90 ns  WNS=0.0 ps  area=58947.6710035
+[sweep opt N=4] P=1.85 ns  WNS=-7.5 ps  area=64598.991112749994
+N=4 best_period_ns=1.90 wns_ns=0.0000 fmax_mhz=526.3 dir=results_cadence/genus/opt/N4_P1.90
+

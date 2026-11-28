@@ -1,0 +1,9 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+8,3.00,0.1,152759.07398675,31484,6028,1,1,0,0,results_cadence/genus/opipe/N8_P3.00
+8,3.00,0.1,152759.07398675,31484,6028,1,1,0,0,results_cadence/genus/opipe/N8_P3.00
+8,2.70,0.1,174374.654007,34994,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.70
+8,2.40,0.0,265869.5915655,56665,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.40
+8,2.15,-268.6,304593.221157,64205,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.15
+8,2.25,-72.5,315021.66800425,65873,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.25
+8,2.30,-35.5,301999.346156,62916,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.30
+8,2.35,-0.2,275924.907938,57246,6028,1,1,0,0,results_cadence/genus/opipe/N8_P2.35

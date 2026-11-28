@@ -1,0 +1,37 @@
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     6.85882e-06  6.53194e-02  4.24600e-02  1.07786e-01 100.00%
+slow     Subtotal     5.18317e-06  5.29785e-02  3.36507e-02  8.66344e-02 100.00%
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     1.63398e-05  1.47136e-01  1.17372e-01  2.64524e-01 100.00%
+slow     Subtotal     1.27828e-05  1.19293e-01  9.22524e-02  2.11559e-01 100.00%
+base_N8: 3 PASS lines, 2 'no non-equivalent'
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     6.82206e-06  6.53105e-02  4.14737e-02  1.06791e-01 100.00%
+slow     Subtotal     5.14476e-06  5.29527e-02  3.28697e-02  8.58275e-02 100.00%
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     1.52761e-05  1.37908e-01  1.07384e-01  2.45307e-01 100.00%
+slow     Subtotal     1.19529e-05  1.11849e-01  8.44782e-02  1.96339e-01 100.00%
+opipe_N8: 3 PASS lines, 2 'no non-equivalent'
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     6.37771e-06  5.78447e-02  4.38253e-02  1.01676e-01 100.00%
+slow     Subtotal     4.87286e-06  4.67737e-02  3.47058e-02  8.14844e-02 100.00%
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     1.47905e-05  1.35076e-01  1.07928e-01  2.43018e-01 100.00%
+slow     Subtotal     1.16372e-05  1.09409e-01  8.47975e-02  1.94218e-01 100.00%
+rst0_N8: 3 PASS lines, 2 'no non-equivalent'
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     6.17103e-06  5.06125e-02  4.00098e-02  9.06285e-02 100.01%
+slow     Subtotal     4.69741e-06  4.10224e-02  3.16898e-02  7.27168e-02 100.00%
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     1.60628e-05  1.41772e-01  1.29675e-01  2.71463e-01 100.00%
+slow     Subtotal     1.25567e-05  1.14820e-01  1.01990e-01  2.16823e-01 100.01%
+cg_N8: 3 PASS lines, 2 'no non-equivalent'
+POWER workload done: 1044 cycles at K=64, 16 tiles
+grep: results_cadence/genus/macp/N8_P3.00/sa_top_netlist.v: No such file or directory
+grep: /home/user/systolic_mm_run/results_cadence/power/macp_iso_N8/power_typical.rpt: No such file or directory
+grep: /home/user/systolic_mm_run/results_cadence/power/macp_iso_N8/power_slow.rpt: No such file or directory
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     1.52637e-05  1.69152e-01  1.26091e-01  2.95258e-01 100.00%
+slow     Subtotal     1.19692e-05  1.37225e-01  9.93367e-02  2.36573e-01 100.00%
+macp_N8: 3 PASS lines, 2 'no non-equivalent'
+BATCH-DONE

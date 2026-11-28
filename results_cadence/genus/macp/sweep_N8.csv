@@ -1,0 +1,4 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+8,2.00,-31.8,315130.74889325,68312,6816,1,0,1,0,results_cadence/genus/macp/N8_P2.00
+8,2.10,0.0,231124.9626795,49933,6816,1,0,1,0,results_cadence/genus/macp/N8_P2.10
+8,2.05,0.0,265106.362446,56675,6816,1,0,1,0,results_cadence/genus/macp/N8_P2.05

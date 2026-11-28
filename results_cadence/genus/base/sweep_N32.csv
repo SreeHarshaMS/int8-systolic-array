@@ -1,0 +1,2 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+32,3.00,0.0,2442134.0276415,482807,92960,1,0,0,0,results_cadence/genus/base/N32_P3.00

@@ -1,0 +1,1 @@
+N=16 best_period_ns=2.50 wns_ns=0.0000 fmax_mhz=400.0 dir=results_cadence/genus/base/N16_P2.50

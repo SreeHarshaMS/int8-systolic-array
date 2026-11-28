@@ -1,0 +1,6 @@
+[sweep opt N=8] P=2.05 ns  WNS=0.0 ps  area=186192.3892935
+[sweep opt N=8] P=1.80 ns  WNS=-78.8 ps  area=264485.66910925
+[sweep opt N=8] P=1.90 ns  WNS=0.0 ps  area=231352.54403274998
+[sweep opt N=8] P=1.85 ns  WNS=-50.6 ps  area=248752.5304085
+N=8 best_period_ns=1.90 wns_ns=0.0000 fmax_mhz=526.3 dir=results_cadence/genus/opt/N8_P1.90
+

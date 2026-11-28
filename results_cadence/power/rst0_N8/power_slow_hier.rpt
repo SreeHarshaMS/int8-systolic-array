@@ -1,0 +1,71 @@
+Power Unit: W
+PDB Frame : /stim#0/frame#0
+-----------------------------------------------------------------------------------------------------------------------------
+Cells Pct_cells     Leakage    Internal   Switching       Total Lvl Instance                                                 
+-----------------------------------------------------------------------------------------------------------------------------
+53283   100.00% 1.16372e-05 1.09409e-01 8.47975e-02 1.94218e-01   0 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0                   
+  903     1.69% 1.99763e-07 1.83313e-03 1.50081e-03 3.33414e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[0].u_pe
+  893     1.68% 2.00643e-07 1.84326e-03 1.48657e-03 3.33003e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[4].u_pe
+  883     1.66% 1.98007e-07 1.82981e-03 1.47874e-03 3.30874e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[1].u_pe
+  853     1.60% 1.96717e-07 1.83181e-03 1.45665e-03 3.28865e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[6].u_pe
+  881     1.65% 1.94244e-07 1.81849e-03 1.46511e-03 3.28380e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[4].u_pe
+  897     1.68% 1.94450e-07 1.81243e-03 1.46230e-03 3.27492e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[5].u_pe
+  853     1.60% 1.93542e-07 1.82559e-03 1.43240e-03 3.25818e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[1].u_pe
+  876     1.64% 1.95532e-07 1.79260e-03 1.46483e-03 3.25763e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[1].u_pe
+  875     1.64% 1.97986e-07 1.78822e-03 1.46203e-03 3.25044e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[5].u_pe
+  879     1.65% 1.92630e-07 1.79467e-03 1.45494e-03 3.24980e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[4].u_pe
+  881     1.65% 1.90634e-07 1.79060e-03 1.45338e-03 3.24418e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[5].u_pe
+  885     1.66% 1.89062e-07 1.78264e-03 1.46096e-03 3.24379e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[3].u_pe
+  851     1.60% 1.89555e-07 1.79462e-03 1.44386e-03 3.23867e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[3].u_pe
+  851     1.60% 1.91948e-07 1.79386e-03 1.42247e-03 3.21652e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[1].u_pe
+  849     1.59% 1.86064e-07 1.76599e-03 1.41420e-03 3.18037e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[2].u_pe
+  823     1.54% 1.83950e-07 1.74946e-03 1.39426e-03 3.14390e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[1].u_pe
+  839     1.57% 1.81195e-07 1.73075e-03 1.41204e-03 3.14297e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[4].u_pe
+  831     1.56% 1.83213e-07 1.74285e-03 1.39266e-03 3.13569e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[3].u_pe
+  843     1.58% 1.84874e-07 1.72458e-03 1.40075e-03 3.12551e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[6].u_pe
+  820     1.54% 1.82649e-07 1.73418e-03 1.38329e-03 3.11764e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[1].u_pe
+  811     1.52% 1.80380e-07 1.74016e-03 1.37015e-03 3.11049e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[6].u_pe
+  831     1.56% 1.83654e-07 1.72506e-03 1.38162e-03 3.10687e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[3].u_pe
+  806     1.51% 1.81395e-07 1.72476e-03 1.37268e-03 3.09763e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[2].u_pe
+  799     1.50% 1.81526e-07 1.72120e-03 1.37114e-03 3.09252e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[6].u_pe
+  844     1.58% 1.90369e-07 1.74047e-03 1.34705e-03 3.08770e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[6].u_pe
+  816     1.53% 1.77596e-07 1.71141e-03 1.37273e-03 3.08432e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[4].u_pe
+  813     1.53% 1.79328e-07 1.71491e-03 1.36617e-03 3.08126e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[2].u_pe
+  805     1.51% 1.76667e-07 1.70538e-03 1.36728e-03 3.07283e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[1].u_pe
+  797     1.50% 1.77751e-07 1.71629e-03 1.35345e-03 3.06992e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[1].u_pe
+  794     1.49% 1.81281e-07 1.71172e-03 1.35403e-03 3.06593e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[3].u_pe
+  791     1.48% 1.81114e-07 1.70230e-03 1.35776e-03 3.06024e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[5].u_pe
+  820     1.54% 1.78066e-07 1.69026e-03 1.36454e-03 3.05498e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[2].u_pe
+  799     1.50% 1.79424e-07 1.70485e-03 1.34225e-03 3.04727e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[5].u_pe
+  801     1.50% 1.76536e-07 1.68566e-03 1.34678e-03 3.03262e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[5].u_pe
+  800     1.50% 1.75090e-07 1.68078e-03 1.34124e-03 3.02219e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[4].u_pe
+  770     1.45% 1.73840e-07 1.68689e-03 1.33192e-03 3.01899e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[6].u_pe
+  793     1.49% 1.74371e-07 1.68535e-03 1.32613e-03 3.01165e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[2].u_pe
+  800     1.50% 1.74384e-07 1.66167e-03 1.34085e-03 3.00270e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[4].u_pe
+  787     1.48% 1.76037e-07 1.68014e-03 1.31954e-03 2.99986e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[6].u_pe
+  759     1.42% 1.70573e-07 1.67150e-03 1.31796e-03 2.98963e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[6].u_pe
+  767     1.44% 1.71655e-07 1.67125e-03 1.31180e-03 2.98322e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[5].u_pe
+  817     1.53% 1.85238e-07 1.65575e-03 1.28679e-03 2.94273e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[5].u_pe
+  762     1.43% 1.71287e-07 1.63665e-03 1.27817e-03 2.91499e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[3].u_pe
+  771     1.45% 1.68978e-07 1.61995e-03 1.27581e-03 2.89593e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[3].u_pe
+  755     1.42% 1.68266e-07 1.61189e-03 1.27939e-03 2.89145e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[2].u_pe
+  737     1.38% 1.63865e-07 1.61150e-03 1.25259e-03 2.86425e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[0].u_pe
+  758     1.42% 1.65537e-07 1.60650e-03 1.25270e-03 2.85937e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[2].u_pe
+  737     1.38% 1.61214e-07 1.59240e-03 1.23779e-03 2.83035e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[2].u_pe
+  759     1.42% 1.67780e-07 1.57489e-03 1.21279e-03 2.78785e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[4].u_pe
+  756     1.42% 1.58458e-07 1.52031e-03 1.22730e-03 2.74777e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[7].u_pe
+  757     1.42% 1.54304e-07 1.48859e-03 1.23400e-03 2.72274e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[1].g_c[7].u_pe
+  746     1.40% 1.52182e-07 1.46854e-03 1.21939e-03 2.68808e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[7].u_pe
+  735     1.38% 1.53380e-07 1.49080e-03 1.19315e-03 2.68410e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[7].u_pe
+  719     1.35% 1.60343e-07 1.52082e-03 1.15332e-03 2.67430e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[3].u_pe
+  710     1.33% 1.59728e-07 1.51764e-03 1.15083e-03 2.66864e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[0].u_pe
+  743     1.39% 1.52091e-07 1.46779e-03 1.19794e-03 2.66588e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[7].u_pe
+  716     1.34% 1.47929e-07 1.41775e-03 1.14845e-03 2.56635e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[7].u_pe
+  703     1.32% 1.43486e-07 1.40483e-03 1.13932e-03 2.54429e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[2].g_c[7].u_pe
+  802     1.51% 1.83841e-07 1.46839e-03 1.05772e-03 2.52629e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[6].g_c[0].u_pe
+  853     1.60% 1.83020e-07 1.42768e-03 1.08197e-03 2.50983e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[7].g_c[0].u_pe
+  773     1.45% 1.74953e-07 1.42832e-03 1.01852e-03 2.44701e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[5].g_c[0].u_pe
+  762     1.43% 1.70851e-07 1.42269e-03 1.01020e-03 2.43306e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[4].g_c[0].u_pe
+  736     1.38% 1.63741e-07 1.41385e-03 1.00020e-03 2.41421e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[3].g_c[0].u_pe
+  691     1.30% 1.41921e-07 1.29785e-03 1.00827e-03 2.30626e-03   1 /sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE0/g_r[0].g_c[7].u_pe
+-----------------------------------------------------------------------------------------------------------------------------

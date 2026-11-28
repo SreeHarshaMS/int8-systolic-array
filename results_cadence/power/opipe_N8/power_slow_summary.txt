@@ -1,0 +1,1 @@
+LIB=slow PER=2.40 WNS=0.0 VCD=/home/user/systolic_mm_run/results_cadence/power/opipe_N8/sa_power.vcd

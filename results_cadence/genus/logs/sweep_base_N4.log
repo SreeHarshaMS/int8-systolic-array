@@ -1,0 +1,8 @@
+[sweep base N=4] P=3.00 ns  WNS=0.6 ps  area=38143.21410625
+[sweep base N=4] P=2.70 ns  WNS=0.1 ps  area=42892.6154325
+[sweep base N=4] P=2.40 ns  WNS=0.0 ps  area=62051.6155455
+[sweep base N=4] P=2.15 ns  WNS=-111.0 ps  area=94227.3350745
+[sweep base N=4] P=2.25 ns  WNS=-15.5 ps  area=89012.42473249999
+[sweep base N=4] P=2.30 ns  WNS=0.0 ps  area=80802.25920649999
+N=4 best_period_ns=2.30 wns_ns=0.0000 fmax_mhz=434.8 dir=results_cadence/genus/base/N4_P2.30
+

@@ -1,0 +1,60 @@
+Power Unit: W
+PDB Frame : /stim#0/frame#0
+-----------------------------------------------------------------------------------------------------------------------------------------------
+Cells Pct_cells     Leakage    Internal   Switching       Total Lvl Instance                                                                   
+-----------------------------------------------------------------------------------------------------------------------------------------------
+14108   100.00% 3.44891e-06 3.72341e-02 3.28004e-02 7.00380e-02   0 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1                                     
+  876     6.21% 2.19448e-07 2.34723e-03 2.11098e-03 4.45843e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[1].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[1].u_pe/RC_CG_HIER_INST8 
+  876     6.21% 2.19111e-07 2.33571e-03 2.09635e-03 4.43228e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[2].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[2].u_pe/RC_CG_HIER_INST11
+  867     6.15% 2.15969e-07 2.31370e-03 2.06524e-03 4.37916e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[1].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[1].u_pe/RC_CG_HIER_INST20
+  850     6.02% 2.12824e-07 2.30243e-03 2.05384e-03 4.35648e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[1].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[1].u_pe/RC_CG_HIER_INST32
+  867     6.15% 2.15573e-07 2.29986e-03 2.04897e-03 4.34904e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[2].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[2].u_pe/RC_CG_HIER_INST23
+  850     6.02% 2.12824e-07 2.29330e-03 2.04214e-03 4.33566e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[2].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[2].u_pe/RC_CG_HIER_INST35
+  867     6.15% 2.15690e-07 2.27702e-03 2.02851e-03 4.30574e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[0].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[0].u_pe/RC_CG_HIER_INST17
+  840     5.95% 2.08454e-07 2.26974e-03 2.03243e-03 4.30238e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[0].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[0].u_pe/RC_CG_HIER_INST5 
+  847     6.00% 2.06908e-07 2.26130e-03 2.02733e-03 4.28884e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[1].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[1].u_pe/RC_CG_HIER_INST43
+  866     6.14% 2.05917e-07 2.20232e-03 2.01562e-03 4.21814e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[3].u_pe                  
+    1     0.01% 2.78167e-10 1.04796e-05 1.43828e-05 2.48627e-05   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[3].u_pe/RC_CG_HIER_INST38
+    1     0.01% 2.78167e-10 3.34331e-06 2.18274e-07 3.56187e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[3].u_pe/RC_CG_HIER_INST37
+  845     5.99% 2.01649e-07 2.16099e-03 1.97569e-03 4.13687e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[3].u_pe                  
+    1     0.01% 2.78167e-10 1.04796e-05 1.43828e-05 2.48627e-05   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[3].u_pe/RC_CG_HIER_INST26
+    1     0.01% 2.78167e-10 3.34332e-06 2.18274e-07 3.56187e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[1].g_c[3].u_pe/RC_CG_HIER_INST25
+  828     5.87% 1.99695e-07 2.16953e-03 1.92665e-03 4.09638e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[2].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[2].u_pe/RC_CG_HIER_INST46
+  817     5.79% 1.94469e-07 2.12751e-03 1.92802e-03 4.05572e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[3].u_pe                  
+    1     0.01% 2.78167e-10 1.04796e-05 1.43828e-05 2.48627e-05   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[3].u_pe/RC_CG_HIER_INST14
+    1     0.01% 2.78167e-10 3.34332e-06 2.18274e-07 3.56187e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[0].g_c[3].u_pe/RC_CG_HIER_INST13
+  811     5.75% 1.95703e-07 2.09975e-03 1.92751e-03 4.02745e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[3].u_pe                  
+    1     0.01% 2.78167e-10 1.04796e-05 1.43828e-05 2.48627e-05   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[3].u_pe/RC_CG_HIER_INST50
+    1     0.01% 2.78167e-10 3.34331e-06 2.18274e-07 3.56186e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[3].u_pe/RC_CG_HIER_INST49
+  807     5.72% 1.94517e-07 2.05389e-03 1.79297e-03 3.84706e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[0].u_pe                  
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[2].g_c[0].u_pe/RC_CG_HIER_INST29
+  813     5.76% 1.96933e-07 1.99679e-03 1.80745e-03 3.80444e-03   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[0].u_pe                  
+    1     0.01% 2.78167e-10 7.14430e-06 5.55165e-06 1.26962e-05   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[0].u_pe/RC_CG_HIER_INST42
+    1     0.01% 2.78167e-10 3.34542e-06 2.21184e-07 3.56688e-06   2 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/g_r[3].g_c[0].u_pe/RC_CG_HIER_INST40
+    1     0.01% 2.78167e-10 1.05165e-05 3.59570e-05 4.64737e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST             
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92701e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_HIER_INST0                    
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11089        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11090        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11092        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11093        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11095        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11096        
+    1     0.01% 2.78167e-10 1.05042e-05 2.87656e-05 3.92700e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11087        
+    1     0.01% 2.78167e-10 1.04981e-05 2.51699e-05 3.56682e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11091        
+    1     0.01% 2.78167e-10 1.04981e-05 2.51699e-05 3.56682e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11094        
+    1     0.01% 2.78167e-10 1.04981e-05 2.51699e-05 3.56682e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11097        
+    1     0.01% 2.78167e-10 1.04981e-05 2.51699e-05 3.56682e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11098        
+    1     0.01% 2.78167e-10 1.04981e-05 2.51699e-05 3.56682e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11099        
+    1     0.01% 2.78167e-10 1.04919e-05 2.15742e-05 3.20663e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11100        
+    1     0.01% 2.78167e-10 1.04919e-05 2.15742e-05 3.20663e-05   1 /sa_top_N4_DP_RST0_OUT_PIPE0_MAC_PIPE1/RC_CG_DECLONE_HIER_INST11088        
+-----------------------------------------------------------------------------------------------------------------------------------------------

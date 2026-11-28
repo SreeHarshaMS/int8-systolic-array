@@ -1,0 +1,13 @@
+POWER workload done: 1036 cycles at K=64, 16 tiles
+POWER workload done: 1044 cycles at K=64, 16 tiles
+typical     Subtotal     5.00437e-06  4.40570e-02  3.68808e-02  8.09429e-02 100.00%
+typical     Subtotal     1.35411e-05  1.45988e-01  1.28515e-01  2.74516e-01 100.00%
+slow     Subtotal     3.94217e-06  3.57153e-02  2.89528e-02  6.46720e-02 100.00%
+POWER workload done: 1036 cycles at K=64, 16 tiles
+slow     Subtotal     1.06129e-05  1.18374e-01  1.01180e-01  2.19564e-01 100.00%
+typical     Subtotal     3.44891e-06  3.72341e-02  3.28004e-02  7.00380e-02  99.99%
+slow     Subtotal     2.71060e-06  3.02018e-02  2.58259e-02  5.60304e-02 100.00%
+POWER workload done: 1060 cycles at K=64, 16 tiles
+typical     Subtotal     4.58636e-05  4.29078e-01  3.10092e-01  7.39216e-01 100.00%
+slow     Subtotal     3.54119e-05  3.48256e-01  2.44439e-01  5.92730e-01 100.00%
+opt_N8: 3 PASS lines, 2 'no non-equivalent'

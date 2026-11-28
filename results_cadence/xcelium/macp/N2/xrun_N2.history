@@ -1,0 +1,1 @@
+s1(23Oct2026:07:29:35):  xrun -sv /home/user/systolic_mm_run/rtl/pe.v /home/user/systolic_mm_run/rtl/sa_top.v /home/user/systolic_mm_run/tb/tb_sa_top.v -defparam tb_sa_top.N=2 -defparam tb_sa_top.MAC_PIPE=1 -access +rwc -l xrun_N2.log 

@@ -1,0 +1,8 @@
+[sweep cg N=8] P=3.00 ns  WNS=0.1 ps  area=133534.12946224998
+[sweep cg N=8] P=2.70 ns  WNS=0.1 ps  area=142870.0497295
+[sweep cg N=8] P=2.40 ns  WNS=0.0 ps  area=201811.54522700002
+[sweep cg N=8] P=2.15 ns  WNS=-98.3 ps  area=307197.25841124996
+[sweep cg N=8] P=2.25 ns  WNS=0.0 ps  area=263566.93723675
+[sweep cg N=8] P=2.20 ns  WNS=-43.5 ps  area=296549.25559525
+N=8 best_period_ns=2.25 wns_ns=0.0000 fmax_mhz=444.4 dir=results_cadence/genus/cg/N8_P2.25
+

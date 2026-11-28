@@ -1,0 +1,1882 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[00:09:04.023401] Configured Lic search path (21.01-s002): <port>@<license-server>
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: -no_gui -batch -files scripts/genus/syn.tcl -log results_cadence/genus/base/N8_P2.95/genus 
+Date:    Fri Oct 23 00:09:04 2026
+Host:    cadence-server (x86_64 w/Linux 4.18.0-305.el8.x86_64) (24cores*24cpus*1physical cpu*Intel(R) Xeon(R) Gold 5220R CPU @ 2.20GHz 36608KB) (76008900KB)
+PID:     2433695
+OS:      Red Hat Enterprise Linux release 8.4 (Ootpa)
+
+
+[00:09:04.272882] Periodic Lic check successful
+[00:09:04.272899] Feature usage summary:
+[00:09:04.272899] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (9 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source scripts/genus/syn.tcl
+#@ Begin verbose source ./scripts/genus/syn.tcl
+@file(syn.tcl) 15: proc envd ...
+@file(syn.tcl) 17: set N        [envd N 8]
+@file(syn.tcl) 18: set PER      [envd CLK_PERIOD 2.0]
+@file(syn.tcl) 19: set DPR      [envd DP_RST 1]
+@file(syn.tcl) 20: set OPIPE    [envd OUT_PIPE 0]
+@file(syn.tcl) 21: set MPIPE    [envd MAC_PIPE 0]
+@file(syn.tcl) 22: set CG       [envd CG 0]
+@file(syn.tcl) 23: set OUTDIR   [envd OUTDIR results_cadence/genus/run]
+@file(syn.tcl) 24: set ROOT     [pwd]
+@file(syn.tcl) 25: file mkdir $OUTDIR
+@file(syn.tcl) 27: set PDK      /home/install/FOUNDRY/digital/45nm/dig
+@file(syn.tcl) 28: set_db init_lib_search_path [list $PDK/lib $PDK/lef]
+  Setting attribute of root '/': 'init_lib_search_path' = /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef
+@file(syn.tcl) 29: set_db init_hdl_search_path [list $ROOT/rtl]
+  Setting attribute of root '/': 'init_hdl_search_path' = /home/user/systolic_mm_run/rtl
+@file(syn.tcl) 30: set_db max_cpus_per_server [envd CPUS 4]
+  Setting attribute of root '/': 'max_cpus_per_server' = 3
+@file(syn.tcl) 31: set_db information_level 7
+  Setting attribute of root '/': 'information_level' = 7
+@file(syn.tcl) 32: set_db hdl_track_filename_row_col true
+Info   : Enabled hdl_track_filename_row_col attribute.
+       : Setting this attribute to 'true' can have an impact on the run time. Use this attribute only when filename, line number, and column information are needed in reports.
+  Setting attribute of root '/': 'hdl_track_filename_row_col' = true
+@file(syn.tcl) 34: set_db verification_directory $OUTDIR/fv
+  Setting attribute of root '/': 'verification_directory_naming_style' = results_cadence/genus/base/N8_P2.95/fv
+@file(syn.tcl) 37: set_db library     [list slow.lib]
+
+Threads Configured:3
+
+  Message Summary for Library slow.lib:
+  *************************************
+Info    : Missing library level attribute. [LBR-516]
+        : slew_derate_from_library not specified in the library, using .lib default of 1. (File /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib, Line 8)
+Info    : Missing a function attribute in the output pin definition. [LBR-518]
+        : Functionality is missing at pin 'Y' for the cell 'HOLDX1'. (File /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib, Line 32486)
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+            Reading file '/home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib'
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.080000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX2'.
+        : Specify a valid area value for the libcell.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHX4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDFXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHX2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/ADDHXL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2X6'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND2XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND3XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X4'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4X8'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AND4XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X1'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21X2'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO21XL'.
+Warning : Libcell has no area attribute.  Defaulting to 0 area. [LBR-43]
+        : Assigning 0 area to library cell 'slow/AO22X1'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-43'.
+Info    : An output library pin lacks a function attribute. [LBR-41]
+        : Output pin 'HOLDX1/Y' has no function.
+        : If the remainder of this library cell's semantic checks are successful, it will be considered as a timing-model (because one of its outputs does not have a valid function.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX4/Q' is ignored.
+        : Timing sense should never be set with 'rising_edge' or 'falling_edge' timing type.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRXL/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRXL/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRXL/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRXL/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATSRX4/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATSRX4/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'positive_unate' for library pin 'TLATNSRX2/Q' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX2/QN' is ignored.
+Info    : Ignoring specified timing sense. [LBR-170]
+        : The 'timing_sense' definition 'negative_unate' for library pin 'TLATNSRX2/QN' is ignored.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-170'.
+  Setting attribute of root '/': 'library' = slow.lib
+@file(syn.tcl) 38: set_db lef_library [list $PDK/lef/gsclib045_tech.lef $PDK/lef/gsclib045_macro.lef]
+
+  According to lef_library, there are total 11 routing layers [ V(5) / H(6) ]
+
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+        : The 'timing_sense' attribute will be respected.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHX2'.
+        : Setting the 'timing_sense' to non_unate.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHX2'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'A' and 'S' in libcell 'ADDFHX2' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'A' and 'S' in libcell 'ADDFHX2' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHX2'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX4' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'CI' and 'S' in libcell 'ADDFHX4' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHX4'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX4' is 'pos_unate', but unateness determined from function is 'non_unate'.
+Info    : Mismatch in unateness between 'timing_sense' attribute and the function. [LBR-155]
+        : 'timing_sense' attribute between pin 'B' and 'S' in libcell 'ADDFHX4' is 'neg_unate', but unateness determined from function is 'non_unate'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHX4'.
+Info    : Setting the maximum print count of this message to 10 if information_level is less than 9. [LBR-161]
+        : To print all the warning messages, set the information_level to 9.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHX4'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'CI' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDFXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDHX2'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDHX2'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'S' in libcell 'ADDHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'S' in libcell 'ADDHXL'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'S0' and 'Y' in libcell 'CLKMX2X12'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'Y' in libcell 'CLKXOR2X1'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'A' and 'Y' in libcell 'CLKXOR2X1'.
+Info    : Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed. [LBR-162]
+        : Non_unate 'timing_sense' inferred between pin 'B' and 'Y' in libcell 'CLKXOR2X4'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-162'.
+  Library has 324 usable logic and 126 usable sequential lib-cells.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFNSRX4 cannot be found in library.
+        : Ensure that the proper library files are available and have been imported.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL1 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL64 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL8 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL16 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell ANTENNA cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL4 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell DFFSX2 cannot be found in library.
+Warning : Physical cell not defined in library. [PHYS-279]
+        : The physical (LEF) cell FILL32 cannot be found in library.
+  Setting attribute of root '/': 'lef_library' = /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_tech.lef /home/install/FOUNDRY/digital/45nm/dig/lef/gsclib045_macro.lef
+@file(syn.tcl) 39: set_db qrc_tech_file $PDK/qx/qrcTechFile
+
+  According to qrc_tech_file, there are total 11 routing layers [ V(5) / H(6) ]
+
+Warning : The variant range of wire parameters is too large. An example of wire parameters are, a WIDTH for layer, PITCH for layer, MINSPACING for layers, etc. [PHYS-12]
+        : The variant range (0.06, 2.7) of 'WIDTH' for layers 'Metal2' and 'Metal11' is too large.
+        : Check the consistency of the parameters, and see if you can ignore this message or you're using different LEF file with wrong parameters.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M2' in lef is '0.08', minimum width of layer 'Metal2' in technology file is '0.06'.
+        : Compare the layer MinWidth of the cap_table_file with the MinWidth (WIDTH) of the corresponding layer in LEF. Set the attribute 'shrink_factor' to adjust the MinWidth layer value in the captable file
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M3' in lef is '0.08', minimum width of layer 'Metal3' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M4' in lef is '0.08', minimum width of layer 'Metal4' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M5' in lef is '0.08', minimum width of layer 'Metal5' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M6' in lef is '0.08', minimum width of layer 'Metal6' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M7' in lef is '0.08', minimum width of layer 'Metal7' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M8' in lef is '0.08', minimum width of layer 'Metal8' in technology file is '0.06'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M9' in lef is '0.08', minimum width of layer 'Metal9' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M10' in lef is '0.22', minimum width of layer 'Metal10' in technology file is '0.36'.
+Warning : Minimum width of layer in LEF does not match minimum width of layer in cap table. [PHYS-25]
+        : After applying shrink factor, minimum width of layer 'M11' in lef is '0.22', minimum width of layer 'Metal11' in technology file is '2.7'.
+  Setting attribute of root '/': 'qrc_tech_file' = /home/install/FOUNDRY/digital/45nm/dig/qx/qrcTechFile
+@file(syn.tcl) 40: set_db interconnect_mode ple
+  Setting attribute of root '/': 'interconnect_mode' = ple
+@file(syn.tcl) 43: set_db auto_ungroup none
+  Setting attribute of root '/': 'auto_ungroup' = none
+@file(syn.tcl) 45: if {$CG} {
+    set_db lp_insert_clock_gating true
+}
+@file(syn.tcl) 50: read_hdl -sv [list pe.v sa_top.v]
+            Reading Verilog file '/home/user/systolic_mm_run/rtl/pe.v'
+            Reading Verilog file '/home/user/systolic_mm_run/rtl/sa_top.v'
+@file(syn.tcl) 51: elaborate sa_top -parameters [list [list N $N] [list DP_RST $DPR] [list OUT_PIPE $OPIPE] [list MAC_PIPE $MPIPE]]
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' from file '/home/user/systolic_mm_run/rtl/sa_top.v'.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'ctl_d' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 88.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_sk' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 106.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_sk' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 107.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 146.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 147.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'v_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 148.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'f_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 149.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'l_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 150.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'res_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 151.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'dn_w' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 152.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'a_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 112.
+Info    : Processing multi-dimensional arrays. [CDFG-250]
+        : Variable 'b_ch' in module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 113.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-250'.
+Info    : Elaborating Subdesign. [ELAB-2]
+        : Elaborating block 'pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0' from file '/home/user/systolic_mm_run/rtl/pe.v'.
+Info    : Bitwidth mismatch in assignment. [CDFG-372]
+        : Width of left hand side 'prod' [16] doesn't match the width of right hand side [8] in assignment in file '/home/user/systolic_mm_run/rtl/pe.v' on line 52.
+        : Review and make sure the mismatch is unintentional. Genus can possibly issue bitwidth mismatch warning for explicit assignments present in RTL as-well-as for implicit assignments inferred by the tool. For example, in case of enum declaration without value, the tool will implicitly assign value to the enum variables. It also issues the warning for any bitwidth mismatch that appears in this implicit assignment.
+Info    : Sign mismatch in assignment. [CDFG-373]
+        : Assignment has unsigned left hand side 'p_acc' and signed right hand side in file '/home/user/systolic_mm_run/rtl/pe.v' on line 118.
+Info    : Replaced logic with a constant value. [CDFG-771]
+        : Constant Replacement in Module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 207.
+Info    : Replaced logic with a constant value. [CDFG-771]
+        : Constant Replacement in Module 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 209.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Info    : Common subexpression eliminated. [CDFG-738]
+        : Eliminated '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 123.
+Info    : Common subexpression kept. [CDFG-739]
+        : Kept '%bit-select%' in file '/home/user/systolic_mm_run/rtl/sa_top.v' on line 157.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-738'.
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'CDFG-739'.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+--------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |         0.00 | 
+--------------------------------------------------------
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.001s)
+
+Stage: post_elab
+---------------------------------------------------------
+| Transform          | Accepts | Rejects | Runtime (ms) | 
+---------------------------------------------------------
+| hlo_clip_mux_input |       0 |       0 |         0.00 | 
+| hlo_clip           |       0 |       0 |         1.00 | 
+---------------------------------------------------------
+        Computing net loads.
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(syn.tcl) 52: set top [get_db designs]
+@file(syn.tcl) 53: set TOP [get_db $top .name]
+@file(syn.tcl) 54: puts "INFO: elaborated top = $TOP (N=$N DP_RST=$DPR OUT_PIPE=$OPIPE MAC_PIPE=$MPIPE CG=$CG PER=$PER)"
+INFO: elaborated top = sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0 (N=8 DP_RST=1 OUT_PIPE=0 MAC_PIPE=0 CG=0 PER=2.95)
+@file(syn.tcl) 55: check_design -unresolved > $OUTDIR/check_design.rpt
+
+@file(syn.tcl) 56: if {$CG} {
+    # gate register banks of >= 4 flops that share an enable (PE operand,
+    # accumulator and result registers are enabled only on valid beats)
+    set_db $top .lp_clock_gating_min_flops 4
+}
+@file(syn.tcl) 62: set ::env(CLK_PERIOD) $PER
+@file(syn.tcl) 63: read_sdc $ROOT/constraints/sa_top.sdc
+            Reading file '/home/user/systolic_mm_run/constraints/sa_top.sdc'
+Statistics for commands executed by read_sdc:
+ "all_inputs"               - successful      1 , failed      0 (runtime  0.00)
+ "all_outputs"              - successful      2 , failed      0 (runtime  0.00)
+ "create_clock"             - successful      1 , failed      0 (runtime  0.01)
+ "get_clocks"               - successful      3 , failed      0 (runtime  0.00)
+ "get_ports"                - successful      3 , failed      0 (runtime  0.01)
+ "remove_from_collection"   - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_transition"     - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      2 , failed      0 (runtime  0.00)
+ "set_driving_cell"         - successful      1 , failed      0 (runtime  0.01)
+ "set_false_path"           - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful      1 , failed      0 (runtime  0.01)
+ "set_load"                 - successful      1 , failed      0 (runtime  0.01)
+ "set_output_delay"         - successful      1 , failed      0 (runtime  0.00)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(syn.tcl) 64: report_timing -lint > $OUTDIR/timing_lint.rpt
+        Computing net loads.
+        Tracing clock networks.
+Info    : Multimode clock gating check is disabled. [TIM-1000]
+        Levelizing the circuit.
+        Computing delays.
+        Computing arrivals and requireds.
+@file(syn.tcl) 67: set_db syn_generic_effort high
+  Setting attribute of root '/': 'syn_generic_effort' = high
+@file(syn.tcl) 68: set_db syn_map_effort     high
+  Setting attribute of root '/': 'syn_map_effort' = high
+@file(syn.tcl) 69: set_db syn_opt_effort     high
+  Setting attribute of root '/': 'syn_opt_effort' = high
+@file(syn.tcl) 71: syn_generic
+      Running additional step before syn_gen...
+
+
+Stage: pre_early_cg
+------------------------------------------------
+| Transform | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------
+------------------------------------------------
+##Generic Timing Info for library domain: _default_ typical gate delay: 120.8 ps std_slew: 19.0 ps std_load: 2.2 fF
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: pre_to_gen_setup
+------------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |         0.00 | 
+------------------------------------------------------
+Current PLE settings:
+
+Aspect ratio        : 1.000
+Shrink factor       : 1.000
+Scale of res/length : 1.000
+Scale of cap/length : 1.000
+Net derating factor : 1.000
+Thermal factor      : 1.000
+Via Resistance      : 6.600 ohm (from qrc_tech_file)
+Site size           : 1.910 um (from lef [tech+cell])
+
+                                   Capacitance  
+  Layer                             / Length         Data source:
+Name        Direction Utilization  (pF/micron)       qrc_tech_file
+------------------------------------------------
+Metal1          H         0.00        0.000333  
+Metal2          V         1.00        0.000312  
+Metal3          H         1.00        0.000306  
+Metal4          V         1.00        0.000311  
+Metal5          H         1.00        0.000311  
+Metal6          V         1.00        0.000311  
+Metal7          H         1.00        0.000313  
+Metal8          V         1.00        0.000306  
+Metal9          H         1.00        0.000407  
+Metal10         V         1.00        0.000417  
+Metal11         H         1.00        0.000408  
+
+                                    Resistance   
+  Layer                              / Length         Data source:
+Name        Direction Utilization  (ohm/micron)       qrc_tech_file
+-------------------------------------------------
+Metal1          H         0.00         1.226667  
+Metal2          V         1.00         1.006667  
+Metal3          H         1.00         1.006667  
+Metal4          V         1.00         1.006667  
+Metal5          H         1.00         1.006667  
+Metal6          V         1.00         1.006667  
+Metal7          H         1.00         1.006667  
+Metal8          V         1.00         0.356667  
+Metal9          H         1.00         0.059444  
+Metal10         V         1.00         0.059444  
+Metal11         H         1.00         0.007778  
+
+                                        Area     
+  Layer                               / Length        Data source:
+Name        Direction Utilization     (micron)        lef_library
+-------------------------------------------------
+M1              H         0.00         0.060000  
+M2              V         1.00         0.080000  
+M3              H         1.00         0.080000  
+M4              V         1.00         0.080000  
+M5              H         1.00         0.080000  
+M6              V         1.00         0.080000  
+M7              H         1.00         0.080000  
+M8              V         1.00         0.080000  
+M9              H         1.00         0.080000  
+M10             V         1.00         0.220000  
+M11             H         1.00         0.220000  
+
+Info    : Synthesizing. [SYNTH-1]
+        : Synthesizing 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0' to generic gates using 'high' effort.
+PBS_Generic-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Generic-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:18(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |    0:09:22 (Oct23) |  431.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 3 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+        Computing net loads.
+TNS Restructuring config: no_value at stage: generic applied.
+Info    : Partition Based Synthesis execution skipped. [PHYS-752]
+        : Design size is less than the partition size '100000' for distributed generic optimization to kick in.
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.032s)
+
+Stage: pre_to_gen_setup
+------------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |        32.00 | 
+------------------------------------------------------
+Starting mux data reorder optimization [v1.0] (stage: post_to_gen_setup, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_to_gen_setup
+------------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (ms) | 
+------------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |         0.00 | 
+------------------------------------------------------
+Current PLE settings:
+
+Aspect ratio        : 1.000
+Shrink factor       : 1.000
+Scale of res/length : 1.000
+Scale of cap/length : 1.000
+Net derating factor : 1.000
+Thermal factor      : 1.000
+Via Resistance      : 6.600 ohm (from qrc_tech_file)
+Site size           : 1.910 um (from lef [tech+cell])
+
+                                   Capacitance  
+  Layer                             / Length         Data source:
+Name        Direction Utilization  (pF/micron)       qrc_tech_file
+------------------------------------------------
+Metal1          H         0.00        0.000333  
+Metal2          V         1.00        0.000312  
+Metal3          H         1.00        0.000306  
+Metal4          V         1.00        0.000311  
+Metal5          H         1.00        0.000311  
+Metal6          V         1.00        0.000311  
+Metal7          H         1.00        0.000313  
+Metal8          V         1.00        0.000306  
+Metal9          H         1.00        0.000407  
+Metal10         V         1.00        0.000417  
+Metal11         H         1.00        0.000408  
+
+                                    Resistance   
+  Layer                              / Length         Data source:
+Name        Direction Utilization  (ohm/micron)       qrc_tech_file
+-------------------------------------------------
+Metal1          H         0.00         1.226667  
+Metal2          V         1.00         1.006667  
+Metal3          H         1.00         1.006667  
+Metal4          V         1.00         1.006667  
+Metal5          H         1.00         1.006667  
+Metal6          V         1.00         1.006667  
+Metal7          H         1.00         1.006667  
+Metal8          V         1.00         0.356667  
+Metal9          H         1.00         0.059444  
+Metal10         V         1.00         0.059444  
+Metal11         H         1.00         0.007778  
+
+                                        Area     
+  Layer                               / Length        Data source:
+Name        Direction Utilization     (micron)        lef_library
+-------------------------------------------------
+M1              H         0.00         0.060000  
+M2              V         1.00         0.080000  
+M3              H         1.00         0.080000  
+M4              V         1.00         0.080000  
+M5              H         1.00         0.080000  
+M6              V         1.00         0.080000  
+M7              H         1.00         0.080000  
+M8              V         1.00         0.080000  
+M9              H         1.00         0.080000  
+M10             V         1.00         0.220000  
+M11             H         1.00         0.220000  
+
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: pre_hlo_rtlopt
+--------------------------------------------
+| Trick | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------
+--------------------------------------------
+Starting infer macro optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed infer macro optimization (accepts: 0, rejects: 4, runtime: 0.144s)
+Starting decode mux sandwich optimization [v2.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed decode mux sandwich optimization (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting decode mux optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed decode mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting chop wide muxes [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed chop wide muxes (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting constant-data mux optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed constant-data mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting chain-to-tree inequality transform [v2.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed chain-to-tree inequality transform (accepts: 0, rejects: 0, runtime: 0.150s)
+Starting reconvergence optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed reconvergence optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting logic restructure optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed logic restructure optimization (accepts: 0, rejects: 0, runtime: 0.004s)
+Starting common select mux optimization [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed common select mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting identity transform [v3.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed identity transform (accepts: 0, rejects: 0, runtime: 0.003s)
+Starting reduce operator chain [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed reduce operator chain (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting optimize datapath elements [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed optimize datapath elements (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting datapath recasting [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed datapath recasting (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip mux common data inputs [v1.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting clip the non-user hierarchies [v2.0] (stage: pre_rtlopt, startdef: sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: pre_rtlopt
+----------------------------------------------------------------
+| Transform                 | Accepts | Rejects | Runtime (ms) | 
+----------------------------------------------------------------
+| hlo_infer_macro           |       0 |       4 |       144.00 | 
+| hlo_decode_mux_sandwich   |       0 |       0 |         1.00 | 
+| hlo_mux_decode            |       0 |       0 |         0.00 | 
+| hlo_chop_mux              |       0 |       0 |         0.00 | 
+| hlo_mux_cascade_opt       |       0 |       0 |         0.00 | 
+| hlo_mux_consolidation     |       0 |       0 |         1.00 | 
+| hlo_constant_mux_opt      |       0 |       0 |         0.00 | 
+| hlo_inequality_transform  |       0 |       0 |       150.00 | 
+| hlo_reconv_opt            |       0 |       0 |         0.00 | 
+| hlo_restructure           |       0 |       0 |         4.00 | 
+| hlo_common_select_muxopto |       0 |       0 |         0.00 | 
+| hlo_identity_transform    |       0 |       0 |         3.00 | 
+| hlo_reduce_operator_chain |       0 |       0 |         0.00 | 
+| hlo_mux_cascade_opt       |       0 |       0 |         0.00 | 
+| hlo_mux_consolidation     |       0 |       0 |         1.00 | 
+| hlo_optimize_datapath     |       0 |       0 |         0.00 | 
+| hlo_datapath_recast       |       0 |       0 |         0.00 | 
+| hlo_clip_mux_input        |       0 |       0 |         1.00 | 
+| hlo_clip                  |       0 |       0 |         0.00 | 
+----------------------------------------------------------------
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_hlo_rtlopt
+--------------------------------------------------
+| Trick       | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------
+| ume_runtime |       0 |       0 |         0.00 | 
+--------------------------------------------------
+Number of big hc bmuxes before = 0
+              Info: total 8 bmuxes found, 1 are converted to onehot form, and 7 are kept as binary form
+Info    : Pre-processed datapath logic. [DPOPT-6]
+        : Pre-processing optimizations applied to datapath logic in 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0':
+          mux_reduce(1) 
+Warning : Message truncated because it exceeds the maximum length of 4096 characters. [MESG-6]
+        : Info portion of message 'GLO-32' truncated to length 4096 from 5171
+        : By default messages are limited to 4096 characters. All characters after the 4096 character limit are truncated. To remove this limit, set the message attribute 'truncate' to 'false'. However, this may dramatically increase the size of the log file.
+Info    : Deleting sequential instances not driving any primary outputs. [GLO-32]
+        : Deleting 144 sequential instances. 
+Following instances are deleted as they do not drive any primary output:
+'g_r[0].g_c[7].u_pe/a_out_reg[0]', 'g_r[0].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[0].g_c[7].u_pe/a_out_reg[2]', 'g_r[0].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[0].g_c[7].u_pe/a_out_reg[4]', 'g_r[0].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[0].g_c[7].u_pe/a_out_reg[6]', 'g_r[0].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[0].g_c[7].u_pe/f_out_reg', 'g_r[0].g_c[7].u_pe/v_out_reg', 
+'g_r[1].g_c[7].u_pe/a_out_reg[0]', 'g_r[1].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[1].g_c[7].u_pe/a_out_reg[2]', 'g_r[1].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[1].g_c[7].u_pe/a_out_reg[4]', 'g_r[1].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[1].g_c[7].u_pe/a_out_reg[6]', 'g_r[1].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[1].g_c[7].u_pe/f_out_reg', 'g_r[1].g_c[7].u_pe/v_out_reg', 
+'g_r[2].g_c[7].u_pe/a_out_reg[0]', 'g_r[2].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[2].g_c[7].u_pe/a_out_reg[2]', 'g_r[2].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[2].g_c[7].u_pe/a_out_reg[4]', 'g_r[2].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[2].g_c[7].u_pe/a_out_reg[6]', 'g_r[2].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[2].g_c[7].u_pe/f_out_reg', 'g_r[2].g_c[7].u_pe/v_out_reg', 
+'g_r[3].g_c[7].u_pe/a_out_reg[0]', 'g_r[3].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[3].g_c[7].u_pe/a_out_reg[2]', 'g_r[3].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[3].g_c[7].u_pe/a_out_reg[4]', 'g_r[3].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[3].g_c[7].u_pe/a_out_reg[6]', 'g_r[3].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[3].g_c[7].u_pe/f_out_reg', 'g_r[3].g_c[7].u_pe/v_out_reg', 
+'g_r[4].g_c[7].u_pe/a_out_reg[0]', 'g_r[4].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[4].g_c[7].u_pe/a_out_reg[2]', 'g_r[4].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[4].g_c[7].u_pe/a_out_reg[4]', 'g_r[4].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[4].g_c[7].u_pe/a_out_reg[6]', 'g_r[4].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[4].g_c[7].u_pe/f_out_reg', 'g_r[4].g_c[7].u_pe/v_out_reg', 
+'g_r[5].g_c[7].u_pe/a_out_reg[0]', 'g_r[5].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[5].g_c[7].u_pe/a_out_reg[2]', 'g_r[5].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[5].g_c[7].u_pe/a_out_reg[4]', 'g_r[5].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[5].g_c[7].u_pe/a_out_reg[6]', 'g_r[5].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[5].g_c[7].u_pe/f_out_reg', 'g_r[5].g_c[7].u_pe/v_out_reg', 
+'g_r[6].g_c[7].u_pe/a_out_reg[0]', 'g_r[6].g_c[7].u_pe/a_out_reg[1]', 
+'g_r[6].g_c[7].u_pe/a_out_reg[2]', 'g_r[6].g_c[7].u_pe/a_out_reg[3]', 
+'g_r[6].g_c[7].u_pe/a_out_reg[4]', 'g_r[6].g_c[7].u_pe/a_out_reg[5]', 
+'g_r[6].g_c[7].u_pe/a_out_reg[6]', 'g_r[6].g_c[7].u_pe/a_out_reg[7]', 
+'g_r[6].g_c[7].u_pe/f_out_reg', 'g_r[6].g_c[7].u_pe/v_out_reg', 
+'g_r[7].g_c[0].u_pe/b_out_reg[0]', 'g_r[7].g_c[0].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[0].u_pe/b_out_reg[2]', 'g_r[7].g_c[0].u_pe/b_out_reg[3]', 
+'g_r[7].g_c[0].u_pe/b_out_reg[4]', 'g_r[7].g_c[0].u_pe/b_out_reg[5]', 
+'g_r[7].g_c[0].u_pe/b_out_reg[6]', 'g_r[7].g_c[0].u_pe/b_out_reg[7]', 
+'g_r[7].g_c[1].u_pe/b_out_reg[0]', 'g_r[7].g_c[1].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[1].u_pe/b_out_reg[2]', 'g_r[7].g_c[1].u_pe/b_out_reg[3]', 
+'g_r[7].g_c[1].u_pe/b_out_reg[4]', 'g_r[7].g_c[1].u_pe/b_out_reg[5]', 
+'g_r[7].g_c[1].u_pe/b_out_reg[6]', 'g_r[7].g_c[1].u_pe/b_out_reg[7]', 
+'g_r[7].g_c[2].u_pe/b_out_reg[0]', 'g_r[7].g_c[2].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[2].u_pe/b_out_reg[2]', 'g_r[7].g_c[2].u_pe/b_out_reg[3]', 
+'g_r[7].g_c[2].u_pe/b_out_reg[4]', 'g_r[7].g_c[2].u_pe/b_out_reg[5]', 
+'g_r[7].g_c[2].u_pe/b_out_reg[6]', 'g_r[7].g_c[2].u_pe/b_out_reg[7]', 
+'g_r[7].g_c[3].u_pe/b_out_reg[0]', 'g_r[7].g_c[3].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[3].u_pe/b_out_reg[2]', 'g_r[7].g_c[3].u_pe/b_out_reg[3]', 
+'g_r[7].g_c[3].u_pe/b_out_reg[4]', 'g_r[7].g_c[3].u_pe/b_out_reg[5]', 
+'g_r[7].g_c[3].u_pe/b_out_reg[6]', 'g_r[7].g_c[3].u_pe/b_out_reg[7]', 
+'g_r[7].g_c[4].u_pe/b_out_reg[0]', 'g_r[7].g_c[4].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[4].u_pe/b_out_reg[2]', 'g_r[7].g_c[4].u_pe/b_out_reg[3]', 
+'g_r[7].g_c[4].u_pe/b_out_reg[4]', 'g_r[7].g_c[4].u_pe/b_out_reg[5]', 
+'g_r[7].g_c[4].u_pe/b_out_reg[6]', 'g_r[7].g_c[4].u_pe/b_out_reg[7]', 
+'g_r[7].g_c[5].u_pe/b_out_reg[0]', 'g_r[7].g_c[5].u_pe/b_out_reg[1]', 
+'g_r[7].g_c[5].u_pe/b_out_reg[2]', 'g_r[7].g_c[5].u_
+        : Optimizations such as constant propagation or redundancy removal could change the connections so an instance does not drive any primary outputs anymore. To see the list of deleted sequential, set the 'information_level' attribute to 2 or above. If the message is truncated set the message attribute 'truncate' to false to see the complete list.
+Info    : Optimizing datapath logic. [DPOPT-1]
+        : Optimizing datapath logic in 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'.
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_1_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+MaxCSA: Successfully built Maximal CSA Expression Expr0
+      Timing csa_tree...
+        Done timing csa_tree.
+      Timing add_signed_carry...
+        Done timing add_signed_carry.
+CDN_DP_region_1_0 level = 0 loads = 0 drivers = 0
+CDN_DP_region_1_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_1_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_1_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_1_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_1_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +120.10            +559.80            +559.80            +559.80            +559.80            +559.80            +559.80            +559.80  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_1_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      120.10 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1211.20)        117794 (  117794)              (a,ar) Expr0_from --> Expr0_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -799.50)         70050 (   70050)           1  
+##>createMaxCarrySave              START             9492030800 (-73.41)      120.10 ( +799.50)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      120.10 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      577.40 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      577.40 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      577.40 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      577.40 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      559.80 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      559.80 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_1_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_1_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_2_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_2_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr1
+CDN_DP_region_2_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_2_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_2_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_2_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_2_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_2_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr1_from --> Expr1_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           1  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_2_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_2_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_3_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_3_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr2
+CDN_DP_region_3_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_3_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_3_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_3_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_3_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_3_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr2_from --> Expr2_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           0  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_3_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_3_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_4_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_4_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr3
+CDN_DP_region_4_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_4_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_4_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_4_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_4_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_4_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr3_from --> Expr3_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           0  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_4_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_4_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_5_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_5_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr4
+CDN_DP_region_5_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_5_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_5_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_5_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_5_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_5_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr4_from --> Expr4_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           0  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_5_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_5_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_6_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_6_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr5
+CDN_DP_region_6_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_6_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_6_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_6_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_6_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_6_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr5_from --> Expr5_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           0  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_6_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_6_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_7_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 
+CDN_DP_region_7_0 level = 0 loads = 0 drivers = 0
+MaxCSA: Successfully built Maximal CSA Expression Expr6
+CDN_DP_region_7_0_c0 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 9492030800 ,dp = 2 mux = 1 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_7_0_c1 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c2 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c3 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c4 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c5 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c6 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_7_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_7_0_c7 in pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335: area: 8990202400 ,dp = 1 mux = 1 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 8990202400.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_7_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       9492030800         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400         8990202400  
+##>            WNS          +109.60            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30            +549.30  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  1  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_7_0_c7
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             9492030800 (      )      109.60 (        )             0 (        )              
+##> rewrite                        START            61591428200 (+548.88)    -1091.10 (-1200.70)        117794 (  117794)              (a,ar) Expr6_from --> Expr6_to
+##>                                  END            44502569600 (-27.75)     -792.10 ( +299.00)         90041 (  -27753)           0  
+##>                                  END            35699218200 (+276.10)     -679.40 ( -789.00)         70050 (   70050)           0  
+##>createMaxCarrySave              START             9492030800 (-73.41)      109.60 ( +789.00)             0 (  -70050)              
+##> datapath_rewrite_one_def       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##>                                  END             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9492030800 ( +0.00)      109.60 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>                                  END             9032911200 ( -4.84)      566.90 ( +457.30)             0 (       0)           0  
+##>canonicalize_by_names           START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> speculate_in_gdef              START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>  pre_speculate_mux_merge       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>                                  END             9032911200 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START             8990202400 ( -0.47)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START             8990202400 ( +0.00)      566.90 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (  -17.60)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>speculate_in_gdef               START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##> pre_speculate_mux_merge        START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>create_score                    START             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)              
+##>                                  END             8990202400 ( +0.00)      549.30 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_7_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_7_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_8_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+    MaxCSA: weighted_instance_count is 1152 

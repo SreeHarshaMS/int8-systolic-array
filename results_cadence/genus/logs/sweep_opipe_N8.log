@@ -1,0 +1,9 @@
+[sweep opipe N=8] P=3.00 ns  WNS=0.1 ps  area=152759.07398675
+[sweep opipe N=8] P=2.70 ns  WNS=0.1 ps  area=174374.654007
+[sweep opipe N=8] P=2.40 ns  WNS=0.0 ps  area=265869.5915655
+[sweep opipe N=8] P=2.15 ns  WNS=-268.6 ps  area=304593.221157
+[sweep opipe N=8] P=2.25 ns  WNS=-72.5 ps  area=315021.66800425
+[sweep opipe N=8] P=2.30 ns  WNS=-35.5 ps  area=301999.346156
+[sweep opipe N=8] P=2.35 ns  WNS=-0.2 ps  area=275924.907938
+N=8 best_period_ns=2.40 wns_ns=0.0000 fmax_mhz=416.7 dir=results_cadence/genus/opipe/N8_P2.40
+

@@ -1,0 +1,10 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+4,3.00,0.6,38143.21410625,8036,1428,1,0,0,0,results_cadence/genus/base/N4_P3.00
+4,2.95,0.5,38457.1727325,8005,1428,1,0,0,0,results_cadence/genus/base/N4_P2.95
+4,2.90,0.1,38666.95495225,7979,1428,1,0,0,0,results_cadence/genus/base/N4_P2.90
+4,3.00,0.6,38143.21410625,8036,1428,1,0,0,0,results_cadence/genus/base/N4_P3.00
+4,2.70,0.1,42892.6154325,8840,1428,1,0,0,0,results_cadence/genus/base/N4_P2.70
+4,2.40,0.0,62051.6155455,13262,1428,1,0,0,0,results_cadence/genus/base/N4_P2.40
+4,2.15,-111.0,94227.3350745,20048,1428,1,0,0,0,results_cadence/genus/base/N4_P2.15
+4,2.25,-15.5,89012.42473249999,18859,1428,1,0,0,0,results_cadence/genus/base/N4_P2.25
+4,2.30,0.0,80802.25920649999,17571,1428,1,0,0,0,results_cadence/genus/base/N4_P2.30

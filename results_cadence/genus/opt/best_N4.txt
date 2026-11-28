@@ -1,0 +1,1 @@
+N=4 best_period_ns=1.90 wns_ns=0.0000 fmax_mhz=526.3 dir=results_cadence/genus/opt/N4_P1.90

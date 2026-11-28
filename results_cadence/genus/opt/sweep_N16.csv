@@ -1,0 +1,2 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+16,2.10,0.0,696042.1475815,168313,28112,0,0,1,1,results_cadence/genus/opt/N16_P2.10

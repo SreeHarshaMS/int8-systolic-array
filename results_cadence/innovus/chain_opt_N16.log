@@ -1,0 +1,6 @@
+POWER workload done: 1060 cycles at K=64, 16 tiles
+typical     Subtotal     3.53320e-05  3.84924e-01  3.20062e-01  7.05021e-01 100.00%
+slow     Subtotal     2.73777e-05  3.11960e-01  2.53093e-01  5.65080e-01 100.00%
+opt_N16: 3 PASS lines, 2 'no non-equivalent'
+done tag=opt N=16 top=sa_top_N16_DP_RST0_OUT_PIPE0_MAC_PIPE1 util=0.75 period=2.1
+CHAIN-DONE

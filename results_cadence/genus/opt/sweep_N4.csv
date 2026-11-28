@@ -1,0 +1,5 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+4,2.05,0.0,46851.928428249994,11324,1733,0,0,1,1,results_cadence/genus/opt/N4_P2.05
+4,1.80,-16.6,71397.32618775,16476,1733,0,0,1,1,results_cadence/genus/opt/N4_P1.80
+4,1.90,0.0,58947.6710035,14108,1733,0,0,1,1,results_cadence/genus/opt/N4_P1.90
+4,1.85,-7.5,64598.991112749994,15112,1733,0,0,1,1,results_cadence/genus/opt/N4_P1.85

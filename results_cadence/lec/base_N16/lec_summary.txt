@@ -1,0 +1,6 @@
+6. Compare Results:                                                        PASS
+// Compare result: Equivalent
+// Hierarchical Compare Result   : Equivalent
+//                  if {[regexp {Compare Results:\s+PASS} $i]} {
+     Total Equivalent modules  = 257
+// Warning: Non-equivalent points do not exist.

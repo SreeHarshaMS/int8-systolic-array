@@ -1,0 +1,1 @@
+N=8 best_period_ns=2.05 wns_ns=0.0000 fmax_mhz=487.8 dir=results_cadence/genus/macp/N8_P2.05

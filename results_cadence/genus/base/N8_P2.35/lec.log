@@ -1,0 +1,974 @@
+                          CONFORMAL (R)
+                   Version 23.10-s300 (30-Aug-2023) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2023. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 1149 days old. You can download the latest version from http://downloads.cadence.com.
+
+0
+// Command: usage -auto -elapse
+// Command: usage -auto -elapse
+CPU time     : 1.10    seconds
+Elapse time  : 25      seconds
+Memory usage : 114.15  M bytes
+0
+// Command: set_mapping_method -sensitive
+// Command: set_mapping_method -sensitive
+0
+// Command: set_verification_information fv_map_sa_top_netlistv_db
+// Command: set_verification_information fv_map_sa_top_netlistv_db
+// Verification information is set to /home/user/systolic_mm_run/fv_map_sa_top_netlistv_db.
+0
+CPU time     : 1.36    seconds
+Elapse time  : 27      seconds
+Memory usage : 141.48  M bytes
+// Command: read_implementation_information results_cadence/genus/base/N8_P2.35/fv -golden fv_map -revised sa_top_netlistv
+// Command: read_implementation_information results_cadence/genus/base/N8_P2.35/fv -golden fv_map -revised sa_top_netlistv
+// Reading implementation information from results_cadence/genus/base/N8_P2.35/fv ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+// Note: Implementation information 'sa_top_netlistv.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                         11536
+       Sequential optimization                             0
+        Sequential duplication                             0
+         Boundary optimization                             0
+            Synthesis equation                            64
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+CPU time     : 1.77    seconds
+Elapse time  : 29      seconds
+Memory usage : 163.03  M bytes
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.14-s082_1"
+21.14-s082_1
+// Command: set env(CDN_SYNTH_ROOT) "/home/install/GENUS211/tools.lnx86"
+/home/install/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/home/install/GENUS211/tools.lnx86"
+/home/install/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/home/install/GENUS211/tools.lnx86/lib/chipware"
+/home/install/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/home/install/GENUS211/tools.lnx86/lib/chipware"
+/home/install/GENUS211/tools.lnx86/lib/chipware
+// Command: set lec_version_required "21.20249"
+21.20249
+// Command: if { ($lec_version < $lec_version_required) &&
+//              [file exists /home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim]} {
+//              set env(CW_DIR_SIM) "/home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//              set CW_DIR_SIM      "/home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//          } else {
+//              set env(CW_DIR_SIM) "/home/install/GENUS211/tools.lnx86/lib/chipware/sim"
+//              set CW_DIR_SIM      "/home/install/GENUS211/tools.lnx86/lib/chipware/sim"
+//          }
+/home/install/GENUS211/tools.lnx86/lib/chipware/sim
+// Command: set_multiplier_implementation boothrca -both
+// Command: set_multiplier_implementation boothrca -both
+0
+// Command: set_undefined_cell black_box -noascend -both
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_search_path /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef -library -both
+// Command: add_search_path /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef -library -both
+0
+// Command: read_library -liberty -both \
+//              /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib
+// Command: read_library -liberty -both /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib
+// Parsing file /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:16)
+// Note: Read Liberty library successfully
+0
+CPU time     : 2.14    seconds
+Elapse time  : 35      seconds
+Memory usage : 180.86  M bytes
+// Command: read_design -verilog95   -golden -lastmod -noelab results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz
+// Command: read_design -verilog95 -golden -lastmod -noelab results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz
+// Parsing file results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz ...
+0
+CPU time     : 2.84    seconds
+Elapse time  : 37      seconds
+Memory usage : 225.47  M bytes
+// Command: elaborate_design -golden -root {sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0}
+// Command: elaborate_design -golden -root sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0
+// Golden root module is set to 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:264)
+0
+CPU time     : 3.51    seconds
+Elapse time  : 38      seconds
+Memory usage : 218.63  M bytes
+// Command: read_design -verilog95   -revised -lastmod -noelab results_cadence/genus/base/N8_P2.35/sa_top_netlist.v
+// Command: read_design -verilog95 -revised -lastmod -noelab results_cadence/genus/base/N8_P2.35/sa_top_netlist.v
+// Parsing file results_cadence/genus/base/N8_P2.35/sa_top_netlist.v ...
+0
+CPU time     : 4.92    seconds
+Elapse time  : 40      seconds
+Memory usage : 271.52  M bytes
+// Command: elaborate_design -revised -root {sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0}
+// Command: elaborate_design -revised -root sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0
+// Revised root module is set to 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'
+// Warning: (RTL2.13) Undriven pin is detected (occurrence:208)
+// Warning: (RTL14) Signal has input but it has no output (occurrence:315)
+// Warning: There are 208 undriven nets in Revised
+// Warning: There are 208 undriven pins in Revised
+0
+CPU time     : 5.99    seconds
+Elapse time  : 42      seconds
+Memory usage : 256.40  M bytes
+// Command: report_design_data
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules       129              65
+Library-cells      41259           58117
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT              133                  133
+OUTPUT             260                  260
+--------------------------------------------
+AND        *     29156                26896
+BUF        *       824                 2282
+DFF               5768                 5768
+INV        *     23398                30385
+NAND       *      9076                14789
+NOR        *     10647                15408
+OR         *     14710                15774
+XNOR       *       354                  745
+XOR        *      2416                 1290
+--------------------------------------------
+Total            96349               113337
+
+0
+// Command: report_black_box
+// Command: report_black_box
+0
+// Command: set_flatten_model -seq_constant
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      64
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+CPU time     : 6.88    seconds
+Elapse time  : 50      seconds
+Memory usage : 261.42  M bytes
+// Command: set_analyze_option -auto -report_map
+// Command: set_analyze_option -auto -report_map
+0
+// Command: set_system_mode lec
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling (auto) mapped 11536 out of 11536 DFF/DLATs
+// (F28) Converted 208 internal output port(s) to inout port(s)
+CPU time     : 18.52   seconds
+Elapse time  : 62      seconds
+Memory usage : 350.43  M bytes
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            133    260    5768      6161    
+--------------------------------------------------------------------------------
+Revised           133    260    5768      6161    
+================================================================================
+CPU time     : 22.88   seconds
+Elapse time  : 66      seconds
+Memory usage : 356.23  M bytes
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            133    260    5768      6161    
+--------------------------------------------------------------------------------
+Revised           133    260    5768      6161    
+================================================================================
+// Automatic setup finished.
+0
+CPU time     : 34.55   seconds
+Elapse time  : 79      seconds
+Memory usage : 359.32  M bytes
+// Command: report_unmapped_points -summary
+// Command: report_unmapped_points -summary
+There is no unmapped point
+0
+// Command: report_unmapped_points -notmapped
+// Command: report_unmapped_points -notmapped
+There is no unmapped point
+0
+// Command: add_compared_points -all
+// Command: add_compared_points -all
+// 6028 compared points added to compare list
+0
+// Command: compare
+// Command: compare
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           260    5768      6028    
+================================================================================
+0
+CPU time     : 59.12   seconds
+Elapse time  : 95      seconds
+Memory usage : 378.08  M bytes
+// Command: report_compare_data -class nonequivalent -class abort -class notcompared
+// Command: report_compare_data -class nonequivalent -class abort -class notcompared
+0 Non-equivalent point(s) reported
+0 Abort point(s) reported
+0 Not-compared point(s) reported
+0 compared point(s) reported
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           260    5768      6028    
+================================================================================
+0
+// Command: report_verification -verbose
+// Command: report_verification -verbose
+================================================================================
+                            Verification Report
+--------------------------------------------------------------------------------
+Category                                                                  Count
+--------------------------------------------------------------------------------
+1. Non-standard modeling options used:                                      0
+     Tri-stated output:                                        checked
+     Revised X signals set to E:                               yes
+     Floating signals tied to Z:                               yes
+     Command "add clock" for clock-gating:                     not used
+--------------------------------------------------------------------------------
+2. Incomplete verification:                                                 0
+     All primary outputs are mapped:                           yes
+     Not-mapped DFF/DLAT is detected:                          no
+     All mapped points are added as compare points:            yes
+     All compared points are compared:                         yes
+     User added black box:                                     no
+     Black box mapped with different module name:              no
+     Empty module is not black boxed:                          no
+     Command "add ignore outputs" used:                        no
+     Always false constraints detected:                        no
+--------------------------------------------------------------------------------
+3. User modification to design:                                             0
+     Change gate type:                                         no
+     Change wire:                                              no
+     Primary input added by user:                              no
+--------------------------------------------------------------------------------
+4. Conformal Constraint Designer clock domain crossing checks recommended:  0
+     Multiple clocks in the design:                            no
+--------------------------------------------------------------------------------
+5. Design ambiguity:                                                        0
+     Duplicate module definition:                              no
+     Black box due to undefined cells:                         no
+     Golden design has abnormal ratio of unreachable gates:    no
+     Ratio of golden unreachable gates:                        0%
+     Revised design has abnormal ratio of unreachable gates:   no
+     Ratio of revised unreachable gates:                       0%
+     All primary input bus ordering is consistent:             yes
+     All primary output bus ordering is consistent:            yes
+     DFF/DLAT not compared due to disabled clock port(s):        0
+     Always X compared point is detected:                      not checked
+--------------------------------------------------------------------------------
+6. Compare Results:                                                        PASS
+     Number of EQ compare points:                              6028
+     Number of NON-EQ compare points:                          0
+     Number of Aborted compare points:                         0
+     Number of Uncompared compare points :                     0
+================================================================================
+pass
+// Command: report_statistics
+// Command: report_statistics
+Mapping and compare statistics
+================================================================================
+                     Compare Result       Golden            Revised
+--------------------------------------------------------------------------------
+Root module name                          sa_top_N8_DP...   sa_top_N8_DP...   
+
+Primary inputs                               133                133
+   Mapped                                    133                133
+
+Primary outputs                              260                260
+   Mapped                                    260                260
+      Equivalent                260
+
+State key points                            5768               5768
+   Mapped                                   5768               5768
+      Equivalent               5768
+================================================================================
+0
+// Command: write_compared_points noneq.compared_points.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.tcl -class noneq -tclmode -replace
+// Command: write_compared_points noneq.compared_points.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.tcl -class noneq -tclmode -replace
+0
+// Command: set lec_version_required "21.10100"
+21.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              analyze_nonequivalent -source_diagnosis
+//              report_nonequivalent_analysis > noneq.source_diag.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.rpt
+//          }
+// Command: analyze_nonequivalent -source_diagnosis
+// Warning: Non-equivalent points do not exist.
+// Command: report_nonequivalent_analysis > noneq.source_diag.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.rpt
+0
+// Command: report_test_vector -noneq > noneq.test_vector.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.rpt
+// Command: report_test_vector -noneq > noneq.test_vector.sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0.fv_map.sa_top_netlistv.rpt
+0
+// Command: if {![is_pass]} {
+//              error "// ERROR: Compare was not equivalent."
+//          }
+// Command: write_verification_information
+// Command: write_verification_information
+// Verification information is written to fv_map_sa_top_netlistv_db.
+0
+CPU time     : 59.51   seconds
+Elapse time  : 100     seconds
+Memory usage : 378.77  M bytes
+// Command: report_verification_information
+// Command: report_verification_information
+// Generating reports on verification information at /home/user/systolic_mm_run/fv_map_sa_top_netlistv_db...
+LEC run scores:
+================================================================================
+Step                Score     Range          
+--------------------------------------------------------------------------------
+result_status       10        10             
+runtime             10        10             
+mapping             10        10             
+sequential_constant 5         10             
+sequential_merge    5         10             
+sequential_phase    10        10             
+datapath_analysis   5         10             
+combinational_loop  5         10             
+mismatch_detection  5         10             
+overall             65        90             
+================================================================================
+LEC results versus attributes:
+================================================================================
+Attribute           Total     Inconsistency  Combined Table                
+--------------------------------------------------------------------------------
+sequential_constant 0         0                                            
+sequential_merge    0         0                                            
+sequential_phase    5768      0              sequential_phase.json         
+================================================================================
+The tables can be viewed directly using web interface.
+// Done with reporting verification information.
+0
+CPU time     : 59.64   seconds
+Elapse time  : 103     seconds
+Memory usage : 378.92  M bytes
+// Command: set lec_version_required "18.20330"
+18.20330
+// Command: if {$lec_version >= $lec_version_required} {
+//              report_implementation_information
+//          }
+// Command: report_implementation_information
+// Reporting implementation information...
+// Information summary:
+================================================================================
+        Information Category     Total      Used    Unused  Rejected     Abort
+--------------------------------------------------------------------------------
+   Sequential instance phase     11536     11536         0         0         0
+               Phase mapping         0         0         0         0         0
+         Sequential constant         0         0         0         0         0
+            Sequential merge         0         0         0         0         0
+      Sequential unreachable         0         0         0         0         0
+      Sequential duplication         0         0         0         0         0
+       Boundary optimization         0         0         0         0         0
+          Synthesis equation        64        58         6         0         0
+  Combinational loop breaker         0         0         0         0         0
+================================================================================
+0
+// Command: reset
+// Command: reset
+// Warning: Reset the system and deleting all design data
+// Warning: Existing golden design has been deleted
+// Warning: Existing golden library has been deleted
+// Warning: Existing revised design has been deleted
+// Warning: Existing revised library has been deleted
+0
+CPU time     : 60.10   seconds
+Elapse time  : 106     seconds
+Memory usage : 381.98  M bytes
+// Command: set_mapping_method -sensitive
+// Command: set_mapping_method -sensitive
+0
+// Command: set_verification_information rtl_fv_map_db
+// Command: set_verification_information rtl_fv_map_db
+// Verification information is set to /home/user/systolic_mm_run/rtl_fv_map_db.
+0
+CPU time     : 61.64   seconds
+Elapse time  : 108     seconds
+Memory usage : 384.05  M bytes
+// Command: read_implementation_information results_cadence/genus/base/N8_P2.35/fv -revised fv_map
+// Command: read_implementation_information results_cadence/genus/base/N8_P2.35/fv -revised fv_map
+// Reading implementation information from results_cadence/genus/base/N8_P2.35/fv ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                          5768
+       Sequential optimization                           144
+        Sequential duplication                             0
+         Boundary optimization                           208
+            Synthesis equation                            64
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+CPU time     : 61.85   seconds
+Elapse time  : 109     seconds
+Memory usage : 398.28  M bytes
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.14-s082_1"
+21.14-s082_1
+// Command: set env(CDN_SYNTH_ROOT) "/home/install/GENUS211/tools.lnx86"
+/home/install/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/home/install/GENUS211/tools.lnx86"
+/home/install/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/home/install/GENUS211/tools.lnx86/lib/chipware"
+/home/install/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/home/install/GENUS211/tools.lnx86/lib/chipware"
+/home/install/GENUS211/tools.lnx86/lib/chipware
+// Command: set lec_version_required "21.20249"
+21.20249
+// Command: if { ($lec_version < $lec_version_required) &&
+//              [file exists /home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim]} {
+//              set env(CW_DIR_SIM) "/home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//              set CW_DIR_SIM      "/home/install/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//          } else {
+//              set env(CW_DIR_SIM) "/home/install/GENUS211/tools.lnx86/lib/chipware/sim"
+//              set CW_DIR_SIM      "/home/install/GENUS211/tools.lnx86/lib/chipware/sim"
+//          }
+/home/install/GENUS211/tools.lnx86/lib/chipware/sim
+// Command: set_multiplier_implementation boothrca -both
+// Command: set_multiplier_implementation boothrca -both
+0
+// Command: set_undefined_cell black_box -noascend -both
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_search_path /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef -library -both
+// Command: add_search_path /home/install/FOUNDRY/digital/45nm/dig/lib /home/install/FOUNDRY/digital/45nm/dig/lef -library -both
+0
+// Command: read_library -liberty -both \
+//              /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib
+// Command: read_library -liberty -both /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib
+// Parsing file /home/install/FOUNDRY/digital/45nm/dig/lib/slow.lib ...
+// Warning: (RTL9.17) Cell doesn't have any output pins or all output pins are undriven (blackboxed) (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:16)
+// Note: Read Liberty library successfully
+0
+CPU time     : 62.30   seconds
+Elapse time  : 114     seconds
+Memory usage : 410.36  M bytes
+// Command: set_undriven_signal 0 -golden
+// Command: set_undriven_signal 0 -golden
+0
+// Command: set lec_version_required "16.20100"
+16.20100
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_style genus -golden
+//          } else {
+//              set_naming_style rc -golden
+//          }
+// Command: set_naming_style genus -golden
+0
+// Command: set_naming_rule "%s\[%d\]" -instance_array -golden
+// Command: set_naming_rule %s[%d] -instance_array -golden
+0
+// Command: set_naming_rule "%s_reg" -register -golden
+// Command: set_naming_rule %s_reg -register -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -instance -golden
+// Command: set_naming_rule %L.%s %L[%d].%s %s -instance -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -variable -golden
+// Command: set_naming_rule %L.%s %L[%d].%s %s -variable -golden
+0
+// Command: set lec_version_required "17.10200"
+17.10200
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_rule -ungroup_separator {_} -golden
+//          }
+// Command: set_naming_rule -ungroup_separator _ -golden
+0
+// Command: set lec_version_required "17.20301"
+17.20301
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_hdl_options -const_port_extend
+//          }
+// Command: set_hdl_options -const_port_extend
+0
+// Command: set_hdl_options -unsigned_conversion_overflow on
+// Command: set_hdl_options -unsigned_conversion_overflow on
+0
+// Command: set_hdl_option -v_to_vd on
+// Command: set_hdl_options -v_to_vd on
+// Note: '-v' to '-vd' option is 'ON'
+0
+// Command: set lec_version_required "20.20226"
+20.20226
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_hdl_options -VERILOG_INCLUDE_DIR "sep:src"
+//          } else {
+//              set_hdl_options -VERILOG_INCLUDE_DIR "sep:src:cwd"
+//          }
+// Command: set_hdl_options -VERILOG_INCLUDE_DIR sep:src
+0
+// Command: delete_search_path -all -design -golden
+// Command: delete_search_path -all -design -golden
+0
+// Command: add_search_path /home/user/systolic_mm_run/rtl -design -golden
+// Command: add_search_path /home/user/systolic_mm_run/rtl -design -golden
+0
+// Command: read_design -enumconstraint -define SYNTHESIS  -merge bbox -golden -lastmod -noelab -sv09  /home/user/systolic_mm_run/rtl/pe.v /home/user/systolic_mm_run/rtl/sa_top.v
+// Command: read_design -enumconstraint -define SYNTHESIS -merge bbox -golden -lastmod -noelab -sv09 /home/user/systolic_mm_run/rtl/pe.v /home/user/systolic_mm_run/rtl/sa_top.v
+// Parsing file /home/user/systolic_mm_run/rtl/pe.v ...
+// Parsing file /home/user/systolic_mm_run/rtl/sa_top.v ...
+0
+// Command: elaborate_design -golden -root {sa_top} -rootonly -rootonly  -parameter -int {N} "8" -parameter -int {DP_RST} "1" -parameter -int {OUT_PIPE} "0" -parameter -int {MAC_PIPE} "0"
+// Command: elaborate_design -golden -root sa_top -rootonly -rootonly -parameter -int N 8 -parameter -int DP_RST 1 -parameter -int OUT_PIPE 0 -parameter -int MAC_PIPE 0
+// Adding parameter N as value 8
+// Adding parameter DP_RST as value 1
+// Adding parameter OUT_PIPE as value 0
+// Adding parameter MAC_PIPE as value 0
+// Golden root module is set to 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'
+// Warning: (RTL1.5b) Potential loss of RHS msb or carry-out bit (occurrence:1)
+// Note: (RTL1.9a) Parameter/Generic is set from command line (occurrence:4)
+// Warning: (RTL7.11b) Unsigned reference with index/part selection to a signed variable (occurrence:1)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:208)
+// Note: (VLG6.4) Supported system datapath function call (occurrence:1)
+// Note: (VLG9.2) The `define macro is used (occurrence:1)
+// Warning: (DIR6.1) Ignored compiler directive is detected (occurrence:2)
+0
+CPU time     : 62.75   seconds
+Elapse time  : 125     seconds
+Memory usage : 422.31  M bytes
+// Command: read_design -verilog95   -revised -lastmod -noelab results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz
+// Command: read_design -verilog95 -revised -lastmod -noelab results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz
+// Parsing file results_cadence/genus/base/N8_P2.35/fv/fv_map.v.gz ...
+0
+CPU time     : 63.56   seconds
+Elapse time  : 128     seconds
+Memory usage : 461.45  M bytes
+// Command: elaborate_design -revised -root {sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0}
+// Command: elaborate_design -revised -root sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0
+// Revised root module is set to 'sa_top_N8_DP_RST1_OUT_PIPE0_MAC_PIPE0'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:264)
+0
+CPU time     : 64.59   seconds
+Elapse time  : 130     seconds
+Memory usage : 455.44  M bytes
+// Command: uniquify -all -nolib -golden
+// Command: uniquify -all -nolib -golden
+Uniquified 63 instance(s) referring to module 'pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0' in Golden
+Uniquified 1 module(s)
+0
+CPU time     : 65.16   seconds
+Elapse time  : 132     seconds
+Memory usage : 463.66  M bytes
+// Command: report_design_data
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules       193             129
+Library-cells        517           41259
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT              133                  133
+OUTPUT             260                  260
+--------------------------------------------
+AND        *     17602                29156
+BUF        *       264                  824
+DFF        *      5912                 5768
+INV        *      1090                23398
+MUX        *      7758                    0
+NAND       *       256                 9076
+NOR        *      2048                10647
+OR         *      5569                14710
+WIRE       *      4475                    0
+XNOR       *      2304                  354
+XOR        *      9472                 2416
+------ word-level --------------------------
+ADD        *        64                    0
+MULT       *        64                    0
+WAND       *        64                    0
+WMUX       *       385                    0
+WOR        *        68                    0
+--------------------------------------------
+Total            56750                96349
+
+0
+// Command: report_black_box
+// Command: report_black_box
+0
+// Command: set_flatten_model -seq_constant
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set_flatten_model -balanced_modeling
+// Command: set_flatten_model -balanced_modeling
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      64
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+// Command: set_analyze_option -auto -report_map
+// Command: set_analyze_option -auto -report_map
+0
+// Command: write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage \
+//          -replace -balanced_extraction -input_output_pin_equivalence \
+//          -prepend_string "report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath $DATAPATH_SOLVER_OPTION -verbose"
+// Command: write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage -replace -balanced_extraction -input_output_pin_equivalence -prepend_string {report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath -flowgraph -verbose}
+// The following settings are used for hierarchical dofile generation:
+// Modeling Options:
+    Auto setup disabled
+    GATED_Clock modeling enabled
+// Mapping Method:
+    Name Only
+--------------------------------------------------------------------------------
+// Flattening Golden and Revised designs ...
+--------------------------------------------------------------------------------
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 11536 out of 11680 DFF/DLATs
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 6305
+// Revised key points = 6161
+// Warning: Automatic key point mapping is skipped
+// Command: MAP KEy Points
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            133    260    5768      6161    
+--------------------------------------------------------------------------------
+Revised           133    260    5768      6161    
+================================================================================
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       144       144     
+================================================================================
+CPU time     : 79.66   seconds
+Elapse time  : 155     seconds
+Memory usage : 498.67  M bytes
+--------------------------------------------------------------------------------
+// Starting hierarchical dofile generation ...
+--------------------------------------------------------------------------------
+// Total Matching Module Instance Pairs =  65
+// Module Instantiation Ratio in Golden = 1.00
+// Module Instantiation Ratio in Revised = 1.00
+// Gathering Instance Boundary Information ...
+// Extracting Constraints in Golden ...
+// Extracting Constraints in Revised ...
+// Extracting logic-cone properties of pins ...
+// Balancing Constraints ...
+// boundary_change values use the revised names to match.
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_355
+    Instance g_r[4].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_330
+    Instance g_r[7].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_360
+    Instance g_r[4].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_389
+    Instance g_r[0].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_352
+    Instance g_r[5].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_344
+    Instance g_r[6].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_356
+    Instance g_r[4].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_381
+    Instance g_r[1].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_373
+    Instance g_r[2].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_385
+    Instance g_r[0].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_336
+    Instance g_r[7].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_348
+    Instance g_r[5].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_377
+    Instance g_r[1].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_340
+    Instance g_r[6].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_374
+    Instance g_r[2].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_369
+    Instance g_r[2].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_366
+    Instance g_r[3].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_341
+    Instance g_r[6].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_391
+    Instance g_r[0].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_333
+    Instance g_r[7].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_358
+    Instance g_r[4].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_370
+    Instance g_r[2].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_337
+    Instance g_r[6].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_387
+    Instance g_r[0].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_350
+    Instance g_r[5].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_362
+    Instance g_r[3].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0
+    Instance g_r[0].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_354
+    Instance g_r[4].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_384
+    Instance g_r[1].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_329
+    Instance g_r[7].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_376
+    Instance g_r[2].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_388
+    Instance g_r[0].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_351
+    Instance g_r[5].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_343
+    Instance g_r[6].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_368
+    Instance g_r[3].g_c[0].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_380
+    Instance g_r[1].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_347
+    Instance g_r[5].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_372
+    Instance g_r[2].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_335
+    Instance g_r[7].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_364
+    Instance g_r[3].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_339
+    Instance g_r[6].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_331
+    Instance g_r[7].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_365
+    Instance g_r[3].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_390
+    Instance g_r[0].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_357
+    Instance g_r[4].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_332
+    Instance g_r[7].g_c[4].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_382
+    Instance g_r[1].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_386
+    Instance g_r[0].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_349
+    Instance g_r[5].g_c[3].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_361
+    Instance g_r[3].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_353
+    Instance g_r[4].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_383
+    Instance g_r[1].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_378
+    Instance g_r[1].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_375
+    Instance g_r[2].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_345
+    Instance g_r[5].g_c[7].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_367
+    Instance g_r[3].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_379
+    Instance g_r[1].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_342
+    Instance g_r[6].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_334
+    Instance g_r[7].g_c[2].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_346
+    Instance g_r[5].g_c[6].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_359
+    Instance g_r[4].g_c[1].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_371
+    Instance g_r[2].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_363
+    Instance g_r[3].g_c[5].u_pe
+// Checking constraints with verification information ...
+Module: pe_DW8_ACC_W32_DP_RST1_MAC_PIPE0_338
+    Instance g_r[6].g_c[6].u_pe
+// Resolving Constraints ...
+// Writing hierarchical dofile ...

@@ -1,0 +1,1 @@
+LIB=typical PER=3.00 WNS=1271.1 VCD=/home/user/systolic_mm_run/results_cadence/power/opt_iso_N8/sa_power.vcd

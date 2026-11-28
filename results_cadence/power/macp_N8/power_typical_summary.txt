@@ -1,0 +1,1 @@
+LIB=typical PER=2.05 WNS=841.4 VCD=/home/user/systolic_mm_run/results_cadence/power/macp_N8/sa_power.vcd

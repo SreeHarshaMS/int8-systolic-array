@@ -1,0 +1,2 @@
+s1(22Oct2026:23:41:01):  xrun -sv /home/user/systolic_mm_run/rtl/pe.v /home/user/systolic_mm_run/rtl/sa_top.v /home/user/systolic_mm_run/tb/tb_sa_top.v -defparam tb_sa_top.N=32 -access +rwc +POWER -l xrun_power_N32.log 
+s2(22Oct2026:23:41:26):  xrun -sv /home/user/systolic_mm_run/rtl/pe.v /home/user/systolic_mm_run/rtl/sa_top.v /home/user/systolic_mm_run/tb/tb_sa_top.v -defparam tb_sa_top.N=32 -access +rwc +POWER -l xrun_power_N32.log 

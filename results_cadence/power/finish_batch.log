@@ -1,0 +1,16 @@
+POWER workload done: 1092 cycles at K=64, 16 tiles
+POWER workload done: 1092 cycles at K=64, 16 tiles
+typical     Subtotal     1.13289e-04  1.04190e+00  6.44516e-01  1.68653e+00 100.00%
+typical     Subtotal     1.54835e-04  1.56989e+00  1.32443e+00  2.89448e+00 100.00%
+slow     Subtotal     8.63272e-05  8.45781e-01  5.10406e-01  1.35627e+00 100.00%
+BASE32-PWR-DONE
+slow     Subtotal     1.20210e-04  1.27478e+00  1.04563e+00  2.32053e+00 100.00%
+OPT32-PWR-DONE
+###############################################################
+
+No Violations Found
+ANTFIX-DONE
+ANT16-DONE
+done tag=opt N=8 top=sa_top_N8_DP_RST0_OUT_PIPE0_MAC_PIPE1 util=0.75 period=1.9
+OPT8-PNR-DONE
+FINISH-DONE

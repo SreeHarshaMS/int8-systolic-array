@@ -1,0 +1,7 @@
+N,period_ns,wns_ps,area_um2,cells,seq,dp_rst,out_pipe,mac_pipe,cg,outdir
+16,3.00,0.2,619612.5345425,128025,23184,1,0,0,0,results_cadence/genus/base/N16_P3.00
+16,2.70,0.0,696173.1225545,141198,23184,1,0,0,0,results_cadence/genus/base/N16_P2.70
+16,2.40,-37.2,1014509.8856919999,210271,23184,1,0,0,0,results_cadence/genus/base/N16_P2.40
+16,2.55,0.0,777107.3338242499,152721,23184,1,0,0,0,results_cadence/genus/base/N16_P2.55
+16,2.45,-8.3,904791.2891532499,184173,23184,1,0,0,0,results_cadence/genus/base/N16_P2.45
+16,2.50,0.0,848703.12176425,168661,23184,1,0,0,0,results_cadence/genus/base/N16_P2.50

@@ -1,0 +1,1 @@
+N=8 best_period_ns=2.35 wns_ns=0.0000 fmax_mhz=425.5 dir=results_cadence/genus/rst0/N8_P2.35

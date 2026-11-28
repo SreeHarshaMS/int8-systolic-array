@@ -1,0 +1,8 @@
+[sweep base N=16] P=3.00 ns  WNS=0.2 ps  area=619612.5345425
+[sweep base N=16] P=2.70 ns  WNS=0.0 ps  area=696173.1225545
+[sweep base N=16] P=2.40 ns  WNS=-37.2 ps  area=1014509.8856919999
+[sweep base N=16] P=2.55 ns  WNS=0.0 ps  area=777107.3338242499
+[sweep base N=16] P=2.45 ns  WNS=-8.3 ps  area=904791.2891532499
+[sweep base N=16] P=2.50 ns  WNS=0.0 ps  area=848703.12176425
+N=16 best_period_ns=2.50 wns_ns=0.0000 fmax_mhz=400.0 dir=results_cadence/genus/base/N16_P2.50
+

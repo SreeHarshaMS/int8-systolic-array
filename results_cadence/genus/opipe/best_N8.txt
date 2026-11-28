@@ -1,0 +1,1 @@
+N=8 best_period_ns=2.40 wns_ns=0.0000 fmax_mhz=416.7 dir=results_cadence/genus/opipe/N8_P2.40
