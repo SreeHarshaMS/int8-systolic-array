@@ -1,0 +1,36 @@
+[*] GTKWave layout for the N = 4 live demo (scripts/demo/demo_local.sh)
+[timestart] 40000
+[size] 1600 900
+[pos] -1 -1
+*-14.000000 140000 55000 165000 -1 -1 -1 -1 -1 -1 -1 -1
+@200
+-Inputs
+@28
+tb_sa_top.clk
+tb_sa_top.rst_n
+tb_sa_top.in_valid
+tb_sa_top.in_first
+tb_sa_top.in_last
+@22
+tb_sa_top.a_in[31:0]
+tb_sa_top.b_in[31:0]
+@200
+-PE(0,0) and PE(3,3) accumulators
+@424
+tb_sa_top.dut.g_r[0].g_c[0].u_pe.acc[31:0]
+tb_sa_top.dut.g_r[3].g_c[3].u_pe.acc[31:0]
+@200
+-Read-out
+@22
+tb_sa_top.dut.row_done[3:0]
+@28
+tb_sa_top.out_valid
+@24
+tb_sa_top.out_row[1:0]
+@200
+-out_data = one row of C (signed)
+@424
+#{tb_sa_top.out_data[31:0]} tb_sa_top.out_data[31] tb_sa_top.out_data[30] tb_sa_top.out_data[29] tb_sa_top.out_data[28] tb_sa_top.out_data[27] tb_sa_top.out_data[26] tb_sa_top.out_data[25] tb_sa_top.out_data[24] tb_sa_top.out_data[23] tb_sa_top.out_data[22] tb_sa_top.out_data[21] tb_sa_top.out_data[20] tb_sa_top.out_data[19] tb_sa_top.out_data[18] tb_sa_top.out_data[17] tb_sa_top.out_data[16] tb_sa_top.out_data[15] tb_sa_top.out_data[14] tb_sa_top.out_data[13] tb_sa_top.out_data[12] tb_sa_top.out_data[11] tb_sa_top.out_data[10] tb_sa_top.out_data[9] tb_sa_top.out_data[8] tb_sa_top.out_data[7] tb_sa_top.out_data[6] tb_sa_top.out_data[5] tb_sa_top.out_data[4] tb_sa_top.out_data[3] tb_sa_top.out_data[2] tb_sa_top.out_data[1] tb_sa_top.out_data[0]
+#{tb_sa_top.out_data[63:32]} tb_sa_top.out_data[63] tb_sa_top.out_data[62] tb_sa_top.out_data[61] tb_sa_top.out_data[60] tb_sa_top.out_data[59] tb_sa_top.out_data[58] tb_sa_top.out_data[57] tb_sa_top.out_data[56] tb_sa_top.out_data[55] tb_sa_top.out_data[54] tb_sa_top.out_data[53] tb_sa_top.out_data[52] tb_sa_top.out_data[51] tb_sa_top.out_data[50] tb_sa_top.out_data[49] tb_sa_top.out_data[48] tb_sa_top.out_data[47] tb_sa_top.out_data[46] tb_sa_top.out_data[45] tb_sa_top.out_data[44] tb_sa_top.out_data[43] tb_sa_top.out_data[42] tb_sa_top.out_data[41] tb_sa_top.out_data[40] tb_sa_top.out_data[39] tb_sa_top.out_data[38] tb_sa_top.out_data[37] tb_sa_top.out_data[36] tb_sa_top.out_data[35] tb_sa_top.out_data[34] tb_sa_top.out_data[33] tb_sa_top.out_data[32]
+#{tb_sa_top.out_data[95:64]} tb_sa_top.out_data[95] tb_sa_top.out_data[94] tb_sa_top.out_data[93] tb_sa_top.out_data[92] tb_sa_top.out_data[91] tb_sa_top.out_data[90] tb_sa_top.out_data[89] tb_sa_top.out_data[88] tb_sa_top.out_data[87] tb_sa_top.out_data[86] tb_sa_top.out_data[85] tb_sa_top.out_data[84] tb_sa_top.out_data[83] tb_sa_top.out_data[82] tb_sa_top.out_data[81] tb_sa_top.out_data[80] tb_sa_top.out_data[79] tb_sa_top.out_data[78] tb_sa_top.out_data[77] tb_sa_top.out_data[76] tb_sa_top.out_data[75] tb_sa_top.out_data[74] tb_sa_top.out_data[73] tb_sa_top.out_data[72] tb_sa_top.out_data[71] tb_sa_top.out_data[70] tb_sa_top.out_data[69] tb_sa_top.out_data[68] tb_sa_top.out_data[67] tb_sa_top.out_data[66] tb_sa_top.out_data[65] tb_sa_top.out_data[64]
+#{tb_sa_top.out_data[127:96]} tb_sa_top.out_data[127] tb_sa_top.out_data[126] tb_sa_top.out_data[125] tb_sa_top.out_data[124] tb_sa_top.out_data[123] tb_sa_top.out_data[122] tb_sa_top.out_data[121] tb_sa_top.out_data[120] tb_sa_top.out_data[119] tb_sa_top.out_data[118] tb_sa_top.out_data[117] tb_sa_top.out_data[116] tb_sa_top.out_data[115] tb_sa_top.out_data[114] tb_sa_top.out_data[113] tb_sa_top.out_data[112] tb_sa_top.out_data[111] tb_sa_top.out_data[110] tb_sa_top.out_data[109] tb_sa_top.out_data[108] tb_sa_top.out_data[107] tb_sa_top.out_data[106] tb_sa_top.out_data[105] tb_sa_top.out_data[104] tb_sa_top.out_data[103] tb_sa_top.out_data[102] tb_sa_top.out_data[101] tb_sa_top.out_data[100] tb_sa_top.out_data[99] tb_sa_top.out_data[98] tb_sa_top.out_data[97] tb_sa_top.out_data[96]
