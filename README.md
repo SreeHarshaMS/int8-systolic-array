@@ -154,7 +154,7 @@ depthwise layers (one channel per group).
 Every published number is cited in [`comparison/papers.json`](comparison/papers.json). The full table is in
 [`results_cadence/comparison/comparison_table.md`](results_cadence/comparison/comparison_table.md).
 
-- **Area efficiency:** 1.08× better than Gemmini, and 1.6–1.7× behind DiP.
+- **Area efficiency:** 1.10× better than Gemmini, and 1.6–1.7× behind DiP.
 - **Energy efficiency:** behind DiP (6.1×) and TPU v1 (1.9×). Reasons:
   - The output-stationary PE has 83 flip-flops, and their clock power dominates.
   - Timing is checked at the slow corner.
@@ -243,5 +243,5 @@ LEARN_CADENCE_FLOW.md  hands-on tutorial of the whole flow
 
 ## Report
 
-The full write-up, with method, all tables, 11 figures and the cited comparison, is in
-[`report/systolic_mm_report.docx`](report/systolic_mm_report.docx).
+The full write-up, with method, 16 figures, 17 tables and the cited comparison, is in
+[`report/systolic_mm_report.docx`](report/systolic_mm_report.docx) ([PDF](report/systolic_mm_report.pdf)).
